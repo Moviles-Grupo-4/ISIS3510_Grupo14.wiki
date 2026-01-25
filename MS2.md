@@ -1,4 +1,4 @@
-## Problems
+# Problems
 
 ### 1. University gastronomic offer 
 As described in the course [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457): 
@@ -18,5 +18,305 @@ Knowing the actual situation, if the potential users of the parking lot could ge
 ### 4. University marketplace/ bartering app
 As described in the course [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457):  
  > In the university communities there is usually a waste of resources, (i.e.) the academic materials required for the courses. Since frequently, these are bought for a class and once the course is over, they are never used again and instead they are kept and forgotten or thrown away. Additionally, it is sometimes hard to find these resources and buying them brand-new can be very expensive and many students are willing to use second-hand materials provided by their peers. 
-The existing marketplaces do not provide the required alternatives to find the specific elements for the courses, at least not to the extent at which a university community itself can. Currently used alternatives, such as groups in social networks are not organized nor trustworthy enough. 
+The existing marketplaces do not provide the required alternatives to find the specific elements for the courses, at least not to the extent at which a university community itself can. Currently used alternatives, such as groups in social networks are not organized nor trustworthy enough.
 
+<br>
+
+# Interview structure
+The next part will contain one interview structure for each problem. 
+
+### Interview structure for "University gastronomic offer" 
+**Conducted by: Nombre**
+
+**1. Introduction & Context**
+
+* Can you tell me your role at the university (student, staff, professor) and how often you eat around campus?
+Purpose: Get to know the interviewee and set context.
+
+* At what times of the day do you usually eat near the university (breakfast, lunch, snacks, coffee)?
+Purpose: Understand usage patterns.
+
+**2. Current Behavior**
+
+* How do you usually decide where to eat around the university?
+Purpose: Identify current decision-making process.
+
+* What tools or sources do you use to find food places (friends, Instagram, Google Maps, walking around, etc.)?
+Purpose: Identify existing alternatives and competitors.
+
+* Do you usually go to the same places or try new ones? Why?
+Purpose: Understand openness to discovery.
+
+**3. Pain Points**
+
+* Have you ever felt that you didn’t know all the food options available near campus?
+Purpose: Validate the existence of the problem.
+
+* Can you describe a situation where you wanted to try something new but couldn’t find reliable information?
+Purpose: Get a concrete example of the problem.
+
+* What frustrates you the most about finding places to eat around the university?
+Purpose: Identify main pain points.
+
+**4. Needs & Expectations**
+
+* What information would be most useful to you when choosing a place to eat (menu, prices, schedules, reviews, location)?
+Purpose: Define key features and priorities.
+
+* How valuable would it be for you to have a single place to see all food options near campus? Why?
+Purpose: Test solution relevance.
+
+**5. Wrap-up**
+
+* Is there anything else that could improve your eating experience around the university?
+Purpose: Capture additional insights.
+
+<br>
+
+### Interview structure for "Food waste in Bogota"
+**Conducted by: Nombre**
+
+**1. Introduction & Context**
+
+* Can you tell me a bit about yourself and how often you buy food from restaurants or bakeries?
+Purpose: Get to know the interviewee.
+
+* Do you usually cook at home or buy prepared food?
+Purpose: Understand food consumption habits.
+
+**2. Awareness & Attitudes**
+
+* What comes to your mind when you hear the term “food waste”?
+Purpose: Assess awareness and perception.
+
+* Do you think food waste is a serious problem in Bogotá? Why or why not?
+Purpose: Measure concern level.
+
+**3. Current Behavior**
+
+* Have you ever seen or known that restaurants throw away food at the end of the day?
+Purpose: Identify awareness of the issue.
+
+* Have you ever bought food at the end of the day to avoid it being wasted?
+Purpose: Identify existing behavior.
+
+**4. Pain Points & Barriers**
+
+* What would make you hesitate to buy or receive leftover food from a business?
+Purpose: Identify trust and adoption barriers.
+
+* How important are price, quality, and safety for you in this context?
+Purpose: Understand decision criteria.
+
+**5. Solution Validation**
+
+* How would you feel about using an app that shows nearby places with leftover food available?
+Purpose: Test solution interest.
+
+* What would motivate you the most to use such an app (saving food, convenience, sustainability, price)?
+Purpose: Identify key value drivers.
+
+**6. Wrap-up**
+
+* What features would make this app trustworthy and useful for you?
+Purpose: Gather feature ideas
+
+
+<br>
+
+### Interview structure for "Los Andes Parking App"
+**Conducted by: Nombre**
+
+**1. Introduction & Context**
+
+* Can you tell me your role at the university and how often you come by car?
+Purpose: Get to know the interviewee and usage frequency.
+
+* At what times do you usually try to park at the university?
+Purpose: Understand peak usage.
+
+**2. Current Experience**
+
+* Can you describe your typical experience when trying to park at Los Andes?
+Purpose: Understand current workflow.
+
+* How long do you usually wait before finding a parking spot?
+Purpose: Quantify the problem.
+
+**3. Pain Points**
+
+* What is the most frustrating part of the parking process for you?
+Purpose: Identify main pain points.
+
+* Have you ever decided not to park at the university because of uncertainty or long lines?
+Purpose: Validate impact of the problem.
+
+**4. Information Needs**
+
+* What information would help you decide whether to enter the parking lot or not?
+Purpose: Identify key data needs.
+
+* How useful would real-time information about parking availability be for you?
+Purpose: Validate solution value.
+
+**5. Solution Validation**
+
+* How would you feel about an app that shows availability, waiting time, or allows reservations?
+Purpose: Test acceptance of proposed solution.
+
+* Which feature would be most valuable to you: real-time status, estimated waiting time, or reservations?
+Purpose: Prioritize features.
+
+**6. Wrap-up**
+
+* Is there anything else that could improve your parking experience?
+Purpose: Collect additional ideas.
+
+<br>
+
+### Interview structure for "University marketplace/ bartering app"
+**Conducted by: Nombre**
+
+**1. Introduction & Context**
+
+* Can you tell me what program you study and which semester you are in?
+Purpose: Get to know the interviewee.
+
+* How often do you need to buy materials for your courses?
+Purpose: Understand frequency.
+
+**2. Current Behavior**
+
+* Where do you usually get academic materials (books, calculators, lab equipment)?
+Purpose: Identify current solutions.
+
+* Have you ever bought second-hand materials from another student? How?
+Purpose: Understand reuse behavior.
+
+**3. Pain Points**
+
+* What problems have you faced when trying to buy or sell used academic materials?
+Purpose: Identify pain points.
+
+* How trustworthy do you find current alternatives like social media groups?
+Purpose: Validate trust issues.
+
+**4. Waste & Value**
+
+* What do you usually do with your materials once a course ends?
+Purpose: Identify resource waste.
+
+* Do you think a lot of academic resources are wasted in the university?
+Purpose: Validate problem relevance.
+
+**5. Solution Validation**
+
+* How useful would a marketplace exclusive to the university community be for you?
+Purpose: Test solution interest.
+
+* What features would make you feel safe and willing to use such an app?
+Purpose: Identify trust and design requirements.
+
+**6. Wrap-up**
+
+* Is there any other need related to academic materials that is not being addressed today?
+Purpose: Capture unmet needs.
+
+<br>
+
+### Interview structure for "University marketplace/ bartering app"
+**Conducted by: Nombre**
+
+**1. Warm-up & Personal Context**
+
+* Can you walk me through the last time you needed a specific academic resource for a class?
+Purpose: Encourage storytelling and contextualize the problem.
+* Was that resource easy or difficult to obtain? Why?
+Purpose: Identify friction points early.
+
+**2. Ownership & Unused Resources**
+
+* What academic materials do you currently own that you no longer use?
+Purpose: Identify unused assets.
+
+* Why haven’t you gotten rid of those materials yet?
+Purpose: Understand barriers to reuse or exchange.
+
+**3. Exchange Experience**
+
+* Have you ever lent, sold, or exchanged materials with another student informally?
+Purpose: Identify existing informal solutions.
+
+* What worked well and what didn’t in that experience?
+Purpose: Detect pain points and opportunities.
+
+**4. Trust & Safety**
+
+* What would make you feel confident when exchanging items with someone you don’t know?
+Purpose: Identify trust requirements.
+
+* What concerns would you have about meeting someone from the university for an exchange?
+Purpose: Surface safety and reliability issues.
+
+**5. Value Proposition**
+
+* What would motivate you more: saving money, helping other students, or convenience? Why?
+Purpose: Identify primary value driver.
+
+* In what situations would you not use a university-only marketplace?
+Purpose: Understand limitations and rejection cases.
+
+**6. Closing**
+
+* If this platform existed today, how do you think it would change student life at the university?
+Purpose: Capture perceived impact and desirability.
+
+<br>
+
+### Interview structure for "Los Andes Parking App"
+**Conducted by: Nombre**
+
+**1. Warm-up & Context**
+
+* Can you describe a day when parking at the university went particularly well or particularly badly?
+Purpose: Elicit a concrete story.
+
+* What made that experience stand out for you?
+Purpose: Identify key emotional drivers.
+
+**2. Decision-Making Process**
+
+* Before arriving at the university, how do you decide whether to bring your car or use another transport?
+Purpose: Understand pre-arrival decisions.
+
+* What factors most influence that decision?
+Purpose: Identify constraints and priorities.
+
+**3. Coping Strategies**
+
+* What strategies have you developed to deal with parking uncertainty?
+Purpose: Discover workarounds and hacks.
+
+* How effective are those strategies for you?
+Purpose: Assess current solution adequacy.
+
+**4. Time & Impact**
+
+* How does parking uncertainty affect your schedule, stress level, or punctuality?
+Purpose: Measure indirect impact.
+
+* Have you ever missed or rushed an activity because of parking issues?
+Purpose: Validate real consequences.
+
+**5. Information & Control**
+
+* What kind of information would make you feel more in control before arriving at the parking lot?
+Purpose: Identify desired insights (without suggesting features).
+
+* How would having that information change your behavior?
+Purpose: Understand behavioral impact.
+
+**6. Closing**
+
+* If nothing changes about the parking situation, how do you see this affecting your future use of the university parking lot?
+Purpose: Understand long-term implications.
