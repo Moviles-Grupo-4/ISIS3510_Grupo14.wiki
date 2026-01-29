@@ -25,7 +25,8 @@ The existing marketplaces do not provide the required alternatives to find the s
 # Interview structure & Summary
 The next part will contain one interview structure for each problem, alongside the respective transcript and summary for each interview. All interview recordings can be accessed through [this link](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2).
 
-### Interview structure for "University gastronomic offer" 
+## University gastronomic offer
+### Interview structure 
 **Conducted by: Nombre**
 
 **1. Introduction & Context**
@@ -71,9 +72,11 @@ Purpose: Test solution relevance.
 * Is there anything else that could improve your eating experience around the university?
 Purpose: Capture additional insights.
 
+### Interview summary
 <br>
 
-### Interview structure for "Food waste in Bogota"
+## Food waste in Bogota
+### Interview structure
 **Conducted by: Juan David Torres**
 
 **1. Introduction & Context**
@@ -116,9 +119,14 @@ Purpose: Test solution interest.
 * What would motivate you the most to purchase leftover food (saving food, convenience, sustainability, price)?
 Purpose: Identify key value drivers.
 
+### Interview summary
+
 <br>
 
-### Interview structure for "Los Andes Parking App"
+## Los Andes Parking App
+
+### Interview structure
+
 **Conducted by: Nombre**
 
 **1. Introduction & Context**
@@ -166,9 +174,13 @@ Purpose: Prioritize features.
 * Is there anything else that could improve your parking experience?
 Purpose: Collect additional ideas.
 
+### Interview summary
+
 <br>
 
-### Interview structure for "University marketplace/ bartering app"
+## University marketplace/ bartering app
+
+### Interview structure 
 **Conducted by: Nombre**
 
 **1. Introduction & Context**
@@ -216,9 +228,13 @@ Purpose: Identify trust and design requirements.
 * Is there any other need related to academic materials that is not being addressed today?
 Purpose: Capture unmet needs.
 
+### Interview summary
+
 <br>
 
-### Interview structure for "University marketplace/ bartering app"
+## University marketplace / bartering app (2)
+
+### Interview structure 
 **Conducted by: Nombre**
 
 **1. Warm-up & Personal Context**
@@ -265,9 +281,12 @@ Purpose: Understand limitations and rejection cases.
 * If this platform existed today, how do you think it would change student life at the university?
 Purpose: Capture perceived impact and desirability.
 
+### Interview summary
+
 <br>
 
-### Interview structure for "Los Andes Parking App"
+## Los Andes Parking App (2)
+### Interview structure
 **Conducted by: Nombre**
 
 **1. Warm-up & Context**
@@ -314,3 +333,5 @@ Purpose: Understand behavioral impact.
 
 * If nothing changes about the parking situation, how do you see this affecting your future use of the university parking lot?
 Purpose: Understand long-term implications.
+
+### Interview summary
