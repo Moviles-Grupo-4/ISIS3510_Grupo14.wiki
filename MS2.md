@@ -22,8 +22,8 @@ The existing marketplaces do not provide the required alternatives to find the s
 
 <br>
 
-# Interview structure
-The next part will contain one interview structure for each problem. 
+# Interview structure & Summary
+The next part will contain one interview structure for each problem, alongside the respective transcript and summary for each interview. All interview recordings can be accessed through [this link](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2).
 
 ### Interview structure for "University gastronomic offer" 
 **Conducted by: Nombre**
@@ -74,7 +74,7 @@ Purpose: Capture additional insights.
 <br>
 
 ### Interview structure for "Food waste in Bogota"
-**Conducted by: Nombre**
+**Conducted by: Juan David Torres**
 
 **1. Introduction & Context**
 
@@ -110,17 +110,11 @@ Purpose: Understand decision criteria.
 
 **5. Solution Validation**
 
-* How would you feel about using an app that shows nearby places with leftover food available?
+* How would you feel about purchasing food from nearby places with leftover food available?
 Purpose: Test solution interest.
 
-* What would motivate you the most to use such an app (saving food, convenience, sustainability, price)?
+* What would motivate you the most to purchase leftover food (saving food, convenience, sustainability, price)?
 Purpose: Identify key value drivers.
-
-**6. Wrap-up**
-
-* What features would make this app trustworthy and useful for you?
-Purpose: Gather feature ideas
-
 
 <br>
 
