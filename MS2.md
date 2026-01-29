@@ -77,7 +77,7 @@ Purpose: Capture additional insights.
 
 ## Food waste in Bogota
 ### Interview structure
-**Conducted by: Juan David Torres**
+**Conducted by: [Juan David Torres](https://github.com/danteboe)**
 
 **1. Introduction & Context**
 
