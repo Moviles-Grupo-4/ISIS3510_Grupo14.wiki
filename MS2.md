@@ -234,52 +234,59 @@ Purpose: Capture unmet needs.
 
 ## University marketplace / bartering app (2)
 
+**Conducted by: Daniel Bolivar**
+
 ### Interview structure 
-**Conducted by: Nombre**
 
-**1. Warm-up & Personal Context**
+#### 1. Warm-up & Personal Context
+* **To start, could you tell me what program you are studying, which semester you are in, and how often you find yourself needing physical or digital materials for your classes?**
+    * *Purpose:* Initial person profile to set the context.
+* **Can you walk me through the story of the last time you realized you needed a specific academic resource (a book, a calculator, a lab kit, etc.)?**
+    * *Purpose:* General curiosity to encourage storytelling and contextualize the problem without bias.
+* **Tell me about the process from the moment you knew you needed it until you actually had it in your hands.**
+    * *Purpose:* Probing question to map the user journey and identify friction points.
+* **What do you remember feeling regarding the time and budget you had available at that moment?**
+    * *Purpose:* Focused curiosity to understand the emotional and financial constraints.
 
-* Can you walk me through the last time you needed a specific academic resource for a class?
-Purpose: Encourage storytelling and contextualize the problem.
-* Was that resource easy or difficult to obtain? Why?
-Purpose: Identify friction points early.
+#### 2. Ownership & Unused Resources
+* **If we were to look at your study space or your digital files right now, what academic materials do you own that no longer serve a purpose for your current semester?**
+    * *Purpose:* General curiosity to identify unused assets and potential "stock."
+* **What has happened with those materials since you finished the course they were originally for?**
+    * *Purpose:* Probing question to understand the current "lifecycle" of items.
+* **What factors have influenced your decision to keep those objects with you instead of passing them on to someone else?**
+    * *Purpose:* Probing question to understand barriers to reuse or exchange without being judgmental.
 
-**2. Ownership & Unused Resources**
+#### 3. Exchange Experience
+* **Describe any previous experience you’ve had selling, lending, or exchanging materials with other students, whether in person or through digital groups (WhatsApp, Facebook, etc.).**
+    * *Purpose:* General curiosity to identify existing informal solutions and "hacks."
+* **How did you handle the dynamics of agreeing on a price, verifying the condition of the object, and choosing a meeting spot?**
+    * *Purpose:* Probing question to identify specific operational pain points.
+* **What tools or platforms did you use for that communication, and how effective were they for you?**
+    * *Purpose:* Focused curiosity to detect strengths and weaknesses in current alternatives.
 
-* What academic materials do you currently own that you no longer use?
-Purpose: Identify unused assets.
+#### 4. Trust & Safety
+* **What specific signals or characteristics in another student's profile or message would give you peace of mind to proceed with an exchange?**
+    * *Purpose:* General curiosity to identify trust heuristics.
+* **Tell me about the locations or times on campus where you would feel most comfortable meeting a stranger for an exchange.**
+    * *Purpose:* Focused curiosity to identify logistical and safety requirements.
+* **What situations or behaviors would make you hesitate to complete a transaction with another member of the university?**
+    * *Purpose:* Probing question to surface concerns regarding reliability and safety.
 
-* Why haven’t you gotten rid of those materials yet?
-Purpose: Understand barriers to reuse or exchange.
+#### 5. Value Proposition & Habits
+* **When acquiring a material, tell me how you balance factors like price, delivery proximity, and the condition of the product.**
+    * *Purpose:* Focused curiosity to reveal the user's implicit value hierarchy.
+* **If a centralized system existed for this, what would be the most critical thing it would need to solve for you to prefer it over your current methods?**
+    * *Purpose:* Probing question to identify "must-have" features.
+* **Tell me about the situations in which you would still prefer to buy something brand new rather than looking for it in a university exchange network.**
+    * *Purpose:* Probing question to understand the boundaries and limitations of the solution.
 
-**3. Exchange Experience**
-
-* Have you ever lent, sold, or exchanged materials with another student informally?
-Purpose: Identify existing informal solutions.
-
-* What worked well and what didn’t in that experience?
-Purpose: Detect pain points and opportunities.
-
-**4. Trust & Safety**
-
-* What would make you feel confident when exchanging items with someone you don’t know?
-Purpose: Identify trust requirements.
-
-* What concerns would you have about meeting someone from the university for an exchange?
-Purpose: Surface safety and reliability issues.
-
-**5. Value Proposition**
-
-* What would motivate you more: saving money, helping other students, or convenience? Why?
-Purpose: Identify primary value driver.
-
-* In what situations would you not use a university-only marketplace?
-Purpose: Understand limitations and rejection cases.
-
-**6. Closing**
-
-* If this platform existed today, how do you think it would change student life at the university?
-Purpose: Capture perceived impact and desirability.
+#### 6. Closing
+* **In what ways do you think a tool like this would affect collaboration between students from different semesters or faculties?**
+    * *Purpose:* General curiosity to capture perceived social impact and desirability.
+* **If the system for exchanging materials at the university doesn't change at all, how do you visualize that affecting your finances or organization in the coming semesters?**
+    * *Purpose:* Focused curiosity to understand the long-term problem framing.
+* **Is there anything else about your experience obtaining or offloading academic materials that we haven't mentioned and that you consider important?**
+    * *Purpose:* Open question to capture unexpected insights.
 
 ### Interview summary
 
