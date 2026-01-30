@@ -239,6 +239,29 @@ The full interview recording is available here:
 # Alejandra Fruto - University marketplace / bartering app
 ## Interview structure  
 **Conducted by: Alejandra Fruto**
+1. Introduction & Context
+What is your name?
+What program do you study and which semester are you currently in?
+As a student, how often do you need to buy things for your academic or personal life (for example: study materials, technology, furniture, appliances, etc.)?
+Are there specific moments during the semester or the year when these needs tend to increase (for example: start of semester, moving periods, end of semester)?
+
+2. Current Behavior
+When you need to buy something as a student (academic materials or other items), where do you usually look for it or obtain it?
+Have you ever bought or sold second-hand items with other students? What types of items, and how was the experience?
+When you no longer need something (course materials, technology, furniture, or other items), what do you usually do with it?
+
+
+3. Pain Points
+What concerns, if any, make you hesitant to buy second-hand items from other students?
+How do factors like price, quality, or trust influence your decision to buy something used versus new?
+
+4. Reuse, Waste & Value
+How do you feel about reusing items that other students no longer need?
+What prevents items that students no longer use from being reused by others
+
+5. Wrap-up
+Are there specific items in your community that are commonly bought or sold? If so, how does that exchange usually happen?
+
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
