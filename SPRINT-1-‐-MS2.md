@@ -22,7 +22,11 @@ The existing marketplaces do not provide the required alternatives to find the s
 
 <br>
 
+---
+
 The next part will contain one interview structure for each problem, alongside the respective transcript and summary for each interview. All interview recordings can be accessed through [this link](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2).
+
+---
 
 # Juan David Torres - Food waste in Bogota
 ### Interview structure
@@ -100,6 +104,8 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 | 2 | The user spends a significant part of his income on food consumed outside | He eats breakfast at home occasionally but eats lunch and dinner outside most days; he openly acknowledges financial impact with a resigned tone | Time constraints and mental workload outweigh cost concerns; food purchases are a trade-off to maintain focus and work rhythm | Salaried student-worker, financially conscious but prioritizes time and mental ease |
 | 3 | The user observes and reflects critically on food waste in restaurants | He notices large amounts of food being thrown away, speaks with frustration, and references direct work experience in a restaurant | His firsthand exposure makes the problem more visible and emotionally impactful; he questions inefficient systems and lack of redistribution | Restaurant worker, socially aware, environmentally conscious, observant of systemic issues |
 | 4 | The user evaluates buying food that is close to expiration with caution | He shows rational but skeptical behavior, weighing food safety, quality, and trust in restaurant processes; he expresses concern but openness | Fear of food spoiling due to low cooking frequency and lack of trust in restaurant handling motivates cautious decision-making | Rational consumer, risk-aware, low-frequency cook, values safety and transparency |
+
+---
 
 # Silvana Echeverry – Los Andes Parking
 
@@ -229,12 +235,13 @@ The full interview recording is available here:
 | 2 | The user arrives at the university without knowing if there will be available parking spots and starts searching for a place to park. | He feels stressed and anxious, already mentally overloaded with academic responsibilities before the day even begins. | The lack of real-time information creates uncertainty, which amplifies stress when combined with academic pressure and time constraints. | Engineering student who regularly commutes to the university by car several days a week. |
 | 3 | The user waits in line or drives around the university looking for parking, sometimes for extended periods of time. | He feels frustrated and perceives the process as inefficient and mentally exhausting, especially when he knows he may arrive late to class. | Time spent parking directly competes with academic tasks, making the user feel that his time is being wasted before starting his academic activities. | Engineering student who regularly commutes to the university by car several days a week. |
 | 4 | The user decides not to enter the parking lot and either leaves or avoids bringing his car altogether due to long lines and uncertainty. | He feels resigned and disappointed, choosing to give up rather than risk losing more time and increasing stress. | Repeated negative experiences make parking feel unreliable, leading the user to change his transportation habits to reduce stress. | Engineering student who regularly commutes to the university by car several days a week. |
-
-# Daniel Bolivar - University marketplace / bartering app (2)
+---
+# Alejandra Fruto - University marketplace / bartering app
 ## Interview structure  
-**Conducted by: Daniel Bolivar**
+**Conducted by: Alejandra Fruto**
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
 The full interview recording is available here: 
 ## Interview transcript
 ## What, How, Why Analysis
@@ -245,4 +252,63 @@ The full interview recording is available here:
 | 2 | |  | |  |
 | 3 | |  | |  |
 | 4 | |  | |  |
+
+---
+# Juan Esteban Rios - University gastronomic offer
+## Interview structure  
+**Conducted by: Juan Esteban Rios**
+## Interview summary
+The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
+The full interview recording is available here: 
+## Interview transcript
+## What, How, Why Analysis
+
+| Situation | What? | How? | Why? | Who? |
+|----------|------|------|------|------|
+| 1 | |  | |  |
+| 2 | |  | |  |
+| 3 | |  | |  |
+| 4 | |  | |  |
+
+--- 
+# Daniel Bolivar - University marketplace / bartering app (2)
+## Interview structure  
+**Conducted by: Daniel Bolivar**
+## Interview summary
+The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
+The full interview recording is available here: 
+## Interview transcript
+## What, How, Why Analysis
+
+| Situation | What? | How? | Why? | Who? |
+|----------|------|------|------|------|
+| 1 | |  | |  |
+| 2 | |  | |  |
+| 3 | |  | |  |
+| 4 | |  | |  |
+
+
+---
+
+# Jose Alejandro Ovalle - Los Andes Parking App (2)
+## Interview structure  
+**Conducted by: Jose Alejandro Ovalle **
+## Interview summary
+The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
+The full interview recording is available here: 
+## Interview transcript
+## What, How, Why Analysis
+
+| Situation | What? | How? | Why? | Who? |
+|----------|------|------|------|------|
+| 1 | |  | |  |
+| 2 | |  | |  |
+| 3 | |  | |  |
+| 4 | |  | |  |
+
+--- 
+
 
