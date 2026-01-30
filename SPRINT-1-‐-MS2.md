@@ -319,25 +319,25 @@ The full interview recording is available here:
 ## Interview structure  
 **Conducted by: Jose Alejandro Ovalle**
 
-## 1. Introduction & Context
-- What’s your role at the university, and how often do you come by car in a typical week?
-- What usually influences your choice to come by car versus using another way to get to campus?
+1. Introduction & Context
+- When was the last time you came to campus by car, and what was the reason that day?
+- In a normal week, what kinds of days make you think “today I need to drive”?
 
-## 2. Current Experience
-- How would you describe your typical experience when trying to park at the university?
-- Can you walk me through what usually happens from the moment you arrive near campus until you either park or decide to leave?
+2. Current Experience
+- When you approach the university, what do you usually notice first about the parking situation?
+- Describe what you typically do in the first 5–10 minutes after you arrive near the parking entrance.
 
-## 3. Pain Points
-- What part of the parking process feels most frustrating or difficult for you, and why?
-- Tell me about a time parking didn’t work out (you left or changed plans). What caused that?
+3. Pain Points
+- What moment in the process makes you feel like you’re losing the most time or control?
+- What’s the biggest trade-off you feel you’re making when you decide to try parking (for example: time vs comfort, stress vs convenience)?
 
-## 4. Information & Decision-Making
-- What do you typically look at or consider to decide whether to enter the parking lot or not?
-- When you’re unsure about what will happen, what do you usually do instead?
+4. Information & Decision-Making
+- What personal “rule of thumb” do you use to decide whether to keep trying or stop and switch plans?
+- How do you usually find out what parking is like that day (past experience, friends, observation, etc.), if at all?
 
-## 5. Wrap-up
-- If you could change one thing about the parking experience, what would it be?
-- If the situation stays the same, how do you think it would affect your routine in the future?
+5. Wrap-up
+- If parking became slightly worse next semester, what would you change first in your routine?
+- What would a “good parking day” look like for you, even if it’s not perfect?
 
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
