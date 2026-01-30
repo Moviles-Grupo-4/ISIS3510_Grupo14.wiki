@@ -325,3 +325,24 @@ This journey map illustrates the process a student follows to obtain academic ma
 This journey map represents a student’s experience when deciding whether to bring a car to campus and attempting to park at the university. The objective is to show how uncertainty and lack of information increase stress throughout the journey, and to demonstrate how real-time parking information could improve decision-making, reduce stress, and influence long-term transportation behavior.
 
 ---
+
+# Brainstorming Process and Derived Solutions (C2)
+
+### Brainstorming Process Description
+
+We began the ideation phase with an open brainstorming session based directly on the situations, interviews, and journey maps previously developed. During this **divergent phase**, all team members freely proposed ideas without filtering, aiming to explore a wide solution space connected to user needs, pain points, and opportunities identified in the journey maps.
+
+Once all ideas were generated, we moved into a **convergent phase**, where we organized and classified the ideas into four categories. This categorization helped us evaluate feasibility, user value, internal bias, and potential impact, allowing us to better understand which ideas were realistic to pursue and which ones represented aspirational or high-risk opportunities.
+
+
+### Brainstorming Stages and Idea Classification
+
+| Stage | Description of the Stage | Post-it Ideas |
+|------|--------------------------|---------------|
+| **Rational** | Ideas considered feasible and realistic to implement in the short to medium term, aligned with user needs and technical constraints. These ideas focus on extending or improving existing marketplace functionalities. | - Section for occasional tasks<br>- Fiverr for Uniandes students<br>- Entrepreneurship section<br>- Extend the marketplace to personal items<br>- Table reservations with discounts<br>- Add real estate/property listings |
+| **Darling** | Ideas that the team found internally attractive or innovative, but that may not directly address the core user problem or may add unnecessary complexity. | - Match with restaurants<br>- Enter the university using a watch or phone<br>- Weekly restaurant recommendations<br>- Forum of specialists for reviews |
+| **Long Shot** | High-risk or complex ideas that would be difficult to implement but could provide high value or differentiation if successful. | - Accumulate miles for purchases<br>- Contactless payment<br>- Franchise offers<br>- Grab and go |
+| **Likely to Delight** | Ideas strongly oriented toward enhancing user experience and satisfaction, with high perceived value for users and relatively low complexity. | - Loyalty program (e.g., buy X, get 1 free)<br>- Find people to go eat with<br>- User verification system using color identifiers |
+
+
+This structured brainstorming approach allowed us to move from broad idea generation to a more focused set of solution directions, ensuring that the proposed solutions are grounded in user research while still leaving room for innovation and long-term exploration.
