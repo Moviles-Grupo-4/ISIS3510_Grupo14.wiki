@@ -106,7 +106,7 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 ## Interview structure  
 **Conducted by: Silvana Echeverry**
 
-** 1. Introduction & Context **
+**1. Introduction & Context**
 
 - Can you tell me your role at the university and how often you come by car?
   Purpose: Get to know the interviewee and usage frequency.
@@ -118,7 +118,7 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
   Purpose: Identify avoidance or substitution behavior.
 
 
-** 2. Current Experience **
+**2. Current Experience**
 
 - How would you describe your typical experience when trying to park at the university?  
   Purpose: Understand the current parking experience.
@@ -129,7 +129,7 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 - What usually happens from the moment you arrive near the university until you either park or leave? 
   Purpose: Map the full parking journey.
 
-** 3. Pain Points **
+**3. Pain Points**
 
 - What is the most frustrating part of the parking process for you? 
   Purpose: Identify main pain points.
@@ -148,7 +148,7 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 - When you don’t have that information, what do you usually do instead?
   Purpose: Understand coping strategies.
 
-** 5. Wrap-up **
+**5. Wrap-up **
 
 - Is there anything else that could improve your parking experience?  
   Purpose: Collect additional ideas.
