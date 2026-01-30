@@ -324,7 +324,7 @@ The full interview recording is available here:
 - In a normal week, what kinds of days make you think “today I need to drive”?
 - What usually stops you from driving on days you originally considered it?
 
-## 2. Current Experience
+2. Current Experience
 - When you approach the university, what do you usually notice first about the parking situation?
 - Describe what you typically do in the first 5–10 minutes after you arrive near the parking entrance.
 - How do you decide where to go next while you’re trying to park (stay, move, loop around, leave)?
