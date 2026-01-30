@@ -103,71 +103,58 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 
 # Silvana Echeverry – Los Andes Parking
 
----
-
 ## Interview structure  
 **Conducted by: Silvana Echeverry**
 
----
+** 1. Introduction & Context **
 
-### 1. Introduction & Context
+- Can you tell me your role at the university and how often you come by car?
+  Purpose: Get to know the interviewee and usage frequency.
 
-- **Can you tell me your role at the university and how often you come by car?**  
-  *Purpose: Get to know the interviewee and usage frequency.*
+- At what times do you usually try to park at the university? 
+  Purpose: Understand peak usage.
 
-- **At what times do you usually try to park at the university?**  
-  *Purpose: Understand peak usage.*
+- On the days when you don’t come by car, what usually influences that decision?
+  Purpose: Identify avoidance or substitution behavior.
 
-- **On the days when you don’t come by car, what usually influences that decision?**  
-  *Purpose: Identify avoidance or substitution behavior.*
 
----
+** 2. Current Experience **
 
-### 2. Current Experience
+- How would you describe your typical experience when trying to park at the university?  
+  Purpose: Understand the current parking experience.
 
-- **How would you describe your typical experience when trying to park at the university?**  
-  *Purpose: Understand the current parking experience.*
+- How long do you usually wait before finding a parking spot? 
+  Purpose: Quantify waiting time.
 
-- **How long do you usually wait before finding a parking spot?**  
-  *Purpose: Quantify waiting time.*
+- What usually happens from the moment you arrive near the university until you either park or leave? 
+  Purpose: Map the full parking journey.
 
-- **What usually happens from the moment you arrive near the university until you either park or leave?**  
-  *Purpose: Map the full parking journey.*
+** 3. Pain Points **
 
----
+- What is the most frustrating part of the parking process for you? 
+  Purpose: Identify main pain points.
 
-### 3. Pain Points
+- Have you ever decided not to park at the university because of uncertainty or long lines?  
+  Purpose: Validate the impact of the problem.
 
-- **What is the most frustrating part of the parking process for you?**  
-  *Purpose: Identify main pain points.*
+- How does the parking situation affect your stress level or mood before starting your day? 
+  Purpose: Capture emotional impact.
 
-- **Have you ever decided not to park at the university because of uncertainty or long lines?**  
-  *Purpose: Validate the impact of the problem.*
+**4. Information Needs**
 
-- **How does the parking situation affect your stress level or mood before starting your day?**  
-  *Purpose: Capture emotional impact.*
+- What information would help you decide whether to enter the parking lot or not?  
+  Purpose: Identify key data needs.
 
----
+- When you don’t have that information, what do you usually do instead?
+  Purpose: Understand coping strategies.
 
-### 4. Information Needs
+** 5. Wrap-up **
 
-- **What information would help you decide whether to enter the parking lot or not?**  
-  *Purpose: Identify key data needs.*
+- Is there anything else that could improve your parking experience?  
+  Purpose: Collect additional ideas.
 
-- **When you don’t have that information, what do you usually do instead?**  
-  *Purpose: Understand coping strategies.*
-
----
-
-### 5. Wrap-up
-
-- **Is there anything else that could improve your parking experience?**  
-  *Purpose: Collect additional ideas.*
-
-- **If the parking situation stays the same, how do you think it would affect your future routines at the university?**  
-  *Purpose: Understand long-term impact.*
-
----
+- If the parking situation stays the same, how do you think it would affect your future routines at the university?**  
+  Purpose: Understand long-term impact.
 
 ## Interview summary
 
@@ -190,8 +177,6 @@ The full interview recording is available here:
 **Silvana:** I’m really good, thank you. Today I’m going to ask you a few questions to better understand the parking experience at the university. Are you ready?  
 **Nicolás:** Yes, I’m ready.
 
-### Introduction & Context
-
 **Silvana:** Can you tell me your role at the university and how often you come by car?  
 **Nicolás:** I’m an engineering student at the university. I usually come by car four days a week because I think it’s the fastest and safest way to get there.
 
@@ -200,8 +185,6 @@ The full interview recording is available here:
 
 **Silvana:** On the days when you don’t come by car, what usually influences that decision?  
 **Nicolás:** Mostly the uncertainty about parking. If I feel that I’m going to waste a lot of time searching for a spot or that I will arrive late, I sometimes prefer to use another form of transportation.
-
-### Current Experience
 
 **Silvana:** How would you describe your typical experience when trying to park at the university?  
 **Nicolás:** I would describe it as a very stressful experience. When I arrive at the university, I’m already thinking about my classes, projects, and other responsibilities. Then I start wondering if there will be any parking spots available, and that uncertainty generates a lot of stress.
@@ -212,8 +195,6 @@ The full interview recording is available here:
 **Silvana:** What usually happens from the moment you arrive near the university until you either park or leave?  
 **Nicolás:** First, I approach the parking entrance. Depending on the day, I sometimes see a very long line of cars. Immediately, I start to worry because I don’t know if there will be parking spots available. After that, I usually drive around the university looking for other parking options, and eventually I either find a spot or decide to leave.
 
-### Pain Points
-
 **Silvana:** What is the most frustrating part of the parking process for you?  
 **Nicolás:** The most frustrating part is the uncertainty. Not knowing whether there are available spots makes everything more stressful than it should be.
 
@@ -223,15 +204,11 @@ The full interview recording is available here:
 **Silvana:** How does the parking situation affect your stress level or mood before starting your day?  
 **Nicolás:** It definitely increases my stress level. If I struggle to park, I know I will arrive late to my classes, feel rushed, and start my day in a bad mood even before my first class begins.
 
-### Information Needs
-
 **Silvana:** What information would help you decide whether to enter the parking lot or not?  
 **Nicolás:** Real-time information about available parking spots would be very useful. Also, knowing the estimated waiting time when there is a line would help me decide whether I should wait, look for another parking option, or use a different type of transportation.
 
 **Silvana:** When you don’t have that information, what do you usually do instead?  
 **Nicolás:** When I don’t have that information, I usually take the risk and try to enter. If the situation looks really bad, I start thinking about other options like street parking or nearby parking lots.
-
-### Wrap-up
 
 **Silvana:** Is there anything else that could improve your parking experience?  
 **Nicolás:** In my opinion, having a digital system that shows real-time parking availability for each parking lot would significantly improve the experience.
@@ -242,11 +219,9 @@ The full interview recording is available here:
 **Silvana:** Thank you so much for your time. I will be in touch with you.  
 **Nicolás:** Thank you.
 
----
 
 **Note:** This transcription was modified using generative artificial intelligence (GAI) to eliminate stop words, correct spelling and grammar, and improve clarity and coherence, without altering the original meaning of the interview.
 
----
 
 ## What, How, Why Analysis
 
