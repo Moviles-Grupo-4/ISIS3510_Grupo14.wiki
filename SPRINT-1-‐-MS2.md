@@ -344,6 +344,61 @@ The full interview recording is available here:
 - What would a “good parking day” look like for you, even if it’s not perfect?
 - Is there anything we didn’t ask that you think is important about the parking experience at Los Andes?
 
+ose: Hi Ana, thanks for meeting with me today. How are you?
+Ana: Hi Jose, I’m doing well, thank you. How about you?
+Jose: I’m doing well too, thanks. My name is Jose, I’m a Systems Engineering student, and I’m working on a project to better understand the parking experience at Universidad de los Andes. And just to present you as well, Ana is a Medical student here at the university.
+Ana: Yes, that’s right.
+
+Jose: Before we start, I want to explain the purpose of this interview. I’m talking with students to understand the general parking experience at Los Andes, what it’s like, what people usually do, and how it affects their routines. This is not about proposing solutions today, it’s only about understanding your experience. There are no right or wrong answers. Is it okay if I take notes while we talk?
+Ana: Yes, that’s totally fine.
+Jose: Perfect. Let’s begin.
+
+Jose: When was the last time you came to campus by car, and what was the reason that day?
+Ana: I came by car earlier this week. I had a packed schedule with classes and then something after, so driving felt like the fastest option.
+Jose: In a normal week, what kinds of days make you think, “today I need to drive”?
+Ana: Usually days when I have to go from one place to another quickly or I’m carrying things. Also if I’m running short on time.
+Jose: And what usually stops you from driving on days you originally considered it?
+Ana: If I suspect parking will be a mess. If I’ve heard it’s full or if I just don’t want to deal with the uncertainty, I’ll avoid it.
+
+Jose: Now I’d like to focus on what it feels like when you actually try to park. When you approach the university, what do you usually notice first about the parking situation?
+Ana: I look for the line, like how many cars are waiting and whether it’s moving.
+Jose: Describe what you typically do in the first 5 to 10 minutes after you arrive near the parking entrance.
+Ana: I slow down, check where the line starts, and decide if I’m joining it or if I should circle around a bit to see if it improves. Sometimes I’ll text someone or just try to estimate how long it’ll take.
+Jose: How do you decide where to go next while you’re trying to park, like whether to stay, move around, or leave?
+Ana: It depends on the line and how urgent my timing is. If I’m early enough, I’ll wait. If I’m close to being late, I’ll rethink it pretty quickly.
+
+Jose: Thinking about that process, what moment makes you feel like you’re losing the most time or control?
+Ana: The waiting without knowing how long it will be. You’re just stuck and you don’t know if it’s five minutes or twenty.
+Jose: What’s the biggest trade-off you feel you’re making when you decide to try parking?
+Ana: Time versus convenience. Driving is convenient, but you can lose a lot of time trying to park. And stress too, sometimes it’s not worth it.
+Jose: Is there any part of the experience that feels especially unfair or unpredictable?
+Ana: It feels unpredictable because two days that look similar can end up totally different. Sometimes the line looks short but you barely move, and sometimes it moves fast. You can’t really tell.
+
+Jose: I want to understand how you make decisions in that uncertainty. Do you have a personal rule of thumb to decide whether to keep trying or switch plans?
+Ana: Yes. If the line is already long and not moving, I won’t wait too long. I kind of give myself a limit. If I don’t see progress in a few minutes, I start thinking of other options.
+Jose: How do you usually figure out what parking will be like that day? Do you rely on observation, past experience, friends, anything like that?
+Ana: Mostly observation and past experience. Sometimes friends mention it, but it’s usually just me arriving and seeing what it looks like.
+Jose: What’s the earliest point where you feel confident about your decision, like “I’m entering,” “I’m waiting,” or “I should leave”?
+Ana: Usually right when I see the entrance area. If it’s clearly crowded, I feel confident I should avoid it. If it’s calm, I’ll commit to entering. But when it’s in between, I’m not confident at all.
+
+Jose: Let’s talk about how this affects your day. When parking is difficult, what changes for you afterward?
+Ana: I arrive stressed, sometimes late, and it affects how I start the day. I feel like I’m already behind before class begins.
+Jose: Does it ever change your routine long-term, like choosing different arrival times or different days to drive?
+Ana: Yes, definitely. Sometimes I try to arrive much earlier just to avoid the rush. Or I decide not to drive on certain days because I know it’s usually worse.
+Jose: When you choose not to park, what do you usually do instead?
+Ana: If I’m close enough, I might look for somewhere else to leave the car and walk, or I’ll switch to another way to get there if I haven’t left home yet. But if I’m already there, I usually have to improvise.
+
+Jose: I’m going to wrap up with a few final questions. If parking became slightly worse next semester, what would you change first in your routine?
+Ana: I’d probably drive less. I’d plan around not using the parking lot unless it was absolutely necessary.
+Jose: What would a good parking day look like for you, even if it’s not perfect?
+Ana: A day where I can enter without a long line and find a spot without circling forever. Even a short wait is fine if it feels predictable.
+Jose: Is there anything we didn’t ask that you think is important about the parking experience at Los Andes?
+Ana: I think the main thing is that it’s not just time, it’s the uncertainty. If you knew what to expect, it would feel less stressful even if it still took time.
+Jose: That makes a lot of sense. Ana, thank you, this was really helpful. I appreciate you sharing the details.
+Ana: Of course.
+Jose: Great. That’s everything from my side. Have a good day and thanks again.
+Ana: You too, bye
+
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
