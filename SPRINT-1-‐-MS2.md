@@ -318,6 +318,40 @@ The full interview recording is available here:
 # Jose Alejandro Ovalle - Los Andes Parking App (2)
 ## Interview structure  
 **Conducted by: Jose Alejandro Ovalle**
+# Los Andes Parking App — Interview Guide
+
+## 1. Introduction & Context
+- **Q1:** What’s your relationship with the university (student/staff/visitor), and what does a typical day on campus look like for you?
+- **Q2:** How often do you *plan* to come by car in a normal week, and how often do you actually come by car?
+- **Q3:** What are the main reasons you choose to come by car instead of another option?
+- **Q4:** When do you usually arrive on campus, and how flexible is your arrival time?
+
+## 2. Current Experience
+- **Q5:** Walk me through your last parking attempt step-by-step (from approaching campus to parking or leaving).
+- **Q6:** At what point do you realize it will be easy or difficult to park today? What signals do you use?
+- **Q7:** While waiting, what do you typically do (stay in line, circle around, check your phone, message someone, etc.)?
+- **Q8:** What’s the shortest, typical, and worst waiting time you’ve experienced before parking?
+
+## 3. Pain Points
+- **Q9:** Which part is the most frustrating: uncertainty, the line, entering, finding a spot, or leaving later? Why?
+- **Q10:** Tell me about a time you decided not to park—what made you give up?
+- **Q11:** How does parking uncertainty affect your punctuality or schedule (arriving late, missing things, leaving early, buffer time)?
+- **Q12:** Does the parking situation affect your stress or mood before class? How?
+
+## 4. Information & Feature Needs (App-focused)
+- **Q13:** Before deciding to enter, what information would help you most (full/available, estimated wait time, line length, prediction, etc.)?
+- **Q14:** How accurate would that information need to be for you to trust it?
+- **Q15:** Would you use statistics or trends (e.g., “Tuesdays at 10am is usually full”)? What would you do differently?
+- **Q16:** How do you feel about a reservation system? When would you reserve and what rules would feel fair?
+- **Q17:** Would you prefer a simple status (green/yellow/red) or detailed numbers (minutes, spots left)? Why?
+- **Q18:** If parking is full, what alternatives would you want the app to suggest (nearby options, drop-off, transport tips, walk time)?
+
+## 5. Wrap-up
+- **Q19:** If you could change one thing about the parking experience (without building more parking), what would it be?
+- **Q20:** What would make you stop using the parking lot completely? What would make you use it more often?
+- **Q21:** If nothing changes this semester, how do you think your routine will adapt?
+- **Q22:** Is there anything we didn’t ask that you think is important about parking at Los Andes?
+
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
