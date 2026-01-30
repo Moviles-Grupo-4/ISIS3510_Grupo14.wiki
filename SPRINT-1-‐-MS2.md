@@ -148,7 +148,7 @@ The 5-minute recording of the interview can be accessed using the OneDrive link 
 - When you don’t have that information, what do you usually do instead?
   Purpose: Understand coping strategies.
 
-**5. Wrap-up **
+**5. Wrap-up**
 
 - Is there anything else that could improve your parking experience?  
   Purpose: Collect additional ideas.
@@ -163,8 +163,6 @@ The 5-minute summary recording of the interview can be accessed here:
 
 The full interview recording is available here:  
 [Full interview recording](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2Fsilvana%20echeverry%20%2D%20interview%2Ffull%20interview%2Em4a)
-
----
 
 ## Interview transcript
 
@@ -231,3 +229,20 @@ The full interview recording is available here:
 | 2 | The user arrives at the university without knowing if there will be available parking spots and starts searching for a place to park. | He feels stressed and anxious, already mentally overloaded with academic responsibilities before the day even begins. | The lack of real-time information creates uncertainty, which amplifies stress when combined with academic pressure and time constraints. | Engineering student who regularly commutes to the university by car several days a week. |
 | 3 | The user waits in line or drives around the university looking for parking, sometimes for extended periods of time. | He feels frustrated and perceives the process as inefficient and mentally exhausting, especially when he knows he may arrive late to class. | Time spent parking directly competes with academic tasks, making the user feel that his time is being wasted before starting his academic activities. | Engineering student who regularly commutes to the university by car several days a week. |
 | 4 | The user decides not to enter the parking lot and either leaves or avoids bringing his car altogether due to long lines and uncertainty. | He feels resigned and disappointed, choosing to give up rather than risk losing more time and increasing stress. | Repeated negative experiences make parking feel unreliable, leading the user to change his transportation habits to reduce stress. | Engineering student who regularly commutes to the university by car several days a week. |
+
+# Daniel Bolivar - University marketplace / bartering app (2)
+## Interview structure  
+**Conducted by: Daniel Bolivar**
+## Interview summary
+The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
+## Interview transcript
+## What, How, Why Analysis
+
+| Situation | What? | How? | Why? | Who? |
+|----------|------|------|------|------|
+| 1 | |  | |  |
+| 2 | |  | |  |
+| 3 | |  | |  |
+| 4 | |  | |  |
+
