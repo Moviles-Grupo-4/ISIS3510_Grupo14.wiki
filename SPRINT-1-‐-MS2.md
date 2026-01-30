@@ -74,7 +74,7 @@ Purpose: Identify key value drivers.
 
 ### Interview summary
 
-The 5-minute recording of the interview can be accessed using the OneDrive link [provided previously](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2)
+The 5-minute recording of the interview can be accessed using the OneDrive link [provided previously](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2).
 
 ### Interview transcript:
 
