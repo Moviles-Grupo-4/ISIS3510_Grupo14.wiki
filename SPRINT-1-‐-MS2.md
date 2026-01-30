@@ -344,6 +344,8 @@ The full interview recording is available here:
 - What would a “good parking day” look like for you, even if it’s not perfect?
 - Is there anything we didn’t ask that you think is important about the parking experience at Los Andes?
 
+##Interview Transcript
+
 Jose: Hi Ana, thanks for meeting with me today. How are you? 
  
 Ana: Hi Jose, I’m doing well, thank you. How about you?  
