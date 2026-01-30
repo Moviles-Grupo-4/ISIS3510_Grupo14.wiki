@@ -322,22 +322,27 @@ The full interview recording is available here:
 1. Introduction & Context
 - When was the last time you came to campus by car, and what was the reason that day?
 - In a normal week, what kinds of days make you think “today I need to drive”?
+- What usually stops you from driving on days you originally considered it?
 
-2. Current Experience
+## 2. Current Experience
 - When you approach the university, what do you usually notice first about the parking situation?
 - Describe what you typically do in the first 5–10 minutes after you arrive near the parking entrance.
+- How do you decide where to go next while you’re trying to park (stay, move, loop around, leave)?
 
 3. Pain Points
 - What moment in the process makes you feel like you’re losing the most time or control?
-- What’s the biggest trade-off you feel you’re making when you decide to try parking (for example: time vs comfort, stress vs convenience)?
+- What’s the biggest trade-off you feel you’re making when you decide to try parking (time vs comfort, stress vs convenience, etc.)?
+- What part of the experience feels most unfair or unpredictable, if any?
 
 4. Information & Decision-Making
-- What personal “rule of thumb” do you use to decide whether to keep trying or stop and switch plans?
-- How do you usually find out what parking is like that day (past experience, friends, observation, etc.), if at all?
+- What personal “rule of thumb” do you use to decide whether to keep trying or switch plans?
+- How do you usually figure out what parking will be like that day (observation, past experience, friends, etc.)?
+- What’s the earliest point where you feel confident about your decision (enter, wait, or leave)?
 
 5. Wrap-up
 - If parking became slightly worse next semester, what would you change first in your routine?
 - What would a “good parking day” look like for you, even if it’s not perfect?
+- Is there anything we didn’t ask that you think is important about the parking experience at Los Andes?
 
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
