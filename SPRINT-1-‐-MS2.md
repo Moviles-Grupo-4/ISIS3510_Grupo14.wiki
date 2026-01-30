@@ -72,7 +72,7 @@ Purpose: Identify key value drivers.
 
 The 5-minute recording of the interview can be accessed using the OneDrive link provided previously, or directly through this [link](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_torresa1_uniandes_edu_co/IQDvYKxdwQK8SJGZHn-j49VNAT8v2cLbfRXIPjhclymBRN4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=plQxWW).
 
-#### Interview transcript:
+### Interview transcript:
 
 **Interviewer:** Well, tell us a bit about yourself: who you are and what you do at university.  
 **Maximiliano:** Hi, I’m Maximiliano, a student at the Institute of Mathematics and Systems Engineering. I also work as a Support Engineer for Blend in Colombia. Currently, my role at Blend is as a Junior Data Analyst, working on a project related to energy companies.
