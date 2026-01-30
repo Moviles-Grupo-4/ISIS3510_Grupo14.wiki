@@ -22,7 +22,6 @@ The existing marketplaces do not provide the required alternatives to find the s
 
 <br>
 
-# Interview structure & Summary
 The next part will contain one interview structure for each problem, alongside the respective transcript and summary for each interview. All interview recordings can be accessed through [this link](https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgA5YZAotoXFRZ1zPwRm_45-AZRxtiuAaBa_okEg66clG58?e=OMbcV2).
 
 # Juan David Torres - Food waste in Bogota
