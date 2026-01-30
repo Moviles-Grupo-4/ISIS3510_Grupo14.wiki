@@ -318,7 +318,6 @@ The full interview recording is available here:
 # Jose Alejandro Ovalle - Los Andes Parking App (2)
 ## Interview structure  
 **Conducted by: Jose Alejandro Ovalle**
-# Los Andes Parking App — Interview Guide
 
 ## 1. Introduction & Context
 - **Q1:** What’s your relationship with the university (student/staff/visitor), and what does a typical day on campus look like for you?
@@ -352,6 +351,7 @@ The full interview recording is available here:
 - **Q21:** If nothing changes this semester, how do you think your routine will adapt?
 - **Q22:** Is there anything we didn’t ask that you think is important about parking at Los Andes?
 
+# Los Andes Parking App — Interview Guide
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
