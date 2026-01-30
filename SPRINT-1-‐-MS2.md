@@ -339,18 +339,18 @@ Once all ideas were generated, we moved into a **convergent phase**, where we or
 
 | Stage | Description of the Stage | Post-it Ideas | Proof of Work |
 |-------|--------------------------|---------------|---------------|
-| **Rational** | Ideas considered feasible and realistic to implement in the short to medium term, aligned with user needs and technical constraints. These ideas focus on extending or improving existing marketplace functionalities. | - Section for occasional tasks<br>- Fiverr for Uniandes students<br>- Entrepreneurship section<br>- Extend the marketplace to personal items<br>- Table reservations with discounts<br>- Add real estate/property listings | Photos of post-its on grey MacBook 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8cf3e01a-ba4a-4a23-82ee-f8517c27ad65" />
- |
-| **Darling** | Ideas that the team found internally attractive or innovative, but that may not directly address the core user problem or may add unnecessary complexity. | - Match with restaurants<br>- Enter the university using a watch or phone<br>- Weekly restaurant recommendations<br>- Forum of specialists for reviews | Photos labeled under “Darling” 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a43370d2-d293-4370-9259-6dbf55df9261" />
-|
-| **Long Shot** | High-risk or complex ideas that would be difficult to implement but could provide high value or differentiation if successful. | - Accumulate miles for purchases<br>- Contactless payment<br>- Franchise offers<br>- Grab and go | Photos labeled under “Long Shot” 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cbf537ca-3c17-469f-a8fa-53052be8e001" />
- |
-| **Likely to Delight** | Ideas strongly oriented toward enhancing user experience and satisfaction, with high perceived value for users and relatively low complexity. | - Loyalty program (e.g., buy X, get 1 free)<br>- Find people to go eat with<br>- User verification system using color identifiers | Photos on black OMEN laptop 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/594a3627-f97a-45db-909b-38e6c0ad1841" />
- |
+| **Rational** | Ideas considered feasible and realistic to implement in the short to medium term, aligned with user needs and technical constraints. These ideas focus on extending or improving existing marketplace functionalities. | - Section for occasional tasks<br>- Fiverr for Uniandes students<br>- Entrepreneurship section<br>- Extend the marketplace to personal items<br>- Table reservations with discounts<br>- Add real estate/property listings | Photos of post-its on grey MacBook |
+| **Darling** | Ideas that the team found internally attractive or innovative, but that may not directly address the core user problem or may add unnecessary complexity. | - Match with restaurants<br>- Enter the university using a watch or phone<br>- Weekly restaurant recommendations<br>- Forum of specialists for reviews | Photos labeled under “Darling” |
+| **Long Shot** | High-risk or complex ideas that would be difficult to implement but could provide high value or differentiation if successful. | - Accumulate miles for purchases<br>- Contactless payment<br>- Franchise offers<br>- Grab and go | Photos labeled under “Long Shot” |
+| **Likely to Delight** | Ideas strongly oriented toward enhancing user experience and satisfaction, with high perceived value for users and relatively low complexity. | - Loyalty program (e.g., buy X, get 1 free)<br>- Find people to go eat with<br>- User verification system using color identifiers | Photos on black OMEN laptop |
 
+Photos of post-its on grey MacBook: 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/89b5fd17-3ffe-483a-b444-e4e5fe510208" />
+Photos labeled under “Darling”: 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cbd57f2f-6a4f-41de-89db-f54aa6505e7c" />
+Photos labeled under “Long Shot”: 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8bf1fd8c-cdaf-41b7-b75d-300dd1c99685" />
+Photos on black OMEN laptop :
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8c9532b1-ade2-4eec-b639-75999ed57ef6" />
 
 This structured brainstorming approach allowed us to move from broad idea generation to a more focused set of solution directions, ensuring that the proposed solutions are grounded in user research while still leaving room for innovation and long-term exploration.
