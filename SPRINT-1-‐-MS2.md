@@ -316,11 +316,11 @@ The full interview recording is available here:
 - The journey maps can be accessed through the following link:  
   https://www.canva.com/design/DAG_zqTBAz0/TAoPU9TGZAbqD0J1tX9fzA/edit
 
-**Journey Map 1 – University Marketplace**
+## **Journey Map 1 – University Marketplace**
 <img width="940" height="664" alt="image" src="https://github.com/user-attachments/assets/1ad9e97d-7fe8-465a-acdc-d1026632c8e1" />
 This journey map illustrates the process a student follows to obtain academic materials through a university marketplace, from the moment a course need arises to the reuse of materials after use. The objective is to highlight pain points related to cost, trust, and accessibility, and to identify opportunities for a centralized, student-focused marketplace that reduces waste and uncertainty.
 
-**Journey Map 2 – Parking App**
+## **Journey Map 2 – Parking App**
 <img width="939" height="658" alt="image" src="https://github.com/user-attachments/assets/d70baf4d-0c2a-4c20-bc57-3ea34b6f69c7" />
 This journey map represents a student’s experience when deciding whether to bring a car to campus and attempting to park at the university. The objective is to show how uncertainty and lack of information increase stress throughout the journey, and to demonstrate how real-time parking information could improve decision-making, reduce stress, and influence long-term transportation behavior.
 
