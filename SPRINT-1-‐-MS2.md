@@ -287,10 +287,12 @@ Purpose: Identify barriers to reuse within the student community.
 Purpose: Identify common marketplace items and existing exchange mechanisms.
 
 ## Interview summary
-<br>
-The 5-minute summary recording of the interview can be accessed here: [five min highlight](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Finterview%20summary%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed0023f84%2Dd5a5%2D46a0%2D91fa%2De2133fd2ff85)
-<br>
-The full interview recording is available here:  [full interview](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Ffull%20interview%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef0ca5012%2Df6f3%2D491d%2D87ee%2Dc393fcca2915)
+
+The 5-minute summary recording of the interview can be accessed here:
+[five min highlight](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Finterview%20summary%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed0023f84%2Dd5a5%2D46a0%2D91fa%2De2133fd2ff85)
+
+The full interview recording is available here:  
+[full interview](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Ffull%20interview%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef0ca5012%2Df6f3%2D491d%2D87ee%2Dc393fcca2915)
 
 ## Interview transcript
 
