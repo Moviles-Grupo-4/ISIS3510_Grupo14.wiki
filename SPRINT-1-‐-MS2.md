@@ -281,6 +281,42 @@ The full interview recording is available here:
 ## Interview structure  
 **Conducted by: Juan Esteban Rios**
 
+What is your role at the university, and how often do you eat in the areas surrounding campus?
+Purpose: Build an initial profile of the interviewee.  
+
+At what times of the day do you usually eat near the university (breakfast, lunch)? 
+Purpose: Understand general usage patterns.  
+
+How do you usually decide where to eat around the university? 
+Purpose: Identify the decision-making process. 
+
+What tools or sources do you use to find places to eat (friends, Instagram, Google Maps)?
+Purpose: Identify existing alternatives and potential competitors.
+
+Tell me about your preference between returning to familiar places or trying new ones. 
+Purpose: Understand openness to discovery without judgment.
+
+How would you describe your level of knowledge about the different food options available near campus?
+Purpose: Openly validate the problem.
+
+Have you ever chosen a place that did not meet your expectations? What happened?
+Purpose: Explore experiences of dissatisfaction or mismatch.
+
+What type of information do you find most useful when choosing a place to eat (menu, prices, hours, reviews, location)?
+Purpose: Define information priorities. 
+
+Is there anything else you think could improve your experience when eating near the university?
+Purpose: Capture additional insights openly.  
+
+If nothing changed in the current food options or in the way you choose them, how do you think this would affect your routine in the long term?
+Purpose: Understand long-term impact. 
+
+## Interview summary
+The 5-minute summary recording of the interview can be accessed here:
+The full interview recording is available here: 
+The full interview recording is available here: 
+## Interview transcript
+
 Hello, María Alejandra, how are you? Thank you for accepting the interview. 
 
 Thank you. 
@@ -325,12 +361,6 @@ Finally, to wrap up: if nothing changed in the current food options, in the way 
 
 The first thing that comes to mind is health. Clearly, the current offer isn’t very healthy. It depends a lot on what I choose, if I eat pizza five days a week, that would obviously be harmful to my health in the long run. However, I don’t see it as a very serious issue because the degree doesn’t last many years. Also, if I wanted, there was a time when I ordered delivery a lot through Rappi, which allowed me to choose more balanced meals. So overall, the main issue would be health, but I don’t feel it’s very serious in the long term. Great, thank you very much for your help and your time. Thank you for inviting me.
 
-
-## Interview summary
-The 5-minute summary recording of the interview can be accessed here:
-The full interview recording is available here: 
-The full interview recording is available here: 
-## Interview transcript
 ## What, How, Why Analysis
 
 | Situation | What? | How? | Why? | Who? |
