@@ -498,6 +498,202 @@ The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
 The full interview recording is available here: 
 ## Interview transcript
+
+Speaker 1 00:00:03
+Bueno, mucho gusto, mi nombre es Daniel Bolívar.
+Realmente voy a hacerte una entrevista el día de hoy para empezar antes de continuar.
+Tengo tu permiso para realizar una grabación.
+Claro que sí, muchas gracias.
+Bueno, para empezar, mi nombre es Daniel Bolívar, soy estudiante de séptimo semestre de la Universidad de los Andes y esto es para la para la materia de aplicaciones móviles.
+me gustaría que antes de que cualquier cosa te presentaras por favor.
+Speaker 2 00:00:33
+Mi nombre es Sebastián Alejandro Sarmiento Navas, mi estudiante de física e ingeniería de sistemas, cuarto semestre en las dos.
+Speaker 1 00:00:42
+¿Cuarto semestre en las dos?
+Ok.
+Speaker 2 00:00:43
+Pues este semestre sería el cuarto, sí.
+Speaker 1 00:00:46
+Ok, entiendo.
+Bueno ahora quiero hablar de una cosita muy específica y es de los materiales.
+¿Qué tan recurrente es que tengas que buscar materiales en clase, ya sea para algo de sistemas o para algo de física?
+Speaker 2 00:01:06
+Bastante poco, no es usual, al menos en estos momentos de las dos carreras que yo tenga que ir a buscar materiales, así que bastante poco probable.
+Speaker 3 00:01:15
+Que vaya a ir a buscarlos.
+Speaker 1 00:01:16
+Ok, y por ejemplo, con libros, con recursos literarios, ya sea porque sean de la materia, de carrera o porque sean para leer.
+Speaker 2 00:01:24
+En cuanto a recursos literarios, si el profesor no lo sube a bloque de donde se encuentra yo en la biblioteca virtual, bueno, usualmente virtual, no suelo ir a la física porque suelen estar acabado los libros, entonces suelo comprarlos virtual.
+Speaker 1 00:01:41
+¿Y cuándo fue como la última vez en la que te tocó como buscar un libro físico?
+Un libro físico o ya sea porque no estuvo en la biblioteca virtual o porque no encontraste un pdf o algo por el estilo.
+Speaker 2 00:01:52
+Hace exactamente un año que el libro solo estaba en físico porque virtual creo que la universidad tiene como un impedimento, no sé, como si se hubiera acabado, no sé, el derecho a tenerlo virtual, supongo, entonces solo estaba físico.
+Speaker 1 00:02:10
+Ya, entonces, ¿qué fue lo que hiciste para conseguirlo?
+Speaker 2 00:02:13
+No, solo fui a la biblioteca y lo pedí, lo utilicé uno, dos días y ya lo volviste, ok, perfecto.
+Speaker 1 00:02:22
+Bueno, y todo el proceso para conseguir el libro de humano que fue sencillo, con sistema de bibliotecas y todo.
+Speaker 2 00:02:30
+Sí, pues uno solo entrega el carnet y ya literal, ellos mismos gustaría colocar como el checking y el checkout.
+Speaker 1 00:02:35
+Ok, si, un proceso relativamente rápido, ¿no?
+Y pues realmente esa es una pregunta más de de qué fue como lo más memorable de la búsqueda o ya sea como algo positivo o negativo de que pudo haber sido algo que fue complejo o algo por el estilo.
+Speaker 2 00:02:56
+No entiendo la pregunta.
+Speaker 1 00:02:58
+Ok, algo memorable es como algo que se te quedó, ¿no?
+Speaker 2 00:03:01
+No, ya, pero ¿respecto a qué?
+Speaker 1 00:03:03
+Al proceso de buscar ese recurso, ya sea ese mismo recurso, ese mismo recurso.
+Speaker 2 00:03:09
+Tal vez.
+Estaba en mis primeros semestres, entonces tal vez simplemente era interesante el hecho de poder encontrar casi todos los libros y de hecho la mayoría de libros de la Universidad de los Andes están virtual, ni siquiera están en físico.
+Es como el 60 y algo por ciento, una cosa que creo recordar.
+Entonces uno entra a la biblioteca de la universidad virtual y en realidad se da cuenta de la gran posibilidad que tiene de lecturas y de aprendizaje.
+Y no sé, me parece chévere, pues también es chévere ir a la biblioteca física, pero es decir, desde la comodidad de tu casa también global.
+Speaker 1 00:03:42
+Es también interesante como también pueden entrar a recursos como Riley o cualquier estilo, que son terceros, no necesariamente son la de mapa ir a la universidad.
+Eso es una cosa más de interesante y es si revisamos su lugar de estudio, tus archivos digitales o como todo lo de material.
+¿Con materiales académicos tienes que ya no cumplen ninguna función en tu semestre actual.
+Speaker 2 00:04:08
+Tengo una hoja de cobre oxidándose en mi cuarto de primer y de segundo semestre.
+Tengo libros que he usado y que ya no uso.
+Hay uno de la constitución, de hecho, que uso solo el primer semestre.
+Hay uno de pre cálculo, hay uno de cálculo.
+Bueno, hay varios, más que todo son libros, más que materiales son libros.
+También tengo unas baterías por ahí que son resultado de la introducción precisamente a sistemas.
+Speaker 1 00:04:39
+Ok, entiendo.
+Solo una pregunta por curiosidad.
+¿El libro de constitución de pura casualidad de constitución?
+¿De la materia casualidad?
+Speaker 2 00:04:45
+Ah, no, no, es literal el.
+la constitución colombiana.
+Speaker 1 00:04:49
+¿Pero para qué la compraste con los materiales?
+Speaker 2 00:04:52
+La compré porque quería entender como mejor la materia precisamente de constitución porque pues por algo es de constitución, no?
+Entonces quería ver la constitución y ver las leyes y todo eso y pues todavía está y es útil, evidentemente en algún momento la volveré a usar, pero pues por ahora no.
+Speaker 1 00:05:06
+Ok ya, entonces todo en este momento está de pisapapeles pues.
+Speaker 2 00:05:09
+La mayoría.
+Speaker 1 00:05:11
+Ok entiendo y los que no?
+Speaker 2 00:05:14
+Pues digamos que estoy viendo física, es una de las materias que estuve repitiendo, entonces
+un libro de física, que de hecho incluye no sólo física 1, sino física 1, 2, 3, sigue de largo, tiene también incluso mecánica cuántica, unas partecitas, entonces es como un libro de física, un resumen de todo lo que es física.
+Speaker 1 00:05:30
+Bien carnoso, ahora que lo tienes, llegas a mecánica cuántica, como que digamos que terminas ya toda la línea que habías con ese libro.
+Speaker 2 00:05:38
+Pero quedaría, tenía mucho conocimiento que yo posiblemente, incluso después de graduarme, todavía necesité.
+Speaker 1 00:05:45
+Ok, ok.
+tiene sentido.
+Y como.
+Y es una pregunta.
+Y cuéntame si tú como tal has prestado, vendido o intercambiado materiales con otros estudiantes.
+Speaker 2 00:06:05
+Materiales que haya intercambiado con otros estudiantes, no.
+De primer semestre tuve, no, de segundo semestre, tuve introducción a ciencias
+En este tuve que hacer un proyecto que involucró prismas y por esta misma razón los prismas solo los sucede realmente una vez.
+Esos prismas los doné realmente a mi pareja porque pues nada, es cercano, no?
+Pero del resto de materiales no, que recuerde al menos no he comprado o donado o vendido materiales que ya he usado.
+Speaker 1 00:06:44
+Ok, entiendo, un tío todo, toda parte de de del proceso, pero no como tal no ha sido más porque no, no lo has hecho porque como tal no has tenido la oportunidad o alguna vez has planeado como tal vender antes y como esto tiene más sentido que lo venda o lo usted también ese libro por otro.
+Speaker 2 00:07:01
+Lo que pasa es que dentro de mi mente ocurre el siguiente proceso y es que si yo no tengo una cosa que tal vez esté en excelentes condiciones, no lo vendo
+porque siento que sería de alguna manera estafar a alguien, es decir, no siento que sea justo con la otra persona.
+¿Por qué no lo dono?
+Bueno, porque literalmente ahora mismo no tengo nada para donar, pues lo único que sería la hoja de como fue que tampoco te sirve para nada porque está oxidada, así que pues está ahí.
+Solo puedo ir, ya está tardecita.
+Sí, la mitad está verde.
+Speaker 1 00:07:38
+Y como tal esto ya va digamos que ya supuestos, no?
+Entonces si tú digamos que llega el momento en el que dices no, mágicamente esa hoja de cobre voy a venderle el pedazo, está bueno, digamos que lo harías.
+Speaker 2 00:07:54
+I mean, he pensado venderla simplemente por el peso sobre cobre, pero pues lo mismo, como que me da pereza ir hasta en la ferretería y decirle "hey, cuánto me vale esto para venderlo" y posiblemente como 5000 pesos más de lo que sabes, entonces no sé,
+Posiblemente, en cuyo caso tenga un material objeto que necesita otro estudiante o que cree que puede necesitar otro estudiante y ya lo está usando, seguramente sí buscaría colocarlo también en un grupo de ventas uniandes o algo similar.
+Speaker 1 00:08:23
+Ok, vámonos por ahí.
+Entonces digamos que llevas un grupo de ventas uniandes para publicar este material.
+¿Vos qué dirías?
+¿Qué factores dirías vos que te dan confianza para realizar un intercambio?
+Speaker 2 00:08:35
+De la universidad.
+O sea, es decir, que sea de estudiantes a estudiantes.
+Speaker 1 00:08:39
+Ok, entiendo.
+Speaker 2 00:08:40
+Porque si bien yo no he comprado materiales de otros estudiantes, sí he comprado, he usado estos grupos que son de compra-venta.
+He de decir que evidentemente cada compra es diferente, cada persona es diferente, te da un.
+una seguridad o no.
+de concretarla, pero mis experiencias han sido buenas, entonces podría decir que al menos estando dentro de la universidad solo con estudiantes, un contrato de compraventa entre ellos, entre nosotros, es relativamente seguro.
+Speaker 1 00:09:16
+Ok, sí, tiene tiene mucho sentido, finalmente porque muy probablemente el intercambio se vaya a dar dentro de la universidad, sí, sí, perfecto.
+Ben, y es una, y cuando vas a buscar un material o cualquier cosa,
+¿Cómo equilibra la importancia del precio que tiene?
+Speaker 2 00:09:34
+¿Calidad-precio.
+Speaker 1 00:09:35
+Calidad-tiempo de obtención ¿Calidad-tiempo de qué?
+Speaker 2 00:09:39
+De obtención Bueno, pues viviendo en CTO realmente es muy sencillo respecto a eso, teniendo en cuenta que estamos al lado de la universidad, entonces hay varias papelerías de las que puedo conseguir diferentes cosas.
+También están las ferreterías cerca por la séptima, por.
+bueno, por la séptima, no, por la novena y décima
+Entonces, pues digamos que lo que pueda llegar a necesitar, estoy afortunado de vivir en el centro, así que no me toma tanto tiempo.
+Speaker 1 00:10:07
+Entiendo, entiendo.
+¿Y en qué situación tú dirías?
+100% compraría algo nuevo en vez de comprar algo de un mercado estudiantil, por ejemplo?
+Speaker 2 00:10:20
+En cuyo caso las condiciones del objeto que me están vendiendo no sean las ideales para mí.
+Pero realmente yo soy de las personas que piensan que siempre y cuando funcione te sea útil, ¿por qué no?
+Speaker 1 00:10:34
+Ok, entiendo Manuel.
+Bien, y una pregunta, y digamos que tuvieras una herramienta que genera toda la todos esos intercambios, ventas, compras, ¿qué sería lo más importante que tendría que ofrecer?
+para ganar tu confianza por encima de grupos actuales en redes sociales.
+Speaker 2 00:10:51
+Claramente la seguridad es lo más importante en un contrato de compraventa la seguridad que tienes con otra persona eso de hecho depende al nivel en el que te vayas precisamente de contratos pues, es decir, un tema de compraventa es una oferta y literal pues tú compras, no hay mayor cosa pero sí es cierto que por ejemplo si existiera una aplicación en la que los estudiantes pudieran, por ejemplo, vender sus cosas
+con la seguridad de que, por ejemplo, la universidad tal vez no, pero los que están detrás de la aplicación pudiesen respaldar de alguna manera la compra, pues sería mucho más seguro, sería mucho, daría mucha más confianza.
+Ejemplo Mercado Libre, Mercado Libre tiene Mercado Pago y con Mercado Pago pues tú tienes la seguridad de que te devuelven la plata, en cuyo caso te salga con la estafa.
+Speaker 1 00:11:39
+Claro, por supuesto.
+Bueno, ya para
+Ya para ir cerrando, ¿de qué manera imaginas que cambiaría tu rutina académica o tus finanzas si digamos que tuvieras una plataforma parecida que fuera parte estándarte de tu en la universidad?
+Speaker 2 00:11:55
+¿En qué sentido?
+¿En cuanto a compraventa o de la universidad como tal.
+Speaker 1 00:12:00
+En cuanto a la forma con la que interactúas en tus en tu entorno, con realizas compras y demás.
+Speaker 2 00:12:09
+Decirlo una aplicación que no solo envuelva tal vez mapa de la universidad, dar clases, sino que también incluya contratos, o sea, bueno, temas de compraventa.
+Speaker 1 00:12:17
+No, sería netamente compraventas.
+Si tienes una aplicación que es un mercado de.
+Speaker 2 00:12:21
+Ok, una aplicación de mercado estudiante para la Universidad de los Andes.
+No, sería perfecto.
+O sea, lo que te digo, si fuera un tipo de Mercado Libre, pero con Mercado Pago, o sea, pues como una especie de Mercado Pago, no, haciéndolo así.
+Speaker 1 00:12:32
+Unipago, pago, pagandes, pagandes, bueno.
+Speaker 2 00:12:38
+A mí eso sería
+de que chévere, pues te traería más seguridad para concretar varias compras dentro de la universidad con otros estudiantes y ambas partes saldrían beneficiadas posiblemente, incluso la universidad también.
+Speaker 1 00:12:51
+Listo, ahora para ya la última pregunta de todas, ¿hay algo más sobre cómo gestionas tus recursos académicos que no hayamos cubiertos diarios?
+Speaker 2 00:13:02
+No, no se me ocurre ahora mismo nada, realmente.
+Speaker 1 00:13:07
+Ok, perfecto.
+Te agradezco muchísimo por haberme dado regalado esos minutos y es muy rico para mí.
+Muchísimas gracias.
+
 ## What, How, Why Analysis
 
 | Situation | What? | How? | Why? | Who? |
