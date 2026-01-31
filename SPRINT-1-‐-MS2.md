@@ -865,3 +865,32 @@ Photos on black OMEN laptop :
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8c9532b1-ade2-4eec-b639-75999ed57ef6" />
 
 This structured brainstorming approach allowed us to move from broad idea generation to a more focused set of solution directions, ensuring that the proposed solutions are grounded in user research while still leaving room for innovation and long-term exploration.
+
+--- 
+
+## Solution Prototype Video (Blueprint)
+
+### Prototype Description
+
+Based on the insights obtained from the interviews, journey maps, and brainstorming process, we developed a low-fidelity solution prototype for **UniAndes Market**, a university-only marketplace designed to centralize the exchange of items, properties, and services among UniAndes students. The prototype focuses on reducing uncertainty, improving trust, and simplifying discovery by providing verified users, clear categories, and a consistent browsing and payment experience.
+
+The prototype walkthrough is structured as a complete user journey: starting from discovery on the home screen, moving through browsing and filtering listings, exploring category-specific details, reviewing trusted seller information, and finishing with a secure and contactless payment flow. Each screen directly reflects pain points and opportunities identified during the research phase, such as lack of trust, fragmented platforms, and inefficient transactions.
+
+### Prototype Video
+
+[Prototype walkthrough video](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FBusiness%20%282%29%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eac635dc2%2Dd8fd%2D41ff%2Dbb6f%2D3d74b232467e)
+ 
+### Team Contribution Evidence
+
+All team members actively participated in the creation of the prototype. Each person was responsible for explaining and validating a specific part of the solution during the video walkthrough, ensuring shared ownership and collaborative design.
+
+| Team Member | Contribution in the Prototype Video |
+|------------|-------------------------------------|
+| Person 1 | Presented the **Home Screen**, focusing on discovery, verification, and trust-building elements. |
+| Person 2 | Explained the **Browse Listings** screen, including filters, sorting, and tab-based navigation. |
+| Person 3 | Showed how the interface adapts across **Items, Properties, and Services**, highlighting category-specific information. |
+| Person 4 | Walked through the **Listing Detail** screen, emphasizing seller verification, safety, and transparency. |
+| Person 5 | Demonstrated the **Payment Flow**, including contactless phone payment, card payment, and confirmation steps. |
+| Person 6 | Coordinated the overall prototype narrative, connected the screens to the insights from interviews and journey maps, and ensured consistency across the user flow. |
+
+This collaborative prototype demonstrates how the proposed solution directly addresses the user needs and challenges identified in the research phase, while also providing clear evidence of contribution from all team members.
