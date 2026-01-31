@@ -886,11 +886,11 @@ All team members actively participated in the creation of the prototype. Each pe
 
 | Team Member | Contribution in the Prototype Video |
 |------------|-------------------------------------|
-| Person 1 | Presented the **Home Screen**, focusing on discovery, verification, and trust-building elements. |
-| Person 2 | Explained the **Browse Listings** screen, including filters, sorting, and tab-based navigation. |
-| Person 3 | Showed how the interface adapts across **Items, Properties, and Services**, highlighting category-specific information. |
-| Person 4 | Walked through the **Listing Detail** screen, emphasizing seller verification, safety, and transparency. |
-| Person 5 | Demonstrated the **Payment Flow**, including contactless phone payment, card payment, and confirmation steps. |
-| Person 6 | Coordinated the overall prototype narrative, connected the screens to the insights from interviews and journey maps, and ensured consistency across the user flow. |
+| Jose Ovalle | Presented the **Home Screen**, focusing on discovery, verification, and trust-building elements. |
+| Juan Rios | Explained the **Browse Listings** screen, including filters, sorting, and tab-based navigation. |
+| Alejandra Fruto | Showed how the interface adapts across **Items, Properties, and Services**, highlighting category-specific information. |
+| Silvana Echeverry | Walked through the **Listing Detail** screen, emphasizing seller verification, safety, and transparency. |
+| Daniel Bolivar | Demonstrated the **Payment Flow**, including contactless phone payment, card payment, and confirmation steps. |
+| Juan Torres | Coordinated the overall prototype narrative, connected the screens to the insights from interviews and journey maps, and ensured consistency across the user flow. |
 
 This collaborative prototype demonstrates how the proposed solution directly addresses the user needs and challenges identified in the research phase, while also providing clear evidence of contribution from all team members.
