@@ -497,148 +497,149 @@ The first thing that comes to mind is health. Clearly, the current offer isn’t
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
 The full interview recording is available here: 
+
 ## Interview transcript
 
-*Entrevistador - Daniel Bolivar:*  
-Bueno, mucho gusto, mi nombre es Daniel Bolívar. Voy a hacerte una entrevista el día de hoy. ¿Tengo tu permiso para realizar una grabación?
+**Interviewer - Daniel Bolivar:**
+Well, nice to meet you, my name is Daniel Bolívar. I am going to interview you today. Do I have your permission to record this?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Claro que sí, muchas gracias.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Of course, thank you very much.
 
-*Entrevistador - Daniel Bolivar:*  
-Perfecto. Soy Daniel Bolívar, estudiante de séptimo semestre de la Universidad de los Andes, y esto es para la materia de aplicaciones móviles. Antes de continuar, ¿podrías presentarte, por favor?
+**Interviewer - Daniel Bolivar:**
+Perfect. I am Daniel Bolívar, a seventh-semester student at Universidad de los Andes, and this is for the Mobile Applications course. Before we continue, could you please introduce yourself?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Mi nombre es Sebastián Alejandro Sarmiento Navas, soy estudiante de física e ingeniería de sistemas; este semestre sería el cuarto en las dos.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+My name is Sebastián Alejandro Sarmiento Navas, I am a Physics and Systems Engineering student; this semester would be my fourth in both.
 
-*Entrevistador - Daniel Bolivar:*  
-Listo, entiendo. Quiero hablar de algo muy específico: los materiales. ¿Qué tan recurrente es que tengas que buscar materiales para clase, ya sea de sistemas o de física?
+**Interviewer - Daniel Bolivar:**
+Okay, got it. I want to talk about something very specific: materials. How often do you have to look for class materials, whether for Systems or Physics?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Bastante poco. No es usual. En estos momentos de las dos carreras, es poco probable que tenga que ir a buscarlos.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Very rarely. It is not usual. At this point in both majors, it is unlikely that I have to go look for them.
 
-*Entrevistador - Daniel Bolivar:*  
-Y con libros o recursos de lectura (de la materia, de la carrera o por interés personal), ¿cómo sueles conseguirlos?
+**Interviewer - Daniel Bolivar:**
+And regarding books or reading resources (for the subject, the major, or out of personal interest), how do you usually get them?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Si el profesor no lo sube o no está en la biblioteca virtual, usualmente lo busco en digital. No suelo ir a la biblioteca física porque suelen estar agotados, entonces los consigo o los compro en virtual.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+If the professor doesn't upload it or it isn't in the virtual library, I usually look for it digitally. I don't usually go to the physical library because they are often unavailable, so I get them or buy them digitally.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Cuándo fue la última vez que te tocó buscar un libro físico? Por ejemplo, porque no estaba en la biblioteca virtual o no encontraste PDF.
+**Interviewer - Daniel Bolivar:**
+When was the last time you had to look for a physical book? For example, because it wasn't in the virtual library or you couldn't find a PDF.
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Hace exactamente un año. El libro solo estaba en físico. Creo que la universidad ya no lo tenía disponible en virtual (como si se hubiera acabado el derecho de tenerlo), entonces solo estaba físico.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Exactly a year ago. The book was only available physically. I think the university no longer had it available digitally (as if the rights to hold it had expired), so it was only physical.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Y qué hiciste para conseguirlo?
+**Interviewer - Daniel Bolivar:**
+And what did you do to get it?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Fui a la biblioteca y lo pedí. Lo usé uno o dos días y luego lo devolví.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+I went to the library and requested it. I used it for one or two days and then returned it.
 
-*Entrevistador - Daniel Bolivar:*  
-¿El proceso fue sencillo con el sistema de bibliotecas?
+**Interviewer - Daniel Bolivar:**
+Was the process simple with the library system?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Sí. Uno entrega el carnet y ya. Ellos hacen el check-in y el check-out.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Yes. You just hand over your ID card and that's it. They handle the check-in and check-out.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Hubo algo memorable, positivo o negativo, de ese proceso?
+**Interviewer - Daniel Bolivar:**
+Was there anything memorable, positive or negative, about that process?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Más que algo negativo, fue interesante porque estaba en mis primeros semestres. Me sorprendió darme cuenta de que la mayoría de libros en la Universidad de los Andes están virtuales; ni siquiera están en físico. Creo recordar que era como el 60 y algo por ciento. Uno entra a la biblioteca virtual y se da cuenta de la cantidad de lecturas y aprendizaje que tiene disponible. Igual es chévere ir a la biblioteca física, pero desde la casa también se puede acceder a muchas cosas.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+More than something negative, it was interesting because I was in my first semesters. I was surprised to realize that most books at Universidad de los Andes are virtual; they aren't even there physically. I seem to recall it was like sixty-something percent. You enter the virtual library and realize the amount of reading and learning available. It is still nice to go to the physical library, but you can access a lot of things from home too.
 
-*Entrevistador - Daniel Bolivar:*  
-También es interesante que se pueda acceder a recursos de terceros, no necesariamente solo los de la universidad. Mirando tu lugar de estudio o tus materiales, ¿tienes cosas académicas que ya no cumplen ninguna función este semestre?
+**Interviewer - Daniel Bolivar:**
+It's also interesting that you can access third-party resources, not just the university's. Looking at your study space or materials, do you have academic items that no longer serve any function this semester?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Sí. Tengo una hoja de cobre oxidándose en mi cuarto desde primer o segundo semestre. Tengo varios libros que usé y ya no uso: uno de la constitución, uno de precálculo, uno de cálculo… y también tengo unas baterías por ahí de una introducción a sistemas.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Yes. I have a copper sheet oxidizing in my room since first or second semester. I have several books I used and don't use anymore: one on the Constitution, one on Pre-calculus, one on Calculus… and I also have some batteries lying around from an Introduction to Systems class.
 
-*Entrevistador - Daniel Bolivar:*  
-Por curiosidad: ese libro de “constitución”… ¿es de la materia?
+**Interviewer - Daniel Bolivar:**
+Out of curiosity: that "Constitution" book… is it for the subject?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-No, es literal la Constitución colombiana.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+No, it is literally the Colombian Constitution.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Y por qué la compraste?
+**Interviewer - Daniel Bolivar:**
+And why did you buy it?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-La compré porque quería entender mejor la materia de constitución. Quería ver la constitución, las leyes y todo eso. Todavía está ahí y es útil; en algún momento la volveré a usar, pero por ahora no.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+I bought it because I wanted to better understand the Constitution subject. I wanted to see the constitution, the laws, and all that. It is still there and it is useful; at some point I will use it again, but not for now.
 
-*Entrevistador - Daniel Bolivar:*  
-O sea que por ahora la mayoría está ahí de pisapapeles.
+**Interviewer - Daniel Bolivar:**
+So for now, most of it is just there as a paperweight.
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-La mayoría, sí.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Most of it, yes.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Y cuáles cosas sí siguen siendo útiles?
+**Interviewer - Daniel Bolivar:**
+And what things are still useful?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Estoy viendo física y es una materia que he repetido, entonces tengo un libro de física que incluye no solo física 1, sino 1, 2, 3… y sigue. Incluso tiene partes de mecánica cuántica. Es como un resumen grande de toda la física.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+I am taking Physics and it is a subject I have repeated, so I have a Physics book that includes not just Physics 1, but 1, 2, 3… and continues. It even has parts on quantum mechanics. It is like a big summary of all physics.
 
-*Entrevistador - Daniel Bolivar:*  
-O sea, es un libro “bien carnoso” y te sirve a largo plazo.
+**Interviewer - Daniel Bolivar:**
+So, it is a pretty "meaty" book and serves you for the long term.
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Sí. Tiene mucho conocimiento que posiblemente incluso después de graduarme todavía necesite.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Yes. It has a lot of knowledge that I might possibly need even after graduating.
 
-*Entrevistador - Daniel Bolivar:*  
-¿Has prestado, vendido o intercambiado materiales con otros estudiantes?
+**Interviewer - Daniel Bolivar:**
+Have you lent, sold, or exchanged materials with other students?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-No realmente. En segundo semestre tuve una materia donde hice un proyecto con prismas, y como esos prismas solo se usan una vez, se los doné a mi pareja. Pero del resto, no recuerdo haber vendido o donado o intercambiado materiales que ya usé.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Not really. In second semester I had a subject where I did a project with prisms, and since those prisms are only used once, I donated them to my partner. But otherwise, I don't recall selling, donating, or exchanging materials I have already used.
 
-*Entrevistador - Daniel Bolivar:*  
-¿No lo has hecho por falta de oportunidad o porque no te llama la atención?
+**Interviewer - Daniel Bolivar:**
+Have you not done it due to lack of opportunity, or because it doesn't interest you?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-En mi mente pasa esto: si algo no está en excelentes condiciones, no lo vendo porque siento que sería como estafar a alguien, no me parece justo. ¿Y por qué no lo dono? Porque ahora mismo no tengo realmente nada útil para donar. La hoja de cobre está oxidada, no sirve para nada; está ahí. La mitad está verde.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+In my mind, it goes like this: if something isn't in excellent condition, I won't sell it because I feel like it would be scamming someone, it doesn't seem fair to me. And why don't I donate it? Because right now I don't really have anything useful to donate. The copper sheet is oxidized, it is useless; it is just there. Half of it is green.
 
-*Entrevistador - Daniel Bolivar:*  
-Si llegara el momento en que dices “voy a vender esa hoja de cobre”, ¿lo harías?
+**Interviewer - Daniel Bolivar:**
+If the moment came where you said "I'm going to sell that copper sheet," would you do it?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-He pensado venderla por el peso del cobre, pero me da pereza ir a una ferretería y preguntar cuánto me dan. Y al final serían como 5.000 pesos más o algo así. Pero si tuviera un material que otro estudiante realmente necesitara y yo ya no lo uso, seguramente lo pondría en un grupo de ventas de Uniandes o algo similar.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+I have thought about selling it for the copper weight, but I’m too lazy to go to a hardware store and ask how much they would give me. And in the end, it would be like 5,000 pesos or something like that. But if I had a material that another student really needed and I wasn't using anymore, I would surely put it in a Uniandes sales group or something similar.
 
-*Entrevistador - Daniel Bolivar:*  
-Si lo publicas en un grupo de ventas de Uniandes: ¿qué factores te dan confianza para hacer el intercambio?
+**Interviewer - Daniel Bolivar:**
+If you post it in a Uniandes sales group: what factors give you confidence to make the exchange?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Que sea dentro de la universidad; es decir, de estudiantes a estudiantes. Yo no he comprado materiales académicos así, pero sí he usado grupos de compra-venta. Cada compra es distinta y cada persona da más o menos seguridad, pero mis experiencias han sido buenas. Dentro de la universidad, un intercambio entre estudiantes es relativamente seguro.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+That it is within the university; meaning, from student to student. I haven't bought academic materials like that, but I have used buy-sell groups. Every purchase is different and every person offers more or less security, but my experiences have been good. Inside the university, an exchange between students is relatively safe.
 
-*Entrevistador - Daniel Bolivar:*  
-Cuando necesitas un material, ¿cómo equilibras precio, calidad y tiempo de obtención?
+**Interviewer - Daniel Bolivar:**
+When you need a material, how do you balance price, quality, and time to obtain it?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Calidad-precio… y también el tiempo de obtención. Como vivo en el centro, al lado de la universidad, es fácil: hay papelerías cerca y también ferreterías por la novena y décima. Entonces lo que necesite lo consigo sin que me tome tanto tiempo.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Quality-price… and also the time it takes to get it. Since I live downtown, right next to the university, it is easy: there are stationery stores nearby and also hardware stores on the 9th and 10th [streets]. So whatever I need, I get it without it taking much time.
 
-*Entrevistador - Daniel Bolivar:*  
-¿En qué situación sí comprarías algo nuevo en vez de comprarlo usado a otro estudiante?
+**Interviewer - Daniel Bolivar:**
+In what situation would you strictly buy something new instead of buying it used from another student?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Si las condiciones del objeto no son ideales para mí. Pero soy de los que piensan: si funciona y te es útil, ¿por qué no?
+**Interviewee - Sebastián Alejandro Sarmiento:**
+If the object's condition isn't ideal for me. But I am the type who thinks: if it works and is useful to you, why not?
 
-*Entrevistador - Daniel Bolivar:*  
-Si existiera una herramienta o aplicación que centralizara esos intercambios (ventas, compras, etc.), ¿qué tendría que ofrecer para ganarse tu confianza por encima de los grupos actuales?
+**Interviewer - Daniel Bolivar:**
+If there were a tool or application that centralized those exchanges (sales, purchases, etc.), what would it have to offer to gain your trust over current groups?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-La seguridad. En un contrato de compraventa, lo más importante es la seguridad con la otra persona. Si existiera una app donde los estudiantes vendieran con respaldo (no necesariamente de la universidad, pero sí de quienes estén detrás de la app), daría mucha más confianza. Un ejemplo: Mercado Libre con Mercado Pago. Con Mercado Pago tienes seguridad de que te devuelven la plata si hay estafa.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+Security. In a sales contract, the most important thing is security with the other person. If there were an app where students sold with backing (not necessarily from the university, but from those behind the app), it would provide much more confidence. An example: Mercado Libre with Mercado Pago. With Mercado Pago, you have the security that they will return your money if there is a scam.
 
-*Entrevistador - Daniel Bolivar:*  
-Para ir cerrando: si hubiera una app de mercado estudiantil (netamente de compra-venta) estándar en la Universidad de los Andes, ¿cómo crees que cambiaría tu rutina o tus finanzas?
+**Interviewer - Daniel Bolivar:**
+To wrap up: if there were a student marketplace app (strictly buy-sell) that was standard at Universidad de los Andes, how do you think it would change your routine or your finances?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-Sería perfecto. Sería como un Mercado Libre pero dentro de la universidad, con una especie de “Mercado Pago”. Eso me daría más seguridad para concretar compras con otros estudiantes. Ambas partes se beneficiarían, y posiblemente la universidad también.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+It would be perfect. It would be like a Mercado Libre but inside the university, with a sort of "Mercado Pago." That would give me more security to finalize purchases with other students. Both parties would benefit, and possibly the university too.
 
-*Entrevistador - Daniel Bolivar:*  
-Listo. Última pregunta: ¿hay algo más sobre cómo gestionas tus recursos académicos que no hayamos cubierto?
+**Interviewer - Daniel Bolivar:**
+Great. Last question: is there anything else about how you manage your academic resources that we haven't covered?
 
-*Entrevistado - Sebastián Alejandro Sarmiento:*  
-No, no se me ocurre nada más ahora mismo.
+**Interviewee - Sebastián Alejandro Sarmiento:**
+No, nothing else comes to mind right now.
 
-*Entrevistador - Daniel Bolivar:*  
-Perfecto. Te agradezco muchísimo por estos minutos. Muchas gracias.
+**Interviewer - Daniel Bolivar:**
+Perfect. I appreciate these minutes very much. Thank you.
 
 ## What, How, Why Analysis
 
