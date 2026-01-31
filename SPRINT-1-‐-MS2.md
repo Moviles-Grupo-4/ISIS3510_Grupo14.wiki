@@ -604,11 +604,16 @@ The full interview recording is available here: https://uniandes-my.sharepoint.c
 ## What, How, Why Analysis
 
 | Situation | What? | How? | Why? | Who? |
-|----------|------|------|------|------|
-| 1 | |  | |  |
-| 2 | |  | |  |
-| 3 | |  | |  |
-| 4 | |  | |  |
+|---|---|---|---|---|
+| 1 | Ana chooses to come to campus by car on days with a tight schedule (classes plus something after), or when she needs speed and convenience. | She frames driving as the fastest option when her day is packed, especially if she needs to move quickly or carry things. | Her decision to drive is driven by time pressure and practical needs (fastest way to manage a busy day). | Medical student at Universidad de los Andes who sometimes comes to campus by car depending on her schedule. |
+| 2 | Ana arrives near the parking area and immediately assesses the situation before committing to enter. | She looks for the line first, checks how many cars are waiting and whether it is moving, then slows down to find where the line starts. | She uses visible cues (line length and movement) because the situation is uncertain and she needs to make a quick decision. | Medical student arriving by car who relies on observation at the entrance to decide what to do. |
+| 3 | Ana spends the first minutes actively managing uncertainty by testing options instead of instantly committing. | She may join the line, circle around to see if it improves, text someone, and estimate how long it might take. | She is trying to reduce uncertainty and avoid wasting time, especially when she feels rushed or close to being late. | Medical student who tries different small actions (observe, circle, message, estimate) to decide whether parking is worth it. |
+| 4 | Ana decides whether to keep trying or switch plans based on a personal time/progress limit. | If the line is long and not moving, she will not wait too long; if she does not see progress in a few minutes, she starts considering other options. | Waiting without knowing the duration makes her feel a loss of control, so she sets a threshold to protect her time and reduce stress. | Medical student who uses a rule of thumb to stop waiting when there is no progress. |
+| 5 | When parking is difficult, it impacts Ana’s start of day and can affect punctuality. | She arrives stressed and sometimes late, feeling behind before class begins. | Parking difficulty adds stress and time loss right before academic activities, which affects her mood and readiness. | Medical student whose academic day is affected by parking-related stress and delays. |
+| 6 | Over time, Ana adapts her routine to avoid the worst parking conditions. | She tries arriving much earlier to avoid the rush, and sometimes decides not to drive on certain days because she expects it to be worse. | Repeated unpredictability pushes her to change behavior to reduce risk of delays and stress. | Medical student who adjusts arrival time and driving frequency based on expected parking difficulty. |
+| 7 | When Ana chooses not to park after arriving (or decides not to drive at all), she switches to alternatives. | She may leave the car somewhere else and walk, or switch to another way of getting to campus if she has not left home yet; if she is already there, she improvises. | Avoiding parking is a coping strategy when the situation feels too uncertain or time-costly. | Medical student who uses flexible backup plans when parking does not seem worth it. |
+| 8 | Ana defines a “good parking day” as one that is predictable and does not require long waiting or circling. | She is satisfied with a short wait if it feels predictable, and she wants to enter without a long line and find a spot without circling forever. | The core issue for her is uncertainty more than time itself; predictability reduces stress even if some waiting remains. | Medical student who values predictability and low uncertainty in the parking experience. |
+
 
 --- 
 
