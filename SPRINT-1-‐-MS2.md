@@ -452,6 +452,47 @@ The first thing that comes to mind is health. Clearly, the current offer isn’t
 # Daniel Bolivar - University marketplace / bartering app (2)
 ## Interview structure  
 **Conducted by: Daniel Bolivar**
+
+### 1. Warm-up & Personal Context
+* **Could you tell me what major you are studying, what semester you are in, and how often you need to acquire materials for your classes?**
+  * *Purpose:* Initial person profile.
+* **Tell me about the last time you realized you needed a specific academic resource (a book, a calculator, a license, etc.).**
+  * *Purpose:* General curiosity to foster storytelling and contextualize the problem without bias.
+* **Describe the process you followed from that moment until you finally obtained the resource.**
+  * *Purpose:* Probing question to identify the "user journey" and specific behaviors.
+* **What was the most memorable part of that search, whether positive or negative?**
+  * *Purpose:* Focused curiosity to identify emotional triggers and friction points.
+
+### 2. Ownership & Unused Resources
+* **If we look at your study space or digital files right now, what academic materials do you have that no longer serve any function in your current semester?**
+  * *Purpose:* General curiosity to identify dormant assets and potential inventory.
+* **What has happened to those materials since you finished the course for which you needed them?**
+  * *Purpose:* Probing question to understand the flow (or lack thereof) of objects.
+* **What factors have influenced your decision to keep those materials instead of passing them on to someone else?**
+  * *Purpose:* Focused curiosity to understand reuse barriers without using "why" questions that might sound judgmental.
+
+### 3. Exchange Experience
+* **Tell me about any experience you've had lending, selling, or exchanging materials with other students (in person or via digital groups).**
+  * *Purpose:* General curiosity to identify current informal solutions.
+
+### 4. Trust & Safety
+* **What specific signals or information in another student's profile or messages give you enough confidence to proceed with an exchange?**
+  * *Purpose:* General curiosity to identify trust heuristics.
+
+### 5. Value Proposition & Decisions
+* **When looking for a material, how do you balance the importance of price against the convenience of getting it quickly?**
+  * *Purpose:* Focused curiosity to reveal the user's implicit value hierarchy.
+* **Tell me about a situation where you would strictly prefer to buy something new rather than using a student-to-student marketplace.**
+  * *Purpose:* Probing question to understand the service's limitations and boundaries.
+* **If you had a tool to manage these exchanges, what would be the most important thing it would have to offer to gain your trust over current social media groups?**
+  * *Purpose:* Focused curiosity to identify the indispensable value factor.
+
+### 6. Closing
+* **How do you imagine your academic routine or finances would change if this platform were a standard part of university life?**
+  * *Purpose:* General curiosity to capture perceived impact and desirability.
+* **Is there anything else about how you manage your academic resources that we haven't covered today?**
+  * *Purpose:* Open question to capture unexpected insights.
+
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
