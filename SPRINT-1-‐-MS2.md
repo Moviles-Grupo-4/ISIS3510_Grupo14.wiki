@@ -280,6 +280,52 @@ The full interview recording is available here:
 # Juan Esteban Rios - University gastronomic offer
 ## Interview structure  
 **Conducted by: Juan Esteban Rios**
+
+Hello, María Alejandra, how are you? Thank you for accepting the interview. 
+
+Thank you. 
+
+Do you agree to being recorded? 
+
+Yes, I agree. 
+
+Great. So today we’re going to talk about the gastronomic offer around Universidad de los Andes, and I’d like to start by asking what your role at the university is and how often you eat around campus. 
+
+Well, I’m a student in my final semesters. I’ve been having lunch near campus from Monday to Friday for almost three years now. Okay, great. And at what time do you usually eat? At what point in the day do you eat near the university? It’s mostly at lunchtime. I’ve very rarely had breakfast there, although I have had the opportunity a few times. It’s usually around 2:30 p.m., although in some semesters I’ve had to eat late, around 2, 3 p.m., even up to 4 p.m. at the latest. The earliest would be around 11 a.m. So generally, it’s lunch. 
+
+Okay. And how do you usually identify the places where you want to go eat around the university? 
+
+I think the first filter is recommendations from friends or professors. Another important factor is whether there are people inside when I walk in, I think that’s a good indicator that the food is good. The menu is also very important. I’m a very picky person when it comes to food because I don’t eat many things; my diet is quite limited. So that’s crucial. I might enter a restaurant, but depending on the menu and whether I like it, and whether things seem to be operating well, I’ll decide to eat there. 
+
+You mentioned that you rely a lot on recommendations from friends. Do you use any other tools or sources, like Google Maps or Instagram? 
+
+Honestly, at the beginning, during my first semesters, I used to follow an Instagram account called Restaurantes, where people basically recommend and rate different places. However, since around my third semester, I stopped checking it and now I just follow recommendations and my own experience. If a place seems tasty and, above all, fast, I’ll stick with it almost daily. 
+
+Great. And what do you think about the balance between going to familiar places and trying new ones? Do you prefer to try new places or stick to the usual ones? 
+
+It’s not really about sticking to usual places or trying new ones, it’s mainly because I’m picky. That said, sometimes, thanks to friends, I’ve visited new places. It’s mostly about accompanying someone else. I observe their experience, and that’s basically the only way I try new places. 
+
+Do you consider yourself someone who knows the campus and the food options around it well? Not far away, but nearby? 
+
+Yes, honestly, yes. Very close by. For example, I’ve never gone to the side near Externado or Tadeo; it’s always been very, very close to campus. The farthest would be CTU or near SD. And of course, with almost three years of experience, I feel like I know the area very well. I also feel that there hasn’t been much innovation, there haven’t been many new places opening nearby, so I wouldn’t say the area has changed much in recent years. 
+
+Is there any occasion where you went to a place, maybe new or maybe familiar, and it didn’t meet your expectations? 
+
+Honestly, nothing that really stands out. The closest thing would be that during my first semesters, I used to go a lot to a place called El Toro because it was super fast, you’d choose your bowl, and in less than ten minutes you’d already have your food and could eat somewhere else on campus. But due to rumors I heard, I stopped going there. Another example is Cosechas. I used to be a frequent customer during my first semesters, but then I felt the quality dropped, and for the last two or three semesters I’ve stopped buying there, not just on campus, but in general. 
+
+Great. Talking a bit about expectations, what type of information do you find most useful when choosing a place to eat? For example: prices, hours, location? 
+
+Definitely hours. For example, this semester my lunch break is very limited and very early, so it’s very important that places are open and serving at that time. Proximity is also very important, like I said, I don’t move far from the university area, so it has to be nearby. Speed of service is fundamental, because as a student I only have a limited amount of time to eat. It’s not an option for them to take too long and for me to have to eat rushed or risk being late to class. Lastly would be price. It’s important because I have a student income, so I can’t afford to spend, say, 70,000 pesos on lunch every day. But I do think prices around the university are fairly similar, so I don’t see it as a major issue compared to the other factors. 
+
+Is there anything within the gastronomic offer that you think could improve your experience eating near the university? 
+
+Definitely variety. I feel like there’s a lot of the same, and it’s usually fast food or junk food. There are very few healthy options, even though there are several bowl places. I still feel the offer is limited. The quality in some places is good, but that could also be improved. Overall, it’s the range of options. I feel like there’s Asian food, fast food, hamburgers, hot dogs, pizza, bowls, or home-style lunches, and that’s it. It would be nice to try new things, food from other cultures. I know that recently a Brazilian food place opened in the Zeta plaza, and I haven’t tried it yet, but I like that after such a long time, new restaurants are finally starting to appear near campus. 
+
+Finally, to wrap up: if nothing changed in the current food options, in the way you choose where to eat, or in the places you go to, how do you think that would affect your routine in the long term? 
+
+The first thing that comes to mind is health. Clearly, the current offer isn’t very healthy. It depends a lot on what I choose, if I eat pizza five days a week, that would obviously be harmful to my health in the long run. However, I don’t see it as a very serious issue because the degree doesn’t last many years. Also, if I wanted, there was a time when I ordered delivery a lot through Rappi, which allowed me to choose more balanced meals. So overall, the main issue would be health, but I don’t feel it’s very serious in the long term. Great, thank you very much for your help and your time. Thank you for inviting me.
+
+
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
