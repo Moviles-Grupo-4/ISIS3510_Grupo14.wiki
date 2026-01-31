@@ -443,10 +443,10 @@ The first thing that comes to mind is health. Clearly, the current offer isn’t
 
 | Situation | What? | How? | Why? | Who? |
 |----------|------|------|------|------|
-| 1 | |  | |  |
-| 2 | |  | |  |
-| 3 | |  | |  |
-| 4 | |  | |  |
+| 1 | The user eats lunch near the university almost every day | She usually between 11:00 a.m. and 4:00 p.m. | Her academic schedule and limited lunch breaks make proximity essential | Senior university student, time-constrained |
+| 2 | The user chooses restaurants based on social recommendations and demand | She relies mainly on friends recommendations and checks whether a place has customers inside before entering | Social validation reduces uncertainty about food quality | Socially influenced decision-maker, risk-averse, picky |
+| 3 | The user shows low exploratory behavior toward new food options | She mostly sticks to familiar places and only tries new ones when accompanying friends | Food pickiness, habit, and time pressure discourage experimentation | Conservative chooser, comfort-oriented |
+| 4 | The user stops frequenting places when trust or quality declines | She abandoned certain restaurants due to rumors or perceived drops in quality | Informal information and consistency strongly affect loyalty | Experience-based evaluator, trust-sensitive |
 
 --- 
 # Daniel Bolivar - University marketplace / bartering app (2)
