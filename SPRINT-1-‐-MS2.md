@@ -642,13 +642,12 @@ Perfecto. Te agradezco muchísimo por estos minutos. Muchas gracias.
 
 ## What, How, Why Analysis
 
-| Situation | What? | How? | Why? | Who? |
-|----------|------|------|------|------|
-| 1 | |  | |  |
-| 2 | |  | |  |
-| 3 | |  | |  |
-| 4 | |  | |  |
-
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | Getting access to academic reading materials. | Uses the virtual library first. If unavailable, tries digital purchases only goes physical library as a last resort. | Physical copies are often out of stock, digital is more convenient and easier to access from home. | Entrevistado - Sebastián Alejandro Sarmiento (primary), Entrevistador - Daniel Bolivar (asking).
+2 | Obtaining a book that is only available in physical format. | Goes to the library, presents student ID, borrows it for 1–2 days, then returns it. | The university didn’t have digital rights/access to the virtual version, so physical borrowing was the only option. | Entrevistado - Sebastián Alejandro Sarmiento.
+3 | Managing leftover/unused academic materials from past semesters. | Keeps items at home and reuses only what remains relevant. | Some items become irrelevant after the course; others remain useful long-term (reference value beyond graduation). | Entrevistado - Sebastián Alejandro Sarmiento.
+4 | Buying/selling or exchanging materials with other students (student marketplace). | Would post in Uniandes buy/sell groups, prioritizes student-to-student exchanges, prefers mechanisms like buyer protection/escrow (Mercado Pago-style). | Needs trust and safety, avoids selling items not in excellent condition. Added platform backing increases confidence. | Entrevistado - Sebastián Alejandro Sarmiento.
 
 ---
 
