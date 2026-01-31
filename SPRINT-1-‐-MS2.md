@@ -494,9 +494,8 @@ The first thing that comes to mind is health. Clearly, the current offer isn’t
   * *Purpose:* Open question to capture unexpected insights.
 
 ## Interview summary
-The 5-minute summary recording of the interview can be accessed here:
-The full interview recording is available here: 
-The full interview recording is available here: 
+The 5-minute summary recording of the interview can be accessed [here](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_torresa1_uniandes_edu_co/IQBKLcz4uMgzQJlgv90OzCOTAc7PpelsSUvWjzZ5PRtjwJo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cNEhfT)
+The full interview recording is available [here](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_torresa1_uniandes_edu_co/IQBcF7gvtZddQYZtIcU5JAw_ATVYlZT5guPCY-JAwdROJHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2WkvR4)
 
 ## Interview transcript
 
