@@ -267,6 +267,82 @@ The 5-minute summary recording of the interview can be accessed here:
 The full interview recording is available here: 
 The full interview recording is available here: 
 ## Interview transcript
+
+Hello, I’m Alejandra Fruto, and today we’re going to be interviewing…
+Valentina Viñas.
+Ok. Valentina, tell us what you study and what semester you’re in.
+
+Well, I’m currently studying Mechanical and Electronic Engineering, and I’m in my seventh semester.
+
+Ok. So, do I have your permission to record you? Yes, yes. Great, then let’s start with the questions. How often do you need to buy materials for your courses?
+
+Well, it really depends on the course, but usually it’s somewhere between weekly and every two weeks, mostly for labs and in-class activities.
+
+Ok. And what types of materials or elements do you usually use?
+
+Based on my majors, I use a lot of electronic components—things like resistors, capacitors, batteries. For mechanical engineering, it’s mostly materials like aluminum, steel, things like that, especially if you take project-based classes.
+
+Ok. Are there specific moments during the semester or the year when the need to buy materials or other elements usually increases?
+
+Yes, definitely. Throughout the semester it’s a regular purchase, but almost all courses in these two majors have a project component toward the end. So during the last month, the last two weeks, or even the final days before submitting the project, everyone is usually looking for last-minute components—if something burns out, breaks, or if we want to improve the project. We’re constantly looking for materials, especially at the end.
+
+Ok. And where do you usually buy or get these materials?
+
+The first thing I do is look online. You always try to find where it’s cheaper or where you feel more confident buying. For mechanical engineering, here in Bogotá there’s an industrial area where you can go and get whatever material you need or they tell you where to find it. For electronics, it’s more varied—you can order online, or go to “La Novena,” which is full of shopping centers where you can get materials.
+
+Ok. And which do you usually use more: online pages or going directly to physical stores?
+
+It depends on the material. There are materials that are much harder to find—if you go to La Novena, you’ll mostly find very basic things. If I need a more specialized sensor or something uncommon, then definitely online. Sometimes you just can’t find certain materials and you have to figure out a workaround. If it’s something very common, like capacitors, resistors, or LEDs, then La Novena.
+
+Ok. Have you ever bought or sold these kinds of materials to other students?
+
+Not really. These are materials that you either reuse until they stop working, or you use them once and they’ve served their purpose and are no longer useful. So they don’t really have a second life.
+
+Ok. And do students use or exchange other types of items—not directly electronic—maybe academic items or even appliances from other students?
+
+I’ve never bought those. I always try to make sure those kinds of things are new, because you never know where they’ve been.
+Ok. If you had the opportunity to buy used materials or other items from other students that are still in good condition, would you take it?
+
+It depends on the material, but if the opportunity came up and they guaranteed it was in good condition, I would. It’s like giving the material a second life—it’s ecological, sustainable, and if it’s cheaper, even better.
+
+Ok. So one of the factors that directly affects whether you buy something or not is the price.
+
+Both things matter. If it’s second-hand, the first thing is quality—how the material looks, who I’m buying it from. Price would matter if the general market price is much higher. If it’s something that isn’t very expensive and the difference between buying it used and buying it new isn’t that big, I’d much rather buy it new.
+
+Ok. And with the materials you buy or use, what do you usually do once the course ends and you no longer need them?
+
+Normally, I keep them, because courses in the program have some continuity. If I’ve used them once, they might be useful later. Also, in mechanical engineering there are spaces where you can leave materials you’ve already used that are still in relatively good condition, so new students can check what might work for their projects. So they can be reused.
+
+Ok. And where is that space? How does it work? Do you have to do something specific to leave or take materials?
+
+Honestly, it’s pretty simple. It’s mainly inside the mechanical engineering labs. We have project rooms and active workspaces where we build things. In those rooms, there’s usually a corner with an impressive amount of materials and parts. You go there, disassemble your project, leave whatever still works and isn’t damaged, and don’t throw it away. Later, another student who needs something for a project—and doesn’t want to buy it or travel to get it—goes there, checks what’s available, evaluates what works and what doesn’t, and takes what they need. It’s like an exchange that the university doesn’t regulate. You leave things, you take things.
+
+And how often have you been part of that exchange, both leaving materials and picking them up?
+
+Not very often—only when I’m working on project-based courses. At the end of a course, I leave things there, and maybe a semester or a year later I come back to see what I can use again.
+
+Ok. And do you think this is widely used among students in your program?
+
+A lot. It’s basically a rule for every mechanical engineering student: before buying something, check if it’s already there or if something there can replace what you want to buy. In project-based courses, which is when we use the most materials, we’re given a budget and can’t exceed it. So we try to optimize that amount by using materials that were already used and left in those areas.
+
+Ok. Now, changing the topic a bit—are there other things in your community, whether in your program or among friends, that people buy or sell?
+
+In the community—especially mechanical engineering, where everyone loves cars—people sell Hot Wheels. It’s impressive what people trade outside the academic environment. Other than that, academic materials are sold very rarely. Books, maybe, but mostly in the first semesters. Later on, sometimes calculators—especially graphing calculators.
+
+Ok. And for cars or those other items, how do people sell them?
+
+We have a shared mechanical engineering group that includes everyone—organized by semester and also general groups. People post freely there, especially those with small businesses. For example, Hot Wheels sellers post and invite people to ask or meet up.
+
+Ok. And regarding books, which you mentioned are more common in the early semesters—why do you think that difference exists?
+
+Maybe because when you’re starting the program you’re super excited, and the books are easier to get. Courses might rely on one or two main textbooks. As you move forward, the material becomes more specialized and harder to find. Professors often provide it directly, or it’s accessed through the university library, or it’s scientific articles and research—things you don’t really have in physical form.
+
+Ok. So you feel that the need to buy books isn’t the same later in the program as it is at the beginning?
+
+Yes. At first, you might find a virtual version in the university system, but sometimes it’s better to have the physical book—it helps you focus. Later on, professors just give you the materials, or some professors’ “textbooks” are actually their own notes written specifically for the class. Those are books they have, and no one else.
+
+Ok. Great. Thank you very much, Valentina, for your time in this interview.
+
 ## What, How, Why Analysis
 
 | Situation | What? | How? | Why? | Who? |
