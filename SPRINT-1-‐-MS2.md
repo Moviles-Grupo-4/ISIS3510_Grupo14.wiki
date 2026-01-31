@@ -347,11 +347,10 @@ Ok. Great. Thank you very much, Valentina, for your time in this interview.
 
 | Situation | What? | How? | Why? | Who? |
 |----------|------|------|------|------|
-| 1 | |  | |  |
-| 2 | |  | |  |
-| 3 | |  | |  |
-| 4 | |  | |  |
-
+| 1 | The student frequently buys academic materials for labs and projects during the semester. | She purchases materials weekly or every two weeks, especially electronic components and mechanical supplies, and near the end of the semester she rushes to find missing or broken parts with urgency and stress. | Project-based courses constantly require materials, deadlines create pressure, and last-minute failures force quick purchases. | Mechanical and Electronic Engineering student, 7th semester, organized but pressured by deadlines and limited budgets. |
+| 2 | The student searches for materials using both online platforms and physical stores. | She compares prices, reviews trustworthiness, and decides between websites or specific physical zones depending on how specialized or common the component is. | She wants the best balance between low cost and high reliability; specialized items are harder to find physically. | Tech-savvy university student, experienced in searching suppliers, price-sensitive but quality-focused. |
+| 3 | The student avoids buying second-hand items but is conditionally open to them. | She behaves cautiously, carefully evaluating visual condition, seller trust, and price difference before deciding; she prefers new items unless quality is guaranteed. | Fear of poor quality, unknown usage history, and minimal savings compared to new products make her skeptical, although sustainability and lower price motivate openness. | Risk-averse engineering student who values functionality and durability, environmentally aware but pragmatic. |
+| 4 | The student participates in informal reuse and exchange of materials within university labs. | She leaves usable materials in shared lab spaces and occasionally retrieves items left by others in an unregulated but familiar and collaborative environment. | Budget constraints and sustainability encourage reuse, and informal systems reduce effort and cost compared to buying new materials. | Member of the mechanical engineering community, collaborative, resource-optimizing, accustomed to project-based teamwork. |
 ---
 # Juan Esteban Rios - University gastronomic offer
 ## Interview structure  
