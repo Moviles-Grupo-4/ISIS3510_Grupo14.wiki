@@ -238,34 +238,57 @@ The full interview recording is available here:
 ---
 # Alejandra Fruto - University marketplace / bartering app
 ## Interview structure  
+
 **Conducted by: Alejandra Fruto**
-1. Introduction & Context
-What is your name?
-What program do you study and which semester are you currently in?
-As a student, how often do you need to buy things for your academic or personal life (for example: study materials, technology, furniture, appliances, etc.)?
-Are there specific moments during the semester or the year when these needs tend to increase (for example: start of semester, moving periods, end of semester)?
+**1. Introduction & Context**
 
-2. Current Behavior
-When you need to buy something as a student (academic materials or other items), where do you usually look for it or obtain it?
-Have you ever bought or sold second-hand items with other students? What types of items, and how was the experience?
-When you no longer need something (course materials, technology, furniture, or other items), what do you usually do with it?
+- What is your name?  
+Purpose: Establish basic identification and rapport.
 
+- What program do you study and which semester are you currently in?  
+Purpose: Build an initial student profile.
 
-3. Pain Points
-What concerns, if any, make you hesitant to buy second-hand items from other students?
-How do factors like price, quality, or trust influence your decision to buy something used versus new?
+- As a student, how often do you need to buy things for your academic or personal life (for example: study materials, technology, furniture, appliances, etc.)?
+Purpose: Understand purchasing frequency within the student environment.
 
-4. Reuse, Waste & Value
-How do you feel about reusing items that other students no longer need?
-What prevents items that students no longer use from being reused by others
+- Are there specific moments during the semester or the year when these needs tend to increase (for example: start of semester, moving periods, end of semester)?**  
+Purpose: Identify critical moments when demand increases.
 
-5. Wrap-up
-Are there specific items in your community that are commonly bought or sold? If so, how does that exchange usually happen?
+**2. Current Behavior**
+
+- When you need to buy something as a student (academic materials or other items), where do you usually look for it or obtain it?
+Purpose: Identify current solutions and channels.
+
+- Have you ever bought or sold second-hand items with other students? What types of items, and how was the experience?
+Purpose: Understand peer-to-peer second-hand exchange behavior.
+
+- When you no longer need something (course materials, technology, furniture, or other items), what do you usually do with it?
+Purpose: Identify post-use behavior.
+
+**3. Pain Points**
+
+- What concerns, if any, make you hesitant to buy second-hand items from other students?
+Purpose: Identify trust, quality, and risk concerns.
+
+- How do factors like price, quality, or trust influence your decision to buy something used versus new? 
+Purpose: Understand decision-making criteria.
+
+**4. Reuse, Waste & Value**
+
+- How do you feel about reusing items that other students no longer need?  
+Purpose: Explore attitudes toward reuse and sustainability.
+- What prevents items that students no longer use from being reused by others?
+Purpose: Identify barriers to reuse within the student community.
+
+**5. Wrap-up**
+
+- Are there specific items in your community that are commonly bought or sold? If so, how does that exchange usually happen? 
+Purpose: Identify common marketplace items and existing exchange mechanisms.
 
 ## Interview summary
-The 5-minute summary recording of the interview can be accessed here:
-The full interview recording is available here: 
-The full interview recording is available here: 
+The 5-minute summary recording of the interview can be accessed here: [five min highlight](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Finterview%20summary%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed0023f84%2Dd5a5%2D46a0%2D91fa%2De2133fd2ff85)
+The full interview recording is available here:  [full interview](https://uniandes-my.sharepoint.com/personal/jd_torresa1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjd%5Ftorresa1%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FMS2%2DInterviews%2FAlejandra%20Fruto%20%2D%20Interview%2Ffull%20interview%20%2D%20Marketplace%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef0ca5012%2Df6f3%2D491d%2D87ee%2Dc393fcca2915)
+
 ## Interview transcript
 
 Hello, I’m Alejandra Fruto, and today we’re going to be interviewing…
