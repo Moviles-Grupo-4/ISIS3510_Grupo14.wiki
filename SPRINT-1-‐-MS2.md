@@ -596,9 +596,11 @@ Ana: You too, bye.
 
 ## Interview summary
 The 5-minute summary recording of the interview can be accessed here:
-The full interview recording is available here: 
-The full interview recording is available here: 
-## Interview transcript
+
+The full interview recording is available here: https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgCzyOkwI2JGQ60o8bI8Kf3sAe8s4TuPVYPhHNIR6rTEuVc?e=6z9z6O
+
+The full interview recording is available here: https://uniandes-my.sharepoint.com/:f:/g/personal/jd_torresa1_uniandes_edu_co/IgCzyOkwI2JGQ60o8bI8Kf3sAe8s4TuPVYPhHNIR6rTEuVc?e=6z9z6O
+
 ## What, How, Why Analysis
 
 | Situation | What? | How? | Why? | Who? |
