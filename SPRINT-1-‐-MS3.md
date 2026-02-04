@@ -1,17 +1,5 @@
 # MS3 – Defining a Solution
 
-## Course Information
-- **Course:** ISIS-3510 – Construcción de Aplicaciones Móviles  
-- **Micro Sprint:** MS3  
-- **Deliverable:** Defining a solution: problem, solution, empathy maps, and personas  
-- **Group members:**  
-  - Name 1  
-  - Name 2  
-  - Name 3  
-  - (Add as needed)
-
----
-
 ## 1. Brainstorming Process 
 
 ### 1.1 Methodology Used
