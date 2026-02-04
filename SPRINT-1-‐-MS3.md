@@ -51,7 +51,9 @@ Clearly state the problem chosen for the semester and justify the decision.
 > **Note:** Each empathy map corresponds to a different prospective user and is presented as an image using the official course template.
 
 ### Empathy Map 1 – User Type
-![Empathy Map 1](path/to/empathy_map_1.png)
+He is a university student with a limited budget who frequently needs academic materials and occasionally personal items during the semester.
+
+![Empathy Map 1](https://github.com/user-attachments/assets/d3f3451b-4e2f-4ce1-889b-0acb40441ce5)
 
 ---
 
