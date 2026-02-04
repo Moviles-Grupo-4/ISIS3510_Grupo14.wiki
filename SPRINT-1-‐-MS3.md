@@ -65,7 +65,8 @@ She is a university student who finishes courses with items she no longer needs 
 ---
 
 ### Empathy Map 3 – User Type
-![Empathy Map 3](path/to/empathy_map_2.png)
+![Uploading Empathy map Template_2026-02-04_04-18-25.png…]()
+thy_map_2.png)
 
 ---
 
