@@ -88,11 +88,12 @@ He is a 53 year old architecture professor that is far from being a tech guy.
 
 ---
 
-## 4. YX Personas 
+## 4. Personas 
 
 > **Note:** Personas must follow the guidelines explained in the C2 workshop and use the official course template.
 
-### Persona 1 – Name
+### Persona 1 – Martina Rivera
+![Persona 1](https://github.com/user-attachments/assets/fa0c591c-7812-4048-99ce-9cefd1eb55f2)
 
 ---
 
