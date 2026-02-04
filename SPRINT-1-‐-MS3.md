@@ -72,8 +72,10 @@ She is a new student who doesn’t know where to find course materials, wants to
 
 ---
 
-### Empathy Map 4 – User Type
-![Empathy Map 4](path/to/empathy_map_2.png)
+### Empathy Map 4 – Graduating Student
+She is graduating student and wants to get rid of course materials quickly, but hates the effort of selling through chats.
+
+![Empathy Map 4](https://github.com/user-attachments/assets/ebfe60aa-d8ba-47c5-bf08-ef4670028344)
 
 ---
 
