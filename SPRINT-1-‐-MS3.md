@@ -55,8 +55,9 @@ Clearly state the problem chosen for the semester and justify the decision.
 
 ---
 
-### Empathy Map 2 – User Type
-![Empathy Map 2](path/to/empathy_map_2.png)
+### Empathy Map 2 – Student Seller/ Reuser
+She is a university student who finishes courses with items she no longer needs and does not want them to go to waste.
+<img width="3252" height="4131" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/50de2565-dca5-41c4-a260-fdad4faf4126" />
 
 ---
 
