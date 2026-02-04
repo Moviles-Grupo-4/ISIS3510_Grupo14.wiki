@@ -77,6 +77,10 @@ She is graduating student and wants to get rid of course materials quickly, but 
 
 ![Empathy Map 4](https://github.com/user-attachments/assets/73bf55a6-3fba-413f-a276-090a51aaf432)
 
+### Empathy Map 4 – Graduating Student
+He is a 53 year old architecture professor that is far from being a tech guy.
+<img width="658" height="732" alt="image" src="https://github.com/user-attachments/assets/16354bdf-2c43-4967-8be9-47d52eff754d" />
+
 ---
 
 ### Empathy Map 5 – User Type
