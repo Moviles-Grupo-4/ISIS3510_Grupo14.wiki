@@ -61,12 +61,16 @@ He is a university student with a limited budget who frequently needs academic m
 
 She is a university student who finishes courses with items she no longer needs and does not want them to go to waste.
 
-![Empathy Map 2](https://github.com/user-attachments/assets/50de2565-dca5-41c4-a260-fdad4faf4126)
+
 ---
 
-### Empathy Map 3 – User Type
-![Uploading Empathy map Template_2026-02-04_04-18-25.png…]()
-thy_map_2.png)
+### Empathy Map 3 – New Student
+
+She is a new student who doesn’t know where to find course materials, wants to save money, and needs fast, trustworthy options.
+![Empathy Map 3](https://github.com/user-attachments/assets/5ab4e101-7025-4a71-81bb-0148f454b678)
+
+
+
 
 ---
 
