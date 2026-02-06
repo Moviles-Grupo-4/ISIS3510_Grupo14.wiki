@@ -104,22 +104,18 @@ She is a mother leaving her daughter at college for her first semester; they are
 ### Persona 3 – Name
 
 ---
-
-## 5. Solution Description 
+## 5. Solution Description
 
 ### 5.1 Overview of the Solution
-Provide a high-level description of the proposed solution.
+The solution is a **university-focused digital marketplace** that allows students to buy and sell academic materials and everyday items within a trusted, organized campus environment. It centralizes access to second-hand resources so students can quickly find what they need without relying on scattered chats or unreliable platforms.
 
 ### 5.2 How the Solution Addresses the Problem
-Explain how the solution responds directly to the selected problem and user needs.
+The platform directly addresses students’ need for **predictable and reliable access** to items during high-pressure academic moments by offering a structured, course- and campus-based marketplace. It reduces time wasted searching across multiple channels, minimizes uncertainty around availability and trust, and allows students to focus their time and energy on their studies rather than logistics.
 
 ### 5.3 Key Features
-List and briefly describe the main features of the solution.
-
-- Feature 1:
-- Feature 2:
-- Feature 3:
+- **Organized Listings by Course and Category**: Items are grouped by academic course and general-use categories, making it easy to find relevant materials quickly.
+- **Trusted Student Marketplace**: Verified student profiles and clear item information increase trust compared to informal social media groups.
+- **Fast Search and Availability Visibility**: Real-time availability and simple search reduce last-minute stress near deadlines.
 
 ### 5.4 Target Users
-Explain which personas and empathy maps are mainly addressed by the solution.
-
+The solution primarily addresses personas like **Martina Rivera**, a STEM university student who needs affordable materials, reliable access during peak academic weeks, and a way to avoid wasting time searching across multiple platforms. It is also aligned with empathy maps of students who feel anxious, overwhelmed, or distracted due to uncertainty and inefficiency in current buy/sell processes.
