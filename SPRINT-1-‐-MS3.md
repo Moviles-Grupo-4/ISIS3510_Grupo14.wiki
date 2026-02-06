@@ -184,7 +184,9 @@ She is a mother leaving her daughter at college for her first semester; they are
 
 ---
 
-### Persona 2 - Name
+### Persona 2 - Farid Perez
+<img width="1521" height="1636" alt="image" src="https://github.com/user-attachments/assets/59735cb5-d71e-4245-9c62-da57e7899e2b" />
+
 ---
 
 ### Persona 3 – Name
