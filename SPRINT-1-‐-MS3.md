@@ -1,30 +1,71 @@
 # MS3 – Defining a Solution
 
-## 1. Brainstorming Process 
+## 1. Brainstorming Process
 
 ### 1.1 Methodology Used
-Describe the brainstorming technique(s) used (e.g., Crazy 8s, Brainwriting, SCAMPER) and how they were applied according to what was taught in class.
+
+The brainstorming session followed a **free ideation approach inspired by Brainstorming and Brainwriting techniques**, as taught in class.  
+Each team member contributed ideas freely, without restrictions on feasibility or direct relevance to the project at first. The goal was to encourage creativity and avoid early judgment.
+
+Once all ideas were collected, the team collaboratively filtered, grouped, and refined them. Through this process, we converged on **nine potential solution ideas** that aligned with the problem space and user needs identified in earlier stages.
+
+---
 
 ### 1.2 Process Description
-Explain step by step how the brainstorming session was conducted:
-- Duration  
-- Tools used (Miro, FigJam, paper, etc.)  
-- Roles (if any)  
-- Rules followed  
+
+The brainstorming session was conducted as follows:
+
+- **Duration:** Approximately 20 minutes  
+- **Tools used:** Paper and pencil  
+- **Roles:**  
+  - All team members actively proposed ideas  
+  - Silvana was responsible for writing down all ideas as they were mentioned  
+- **Rules followed:**  
+  - No idea was considered bad or invalid  
+  - No criticism or evaluation during idea generation  
+  - Quantity over quality in the initial phase  
+
+Each participant verbally shared ideas while they were immediately documented. Only after the ideation phase ended did the team move into filtering and organizing the ideas.
+
+---
 
 ### 1.3 Ideas Generated
-List and briefly describe the ideas generated during the brainstorming phase.
 
-- Idea 1:
-- Idea 2:
-- Idea 3:
-- Idea 4:
-- (Add as needed)
+The following ideas were generated during the brainstorming phase:
+
+1. **Measure product dimensions with the camera**  
+   A feature that allows users to measure product dimensions using their phone camera.
+
+2. **Find products a user likes using the back camera**  
+   An image-recognition feature that suggests products based on objects the user scans with their camera.
+
+3. **Bluetooth-based seller proximity notifications**  
+   Users receive notifications when they are physically close to someone selling products.
+
+4. **Seller distance indicator**  
+   A feature that shows how close a seller is to the user in real time.
+
+5. **Refunds with a points-based system**  
+   Instead of traditional refunds, users receive points that can be reused within the platform.
+
+6. **FOMO page for hot sales**  
+   A section that highlights trending products and the most popular or fast-selling items.
+
+7. **Auction system for high-demand or hard-to-sell products**  
+   Sellers can auction products that are either very popular or difficult to sell.
+
+8. **Happy Hour pricing**  
+   Time-limited discounts where prices drop significantly during specific periods.
+
+9. **Nearby purchases visibility**  
+   A feature that shows products recently bought by people around the user.
+
+These ideas served as the foundation for evaluating feasibility, user value, and alignment with the project goals in later stages.
 
 ### 1.4 Evidence
 Include visual evidence of the brainstorming process.
 
-![Brainstorming Evidence](path/to/image.png)
+<img width="1280" height="518" alt="image" src="https://github.com/user-attachments/assets/5a2a2722-a577-4008-aa82-611f48c6ebe0" />
 
 ---
 
