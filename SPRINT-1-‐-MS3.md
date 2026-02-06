@@ -151,20 +151,9 @@ She is a mother leaving her daughter at college for her first semester; they are
 The solution is a **university-focused digital marketplace** that allows students to buy and sell academic materials and everyday items within a trusted, organized campus environment. It centralizes access to second-hand resources so students can quickly find what they need without relying on scattered chats or unreliable platforms.
 
 ### 5.2 How the Solution Addresses the Problem
-The platform directly addresses students’ need for **predictable and reliable access** to items during high-pressure academic moments by offering a structured, course- and campus-based marketplace. It reduces time wasted searching across multiple channels, minimizes uncertainty around availability and trust, and allows students to focus their time and energy on their studies rather than logistics.
+The platform gives students predictable, reliable access to items during high-pressure academic moments through a structured, course- and campus-based marketplace. It reduces time wasted searching across multiple channels, minimizes uncertainty around availability and trust, and allows students to focus their time and energy on their studies rather than logistics. Some of the features the solution includes are organized listings by course and category, the option to check if an account is verified, limited-time price drops (happy-hour discounts), and proximity-based notifications that alert users when nearby students are selling relevant items.
 
-### 5.3 Key Features
-
-- **Organized Listings by Course and Category**  
-  Items are structured by academic course, department, and general-use categories (e.g., electronics, furniture), ensuring students can quickly locate relevant materials without browsing unrelated listings.
-
-- **Trusted Student Marketplace**  
-  The platform uses verified university accounts, seller profiles, and transaction history to create a safer and more reliable exchange environment than informal chat groups or social media.
-
-- **Smart Discovery and Context-Aware Features**  
-  The platform integrates smart features such as trending items (“hot sales”), limited-time price drops (happy-hour discounts), and proximity-based notifications that alert users when nearby students are selling relevant items. These tools help students discover opportunities efficiently and make timely decisions without manual searching across platforms.
-
-### 5.4 Target Users
+### 5.3 Target Users
 
 The solution targets multiple student profiles within the university environment, including:
 - Students who need fast and reliable access to academic materials during peak academic periods.
