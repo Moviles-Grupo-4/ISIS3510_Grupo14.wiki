@@ -9,8 +9,6 @@ Each team member contributed ideas freely, without restrictions on feasibility o
 
 Once all ideas were collected, the team collaboratively filtered, grouped, and refined them. Through this process, we converged on **nine potential solution ideas** that aligned with the problem space and user needs identified in earlier stages.
 
----
-
 ### 1.2 Process Description
 
 The brainstorming session was conducted as follows:
@@ -26,8 +24,6 @@ The brainstorming session was conducted as follows:
   - Quantity over quality in the initial phase  
 
 Each participant verbally shared ideas while they were immediately documented. Only after the ideation phase ended did the team move into filtering and organizing the ideas.
-
----
 
 ### 1.3 Ideas Generated
 
