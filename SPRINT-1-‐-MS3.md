@@ -124,7 +124,7 @@ This problem was selected because:
 - It presents a feasible scope for a mobile solution within the course timeline.
 - It offers flexibility for innovation while remaining grounded in real user problems.
 
-* Compared to other problem spaces explored, the marketplace problem demonstrated the strongest alignment between user pain points, technical feasibility, and learning objectives of the course
+Compared to other problem spaces explored, the marketplace problem demonstrated the strongest alignment between user pain points, technical feasibility, and learning objectives of the course
 
 ---
 
