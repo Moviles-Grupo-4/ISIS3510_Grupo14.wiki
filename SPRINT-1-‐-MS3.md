@@ -90,7 +90,8 @@ Clearly state the problem chosen for the semester and justify the decision.
 ### Empathy Map 1 – User Type
 He is a university student with a limited budget who frequently needs academic materials and occasionally personal items during the semester.
 
-![Empathy Map 1](https://github.com/user-attachments/assets/d3f3451b-4e2f-4ce1-889b-0acb40441ce5)
+
+![Empathy Map 1](https://github.com/user-attachments/assets/e361e33f-842c-4b2e-af58-d19be55557f8)
 
 ---
 
