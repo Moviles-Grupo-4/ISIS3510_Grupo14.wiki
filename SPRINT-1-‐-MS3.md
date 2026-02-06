@@ -113,9 +113,22 @@ The solution is a **university-focused digital marketplace** that allows student
 The platform directly addresses students’ need for **predictable and reliable access** to items during high-pressure academic moments by offering a structured, course- and campus-based marketplace. It reduces time wasted searching across multiple channels, minimizes uncertainty around availability and trust, and allows students to focus their time and energy on their studies rather than logistics.
 
 ### 5.3 Key Features
-- **Organized Listings by Course and Category**: Items are grouped by academic course and general-use categories, making it easy to find relevant materials quickly.
-- **Trusted Student Marketplace**: Verified student profiles and clear item information increase trust compared to informal social media groups.
-- **Fast Search and Availability Visibility**: Real-time availability and simple search reduce last-minute stress near deadlines.
+
+- **Organized Listings by Course and Category**  
+  Items are structured by academic course, department, and general-use categories (e.g., electronics, furniture), ensuring students can quickly locate relevant materials without browsing unrelated listings.
+
+- **Trusted Student Marketplace**  
+  The platform uses verified university accounts, seller profiles, and transaction history to create a safer and more reliable exchange environment than informal chat groups or social media.
+
+- **Smart Discovery and Context-Aware Features**  
+  The platform integrates smart features such as trending items (“hot sales”), limited-time price drops (happy-hour discounts), and proximity-based notifications that alert users when nearby students are selling relevant items. These tools help students discover opportunities efficiently and make timely decisions without manual searching across platforms.
 
 ### 5.4 Target Users
-The solution primarily addresses personas like **Martina Rivera**, a STEM university student who needs affordable materials, reliable access during peak academic weeks, and a way to avoid wasting time searching across multiple platforms. It is also aligned with empathy maps of students who feel anxious, overwhelmed, or distracted due to uncertainty and inefficiency in current buy/sell processes.
+
+The solution targets multiple student profiles within the university environment, including:
+- Students who need fast and reliable access to academic materials during peak academic periods.
+- Students with limited budgets who seek affordable, second-hand alternatives without sacrificing quality or trust.
+- Students who want to sell or reuse items they no longer need but find current channels disorganized or inefficient.
+- Students living in shared housing who frequently buy and sell everyday items such as electronics, furniture, or appliances within the campus community.
+
+These users share a common need for structured, predictable, and time-efficient access to resources in a high-pressure academic context.
