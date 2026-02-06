@@ -81,22 +81,50 @@ Include visual evidence of the brainstorming process.
 
 ---
 
-## 2. Problem Definition and Decision Process 
+## 2. Problem Definition and Decision Process
 
 ### 2.1 Problem Statements
-Describe the main problems identified during brainstorming.
 
-- Problem 1:
-- Problem 2:
-- Problem 3:
+During the brainstorming and problem exploration phase, the team identified several potential problem spaces. After discussion, we focused on the following main problems that were considered the most relevant and interesting:
+
+**Problem 1: Lack of visibility of the university gastronomic offer**  
+Around the university, there is a wide variety of places offering breakfast, lunch, snacks, desserts, and coffee. However, there is no centralized way to discover this diverse gastronomic offer. This limits users’ ability to explore new places, reduces visibility for small or emerging businesses, and forces establishments to rely mainly on word-of-mouth, advertisements, or physical location to attract customers.
+
+**Problem 2: Food waste in Bogotá**  
+Food waste is a major issue, particularly in the food industry, where businesses often produce more food than they sell. Excess food frequently goes to waste instead of being reused. There is an opportunity to connect consumers with nearby restaurants, cafés, and bakeries that have leftover food, allowing users to rescue food while helping businesses reduce waste.
+
+**Problem 3: Parking uncertainty at Universidad de los Andes**  
+Parking at Universidad de los Andes is limited, causing long lines and waiting times for students and staff. One of the main issues is the lack of real-time information about parking availability, queue length, or estimated waiting time. This uncertainty leads to stress, wasted time, and inefficient decision-making before arriving on campus.
+
+**Problem 4: Inefficiency in peer-to-peer buying and selling within the university community**  
+Students frequently buy and sell second-hand items such as furniture, technology, and academic materials. However, existing solutions are fragmented, lack trust mechanisms, and do not fully leverage proximity, social proof, or real-time information within the university environment.
 
 ### 2.2 Convergence and Divergence Strategy
-Explain clearly how you diverged and converged ideas.  
-Mention the specific technique used (e.g., Dot Voting, Impact vs Effort Matrix).
+
+The team followed a structured divergence and convergence process throughout problem definition.
+
+During the **divergence phase**, we explored multiple problem spaces based on brainstorming outcomes and course-provided problem statements. Each problem was analyzed broadly without early filtering, allowing the team to consider different contexts, user needs, and solution opportunities.
+
+To move into **convergence**, we applied several techniques:
+- **What, How, Why analysis** for each interview conducted, allowing us to extract deeper user motivations and core needs.
+- **Journey Maps**, developed for the two most promising ideas: the Parking App and the Marketplace concept. These helped us visualize user experiences, pain points, and opportunities.
+- Group discussion and qualitative comparison based on impact, feasibility, and alignment with user needs identified in interviews.
+
+Through this process, the team gradually narrowed down the options and focused on the solution space with the strongest balance between relevance, feasibility, and potential impact.
 
 ### 2.3 Final Problem Selected
-Clearly state the problem chosen for the semester and justify the decision.
 
+After converging, the team decided to focus on the following problem for the semester:
+
+**The lack of an efficient, trusted, and context-aware marketplace for buying and selling products within the university community.**
+
+This problem was selected because:
+- It directly addresses recurring needs identified in user interviews.
+- It allows the integration of proximity, trust, and social context, which are especially relevant in a university environment.
+- It presents a feasible scope for a mobile solution within the course timeline.
+- It offers flexibility for innovation while remaining grounded in real user problems.
+
+Compared to other problem spaces explored, the marketplace problem demonstrated the strongest alignment between user pain points, technical feasibility, and learning objectives of the course.
 ---
 
 ## 3. XY Empathy Maps 
