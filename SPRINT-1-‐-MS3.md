@@ -58,7 +58,23 @@ The following ideas were generated during the brainstorming phase:
 
 These ideas served as the foundation for evaluating feasibility, user value, and alignment with the project goals in later stages.
 
-### 1.4 Evidence
+### 1.4 Idea Classification
+
+After generating the ideas, the team classified them using the **Rational, Darling, Long Shot, and Likely to Delight** framework, as learned in class.
+
+| Idea | Category | Justification |
+|----|----|----|
+| Measure product dimensions with the camera | Long Shot | Requires advanced computer vision and accurate calibration, making it technically complex but potentially very valuable. |
+| Find products a user likes using the back camera | Long Shot | High innovation potential but depends on sophisticated image recognition and recommendation systems. |
+| Bluetooth-based seller proximity notifications | Darling | Interesting and innovative, but adds complexity and may not directly solve the main user pain point. |
+| Seller distance indicator | Rational | Technically feasible and directly improves trust and decision-making in the marketplace. |
+| Refunds with a points-based system | Rational | Easy to implement and aligned with common marketplace practices, improving retention and flexibility. |
+| FOMO page for hot sales | Likely to Delight | Low complexity and high perceived user value by increasing engagement and excitement. |
+| Auction system for high-demand or hard-to-sell products | Darling | Attractive for differentiation but adds interaction and pricing complexity. |
+| Happy Hour pricing | Likely to Delight | Simple to implement and creates urgency and engagement for users. |
+| Nearby purchases visibility | Rational | Feasible and useful for social proof, helping users make more confident purchasing decisions. |
+
+### 1.5 Evidence
 Include visual evidence of the brainstorming process.
 
 <img width="1280" height="518" alt="image" src="https://github.com/user-attachments/assets/5a2a2722-a577-4008-aa82-611f48c6ebe0" />
