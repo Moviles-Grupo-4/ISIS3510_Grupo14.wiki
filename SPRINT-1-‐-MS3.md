@@ -144,7 +144,7 @@ He is a university student with a limited budget who frequently needs academic m
 
 She is a university student who finishes courses with items she no longer needs and does not want them to go to waste.
 
-![Empathy Map 2](https://github.com/user-attachments/assets/50de2565-dca5-41c4-a260-fdad4faf4126)
+![Empathy Map 2](https://github.com/user-attachments/assets/3a6b589b-dd14-4de8-904d-a79af221b64c)
 ---
 
 ### Empathy Map 3 – New Student
