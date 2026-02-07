@@ -158,7 +158,7 @@ She is a new student who doesn’t know where to find course materials, wants to
 ### Empathy Map 4 – Graduating Student
 She is graduating student and wants to get rid of course materials quickly, but hates the effort of selling through chats.
 
-![Empathy Map 4](https://github.com/user-attachments/assets/73bf55a6-3fba-413f-a276-090a51aaf432)
+![Empathy Map 4](https://github.com/user-attachments/assets/63d8adeb-afbc-4c08-ad5a-50e536ef2534)
 
 ### Empathy Map 4 – Graduating Student
 He is a 53 year old architecture professor that is far from being a tech guy.
