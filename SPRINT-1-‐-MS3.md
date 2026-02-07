@@ -170,7 +170,7 @@ He is a 53 year old architecture professor that is far from being a tech guy.
 ---
 
 ### Empathy Map 5 – Mother
-She is a mother leaving her daughter at college for her first semester; they are new to the city.
+She is a mother (former undergraduate Uniandes student) leaving her daughter at college for her first semester; they are new to the city after a long time.
 <img width="925" height="1280" alt="image" src="https://github.com/user-attachments/assets/e4b607c3-762a-4404-82cf-aa1dd5257b40" />
 
 ---
