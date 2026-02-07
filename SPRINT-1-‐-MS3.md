@@ -189,7 +189,9 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 
 ---
 
-### Persona 3 – Name
+### Persona 3 – Leo Slim
+
+<img width="1521" height="1636" alt="Untitled Diagram drawio (3)" src="https://github.com/user-attachments/assets/289810df-b867-448e-8f7a-0ec3b2b56cb1" />
 
 ---
 ## 5. Solution Description
