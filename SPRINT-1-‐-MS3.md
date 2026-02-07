@@ -151,7 +151,7 @@ She is a university student who finishes courses with items she no longer needs 
 
 She is a new student who doesn’t know where to find course materials, wants to save money, and needs fast, trustworthy options.
 
-![Empathy Map 3](https://github.com/user-attachments/assets/5ab4e101-7025-4a71-81bb-0148f454b678)
+![Empathy Map 3](https://github.com/user-attachments/assets/36bb5804-6d3a-4066-8ac9-afee67574db8)
 
 ---
 
