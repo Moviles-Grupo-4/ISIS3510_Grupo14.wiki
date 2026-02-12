@@ -59,7 +59,37 @@ To identify friction points, areas of interest, or confusing flows that may requ
 
 #### Why Type 2
 
-This is a Type 2 question because it analyzes how users interact with different sections inside the app in order to improve their experience and enable personalized in-app features. Using internal app event logs that track screen
+This is a Type 2 question because it analyzes how users interact with different sections inside the app in order to improve their experience and enable personalized in-app features. Using internal app event logs that track screenviews, time spent, navigation paths, and session duration, we can identify engagement and friction points to optimize flows and enable personalized in-  
+app recommendations and notifications that improve the user experience.
+
+### Type 3 - New or deprecated / updated features
+
+#### Business Question
+
+Which core marketplace functionalities are rarely used or frequently abandoned by users?
+
+#### Purpose
+
+To support decisions about which features should be improved, redesigned, deprecated, or replaced.
+
+#### Why
+
+This question informs feature-level decisions by evaluating whether core functionalities truly provide value to users. Using internal app telemetry data such as feature usage frequency, completion rates, and abandonment metrics we can identify which functionalities are rarely used or frequently exited before completion. By analyzing these patterns, we can make data-driven decisions to improve, redesign, or remove underperforming features within the marketplace.
+
+### Type 4 - Benefits from data
+
+#### Business Question
+
+What categories or types of products generate the highest number of successful transactions in the marketplace?
+
+#### Purpose
+
+To understand where the marketplace delivers the most value and to prioritize categories that strengthen the platform’s impact and relevance.
+
+#### Why
+
+This question focuses on **value generation and outcomes** (successful transactions), not just usage or interaction, helping quantify the benefits produced by the data.
+
 
 
 ---
