@@ -1,12 +1,11 @@
-# MS4 – Name Missing
 
 # 1. Short Descriptions
 
-## 1.1 Short Problem Description
+## Problem Description
 
 Students within the Universidad de los Andes community frequently buy and sell second-hand items such as furniture, technology, and academic materials. However, current peer-to-peer solutions are fragmented, unreliable, and not tailored to the university context. The lack of trust mechanisms, social validation, proximity-based discovery, and real-time information makes these transactions inefficient, unsafe, and time-consuming for students.
 
-## 1.2 Short Proposed Solution Description
+## Proposed Solution Description
 
 The proposed solution is a mobile marketplace designed exclusively for the Universidad de los Andes community. The app enables students to buy and sell products in a trusted, efficient, and context-aware environment by leveraging university affiliation, proximity, and social signals. By centralizing listings, incorporating verification and trust features, and adapting to student-specific needs, the platform simplifies peer-to-peer transactions and improves the overall buying and selling experience on campus.
 
