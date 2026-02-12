@@ -1,20 +1,24 @@
 # MS4 – Name Missing
 
-## 1. Short Descriptions
+# 1. Short Descriptions
 
-### 1.1 Short Problem Description
+## 1.1 Short Problem Description
 
-### 1.2 Short Proposed Solution Description
+Students within the Universidad de los Andes community frequently buy and sell second-hand items such as furniture, technology, and academic materials. However, current peer-to-peer solutions are fragmented, unreliable, and not tailored to the university context. The lack of trust mechanisms, social validation, proximity-based discovery, and real-time information makes these transactions inefficient, unsafe, and time-consuming for students.
 
----
+## 1.2 Short Proposed Solution Description
 
-## 2. Analytics Persona
-
-### 2.1 Persona Definition
+The proposed solution is a mobile marketplace designed exclusively for the Universidad de los Andes community. The app enables students to buy and sell products in a trusted, efficient, and context-aware environment by leveraging university affiliation, proximity, and social signals. By centralizing listings, incorporating verification and trust features, and adapting to student-specific needs, the platform simplifies peer-to-peer transactions and improves the overall buying and selling experience on campus.
 
 ---
 
-## 3. PAS Diagram
+# 2. Analytics Persona
+
+<img width="1521" height="1636" alt="monoanalytic drawio" src="https://github.com/user-attachments/assets/eaf9096b-2e18-4f24-9b28-21106b919b33" />
+
+---
+
+# 3. PAS Diagram
 
 | # | Problem | Alternative | Solution |
 |---|---------|------------|----------|
@@ -27,106 +31,72 @@
 
 ---
 
-## 4. Context Canva
+# 4. Context Canva
 
 ---
 
-## 5. Business Questions
+# 5. Business Questions
 
-### Type 1 - App’s telemetry
-
-#### Business Question 1
-
-How many active users interact with the marketplace per day and how does this evolve over time?
-
-#### Purpose
-
+## Type 1 - App’s telemetry
+### Question
+**How many active users interact with the marketplace per day and how does this evolve over time?**
+### Purpose
 To understand the overall adoption and usage level of the marketplace, and to detect growth, stagnation, or decline patterns.
-
-#### Why
-
+### Why
 This is a Type 1 question because it is based purely on system-generated behavioral logs and measures what users are doing inside the app, without interpreting motivations, satisfaction, or experience. Event data automatically collected by the app, including login events, session timestamps, user IDs, and interaction events such as viewing or posting items. Using this data, we will define daily active users, who generate at least one session or interaction per day. We can analyze trends to detect growth, stagnation, or decline in platform usage.
 
-### Type 2 - Direct user experience improvement
+## Type 2 - Direct user experience improvement
 
-#### Business Question 1
-
-Which sections  of the marketplace do users spend the most time on during a session/visit?
-
-#### Purpose
-
+### Question 1
+**Which sections  of the marketplace do users spend the most time on during a session/visit?**
+### Purpose
 To identify friction points, areas of interest, or confusing flows that may require UX improvements or redesign.
-
-#### Why Type 2
-
+### Why
 This is a Type 2 question because it analyzes how users interact with different sections inside the app in order to improve their experience and enable personalized in-app features. Using internal app event logs that track screenviews, time spent, navigation paths, and session duration, we can identify engagement and friction points to optimize flows and enable personalized in-  
 app recommendations and notifications that improve the user experience.
 
-#### Business Question 2
+### Question 2
+### Purpose
+### Why
 
-#### Purpose
+### Question 3
+### Purpose
+### Why
 
-#### Why Type 2
+### Question 4
+### Purpose
+### Why
 
-#### Business Question 3
+## Type 3 - New or deprecated / updated features
 
-#### Purpose
-
-#### Why Type 2
-
-#### Business Question 4
-
-#### Purpose
-
-#### Why Type 2
-
-### Type 3 - New or deprecated / updated features
-
-#### Business Question 1
-
-Which core marketplace functionalities are rarely used or frequently abandoned by users?
-
-#### Purpose
-
+### Question 1
+**Which core marketplace functionalities are rarely used or frequently abandoned by users?**
+### Purpose
 To support decisions about which features should be improved, redesigned, deprecated, or replaced.
-
-#### Why
-
+### Why
 This question informs feature-level decisions by evaluating whether core functionalities truly provide value to users. Using internal app telemetry data such as feature usage frequency, completion rates, and abandonment metrics we can identify which functionalities are rarely used or frequently exited before completion. By analyzing these patterns, we can make data-driven decisions to improve, redesign, or remove underperforming features within the marketplace.
 
-#### Business Question 2
+### Question 2
+### Purpose
+### Why
 
-#### Purpose
+### Question 3
+### Purpose
+### Why
 
-#### Why Type 3
+## Type 4 - Benefits from data
 
-#### Business Question 3
-
-#### Purpose
-
-#### Why Type 3
-
-### Type 4 - Benefits from data
-
-#### Business Question
-
-What categories or types of products generate the highest number of successful transactions in the marketplace?
-
-#### Purpose
-
+### Question 1
+**What categories or types of products generate the highest number of successful transactions in the marketplace?**
+### Purpose
 To understand where the marketplace delivers the most value and to prioritize categories that strengthen the platform’s impact and relevance.
+### Why
+This question focuses on value generation and outcomes (successful transactions), not just usage or interaction, helping quantify the benefits produced by the data.
 
-#### Why
-
-This question focuses on **value generation and outcomes** (successful transactions), not just usage or interaction, helping quantify the benefits produced by the data.
-
-### Type 5 - Benefits from data
-
-#### Business Question
-
-#### Purpose
-
-#### Why
+## Type 5 - Benefits from data
+### Question 1
+### Purpose
+### Why
 
 ---
 
