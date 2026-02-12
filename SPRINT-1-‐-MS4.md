@@ -69,7 +69,7 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 
 | **Business Question** | **Purpose** | **Why Type 5** |
 |-----------------------|------------|---------------|
-| How can we use academic program information to deliver personalized in-app product recommendations that increase purchase conversion among different student segments? | To increase transaction rates through segmentation-based personalization aligned with academic context. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. By integrating official academic program data with internal browsing and transaction logs, we can segment users by career and dynamically adjust recommendations to measure conversion uplift across segments. |
+| **How can we use academic program information to deliver personalized in-app product recommendations that increase purchase conversion among different student segments? **| To increase transaction rates through segmentation-based personalization aligned with academic context. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. By integrating official academic program data with internal browsing and transaction logs, we can segment users by career and dynamically adjust recommendations to measure conversion uplift across segments. |
 
 ---
 
