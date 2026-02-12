@@ -35,7 +35,7 @@
 
 ### Type 1 - App’s telemetry
 
-#### Business Question
+#### Business Question 1
 
 How many active users interact with the marketplace per day and how does this evolve over time?
 
@@ -49,7 +49,7 @@ This is a Type 1 question because it is based purely on system-generated behavio
 
 ### Type 2 - Direct user experience improvement
 
-#### Business Question
+#### Business Question 1
 
 Which sections  of the marketplace do users spend the most time on during a session/visit?
 
@@ -62,9 +62,27 @@ To identify friction points, areas of interest, or confusing flows that may requ
 This is a Type 2 question because it analyzes how users interact with different sections inside the app in order to improve their experience and enable personalized in-app features. Using internal app event logs that track screenviews, time spent, navigation paths, and session duration, we can identify engagement and friction points to optimize flows and enable personalized in-  
 app recommendations and notifications that improve the user experience.
 
+#### Business Question 2
+
+#### Purpose
+
+#### Why Type 2
+
+#### Business Question 3
+
+#### Purpose
+
+#### Why Type 2
+
+#### Business Question 4
+
+#### Purpose
+
+#### Why Type 2
+
 ### Type 3 - New or deprecated / updated features
 
-#### Business Question
+#### Business Question 1
 
 Which core marketplace functionalities are rarely used or frequently abandoned by users?
 
@@ -75,6 +93,18 @@ To support decisions about which features should be improved, redesigned, deprec
 #### Why
 
 This question informs feature-level decisions by evaluating whether core functionalities truly provide value to users. Using internal app telemetry data such as feature usage frequency, completion rates, and abandonment metrics we can identify which functionalities are rarely used or frequently exited before completion. By analyzing these patterns, we can make data-driven decisions to improve, redesign, or remove underperforming features within the marketplace.
+
+#### Business Question 2
+
+#### Purpose
+
+#### Why Type 3
+
+#### Business Question 3
+
+#### Purpose
+
+#### Why Type 3
 
 ### Type 4 - Benefits from data
 
@@ -90,7 +120,13 @@ To understand where the marketplace delivers the most value and to prioritize ca
 
 This question focuses on **value generation and outcomes** (successful transactions), not just usage or interaction, helping quantify the benefits produced by the data.
 
+### Type 5 - Benefits from data
 
+#### Business Question
+
+#### Purpose
+
+#### Why
 
 ---
 
