@@ -33,6 +33,35 @@
 
 ## 5. Business Questions
 
+### Type 1 - App’s telemetry
+
+#### Business Question
+
+How many active users interact with the marketplace per day and how does this evolve over time?
+
+#### Purpose
+
+To understand the overall adoption and usage level of the marketplace, and to detect growth, stagnation, or decline patterns.
+
+#### Why
+
+This is a Type 1 question because it is based purely on system-generated behavioral logs and measures what users are doing inside the app, without interpreting motivations, satisfaction, or experience. Event data automatically collected by the app, including login events, session timestamps, user IDs, and interaction events such as viewing or posting items. Using this data, we will define daily active users, who generate at least one session or interaction per day. We can analyze trends to detect growth, stagnation, or decline in platform usage.
+
+### Type 2 - Direct user experience improvement
+
+#### Business Question
+
+Which sections  of the marketplace do users spend the most time on during a session/visit?
+
+#### Purpose
+
+To identify friction points, areas of interest, or confusing flows that may require UX improvements or redesign.
+
+#### Why Type 2
+
+This is a Type 2 question because it analyzes how users interact with different sections inside the app in order to improve their experience and enable personalized in-app features. Using internal app event logs that track screen
+
+
 ---
 
 ## 6. VD Map
