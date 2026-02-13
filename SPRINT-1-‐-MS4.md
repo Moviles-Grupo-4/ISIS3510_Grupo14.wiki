@@ -12,8 +12,7 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 ---
 
 # 2. Analytics Persona
-
-<img width="1521" height="1636" alt="monoanalytic drawio" src="https://github.com/user-attachments/assets/eaf9096b-2e18-4f24-9b28-21106b919b33" />
+![alt](https://github.com/user-attachments/assets/eaf9096b-2e18-4f24-9b28-21106b919b33)
 
 ---
 
@@ -79,9 +78,7 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 ---
 
 ## 6. VD Map
-
-<img width="2007" height="1378" alt="image" src="https://github.com/user-attachments/assets/727d6c2e-6523-499a-a0e8-a7df478d0489" />
-
+![alt](https://github.com/user-attachments/assets/727d6c2e-6523-499a-a0e8-a7df478d0489)
 
 ---
 
