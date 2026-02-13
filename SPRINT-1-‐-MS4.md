@@ -31,8 +31,8 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 | 8 | New students don’t know what materials are commonly needed on campus. | They wait until they urgently need something or ask randomly in WhatsApp groups. | A “Popular on Campus” section that highlights trending items, frequently sold products, and recommended categories for each semester. |
 | 9 | Students have unused items they could sell, but feel it’s too much effort to create a listing. | They keep unused products stored, give them away, or throw them out. |A quick-list feature that allows users to upload photos and auto-generate descriptions using AI to reduce the time and effort needed to post.|
 | 10 | Students lack a structured way to share or rent items that are only needed occasionally. | They buy the item for one-time use or borrow informally from friends. | A rental feature within the marketplace that allows short-term lending between verified students with deposit and return tracking. |
-| 11 |  | | |
-| 12 |  | | |
+| 11 | Students don’t have an easy or secure way to make small peer-to-peer payments. Many don’t carry cash and bank transfers can be inconvenient. | They use cash (which is unsafe or inconvenient), make manual bank transfers and send screenshots as proof of payment. | An integrated in-app payment system within the university marketplace that allows secure, instant transactions between verified students, with payment confirmation linked directly to the product. |
+| 12 | Students sometimes forget about items they listed and fail to update availability after selling them elsewhere. | Buyers message sellers about products that are no longer available, causing frustration. | An automatic listing management system with expiration dates, reminders to renew listings, and one-click “mark as sold” options. |
 ---
 
 # 4. Context Canva
