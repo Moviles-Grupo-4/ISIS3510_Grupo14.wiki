@@ -27,7 +27,12 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 | 4 | Students feel uncertainty and lack of trust when selling items to other students, especially regarding payment reliability and meeting strangers. | They prefer selling only to acquaintances, request advance payments, sell to mutual friends, or avoid selling altogether due to safety concerns. | A verified university-only marketplace with buyer profiles, ratings, and secure transaction mechanisms that increase confidence and reduce perceived risk when selling. |
 | 5 | Students find a hard time to fairly price second-hand items and often overprice or underprice products. | They estimate a price based on original cost or find similar items online that many times do not correspond to the item at sell. | A smart pricing suggestion tool based on past and current listings, and product condition. |
 | 6 | Students waste time coordinating meeting points and schedules to exchange products. | They send multiple messages to find availability, or cancel due to time constraints. | A smart meetup feature with suggested campus meeting points and availability slots to simplify buy/sells. |
-
+| 7 | Students struggle to find very specific items (certain calculator model or a specific textbook edition) among many irrelevant listings. |They manually scroll through multiple posts or repeatedly ask in group chats if someone is selling the item. | An advanced filtering and smart search system with categories, keywords, and saved search alerts that notify users when the exact product becomes available. |
+| 8 | New students don’t know what materials are commonly needed on campus. | They wait until they urgently need something or ask randomly in WhatsApp groups. | A “Popular on Campus” section that highlights trending items, frequently sold products, and recommended categories for each semester. |
+| 9 | Students have unused items they could sell, but feel it’s too much effort to create a listing. | They keep unused products stored, give them away, or throw them out. |A quick-list feature that allows users to upload photos and auto-generate descriptions using AI to reduce the time and effort needed to post.|
+| 10 | Students lack a structured way to share or rent items that are only needed occasionally. | They buy the item for one-time use or borrow informally from friends. | A rental feature within the marketplace that allows short-term lending between verified students with deposit and return tracking. |
+| 11 |  | | |
+| 12 |  | | |
 ---
 
 # 4. Context Canva
