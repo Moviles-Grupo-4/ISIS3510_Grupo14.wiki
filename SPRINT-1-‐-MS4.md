@@ -80,6 +80,9 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 
 ## 6. VD Map
 
+<img width="2007" height="1378" alt="image" src="https://github.com/user-attachments/assets/727d6c2e-6523-499a-a0e8-a7df478d0489" />
+
+
 ---
 
 ## 7. Links to App Reviews
