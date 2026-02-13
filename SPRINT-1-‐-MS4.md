@@ -36,7 +36,7 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 ---
 
 # 4. Context Canva
-
+![alt](https://github.com/user-attachments/assets/e9869c90-72f7-408e-884e-a853b04dbe35)
 ---
 
 # 5. Business Questions
