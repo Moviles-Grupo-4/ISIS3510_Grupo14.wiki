@@ -34,7 +34,7 @@ The proposed solution is a mobile marketplace designed exclusively for the Unive
 | 12 | Students sometimes forget about items they listed and fail to update availability after selling them elsewhere. | Buyers message sellers about products that are no longer available, causing frustration. | An automatic listing management system with expiration dates, reminders to renew listings, and one-click “Mark as Sold” options. |
 ---
 
-# 4. Context Canva
+# 4. Context Canvas
 ![alt](https://github.com/user-attachments/assets/e9869c90-72f7-408e-884e-a853b04dbe35)
 ---
 
