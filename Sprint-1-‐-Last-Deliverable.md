@@ -1,8 +1,24 @@
+# 1. Revenue Model and Business Description
+
+---
+
+# 2. Ethics Video
+
+---
+
+# 3. FS functional scenarios 
+
+---
+
+# 4. QS quality scenarios
+
+---
+
 # 5. Corrected Empathy Map
 
 ---
 
-# 5. Business Questions
+# 6. Business Questions
 
 ## **Type 1 - App’s telemetry**
 
@@ -41,6 +57,6 @@
 
 ---
 
-## 6. VD Map
+# 7. VD Map
 ![alt](https://github.com/user-attachments/assets/727d6c2e-6523-499a-a0e8-a7df478d0489)
 
