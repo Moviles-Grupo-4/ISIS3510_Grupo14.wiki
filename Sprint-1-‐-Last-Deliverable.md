@@ -1,3 +1,7 @@
+# 5. Corrected Empathy Map
+
+---
+
 # 5. Business Questions
 
 ## **Type 1 - App’s telemetry**
