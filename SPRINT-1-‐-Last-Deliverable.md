@@ -166,10 +166,21 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 ## 8. Functional Scenarios (FS)
 
 > Provide the functional scenarios using the book’s structure:
-- User action  
-- System response  
-- Execution context  
 
+| *FS #* | *User action* | *System response* | *Execution context* |
+| --- | --- | --- | --- |
+| FS-01 | The user logs in using their Uniandes institutional email | The system authenticates the user, creates/retrieves the profile, and redirects to the marketplace Home screen | User previously unauthenticated; valid institutional domain; stable internet connection |
+| FS-02 | The user completes their profile by selecting their major and current courses | The system saves the selected major/courses and confirms that personalization has been activated | Authenticated user; incomplete profile; valid data provided |
+| FS-03 | The user enters the “Special for You” section | The system displays recommended products based on the user’s major, courses, and recent behavior | Authenticated user; major/courses registered; products categorized by academic tags |
+| FS-04 | The buyer selects a product from the main feed | The system opens the product detail view showing images, price, description, seller, and rating | Authenticated user; product active/not sold; stable internet connection |
+| FS-05 | The buyer presses “Start Chat” on a product | The system creates/opens a 1:1 chat with the seller and links the selected product to the conversation | Authenticated user; seller active; product still available |
+| FS-06 | The seller responds in the chat and proposes a delivery location (locker/place) | The system records the agreement within the chat thread and displays available approved delivery locations | Authenticated user; existing chat session; delivery locations enabled in the app |
+| FS-07 | The buyer presses “Confirm Purchase” from the chat | The system creates an “active purchase,” assigns status “Pending Delivery,” and displays a summary (product, seller, location, date) | Authenticated user; agreement on a single product; product not already sold |
+| FS-08 | The seller presses “Mark as Delivered to Locker” | The system updates the status to “Ready for Pickup” and sends a notification to the buyer | Authenticated user as seller; active purchase; valid delivery location selected |
+| FS-09 | The buyer opens the “Purchases” section from the navigation bar | The system displays a list of active purchases and their status (Pending, Ready for Pickup, Completed) | Authenticated user; at least one active or historical purchase |
+| FS-10 | The buyer presses “Confirm Pickup” on a purchase marked “Ready for Pickup” | The system updates the purchase status to “Completed” and enables rating for both parties | Authenticated user as buyer; purchase status = Ready for Pickup |
+| FS-11 | The buyer rates the seller (rating + comment) | The system saves the rating and updates the seller’s visible rating on their profile | Authenticated user; completed purchase; rating not previously submitted |
+| FS-12 | The user reports a product or conversation due to suspicion (fraud/abuse) | The system creates a report, stores related evidence (chat/product), and temporarily restricts interaction according to moderation rules | Authenticated user; existing product or chat; active moderation policy |
 ---
 
 ## 9. Quality Scenarios (QS)
