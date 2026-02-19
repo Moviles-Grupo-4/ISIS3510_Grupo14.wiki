@@ -193,6 +193,136 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 - Stimulus (change in context)  
 - System response  
 
+## QS-01: Secure Institutional Access
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Secure Institutional Access |
+| **Quality attributes** | Security |
+| **App status and context** | Farid (Persona 2), an unauthenticated user, opens the app and attempts to navigate directly to the "My Purchases" section via a deep link or URL manipulation. No active session token exists in local storage. |
+| **Changes in the context** | The system detects an API request without a valid JWT session token attached to the request headers. |
+| **System reaction** | The system intercepts the unauthorized request, returns a 401 status, redirects the user to the institutional login screen (Uniandes email OAuth), and blocks access to any personal, transactional, or chat data until authentication is successfully completed. |
+
+
+## QS-02: Secure Pickup Validation
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Secure Pickup Validation |
+| **Quality attributes** | Security, Reliability |
+| **App status and context** | A purchase between Martina (buyer, Persona 1) and Leo (seller, Persona 3) is in "Ready for Pickup" status. The product has been delivered to an agreed campus locker. Martina's app displays a "Confirm Pickup" button. |
+| **Changes in the context** | Martina taps "Confirm Pickup" without providing any form of identity or transaction verification. |
+| **System reaction** | The system blocks the state transition and requires Martina to enter a unique 6-digit verification code (generated and sent to both parties at delivery time) before marking the purchase as "Completed," preventing unauthorized or accidental pickup confirmations. |
+
+
+## QS-03: Transaction Integrity Under Concurrency
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Transaction Integrity Under Concurrency |
+| **Quality attributes** | Reliability |
+| **App status and context** | Leo (Persona 3) has listed a single TI-84 calculator for sale. Two different buyers, Martina and Farid, are viewing the product detail screen simultaneously, both with stable internet connections. The product status in the database is "available." |
+| **Changes in the context** | Both buyers tap "Confirm Purchase" within milliseconds of each other, generating two concurrent write requests targeting the same product record. |
+| **System reaction** | The system uses optimistic locking on the product record; only the first valid confirmation is processed and the product is marked as "sold." The second user receives an immediate "This item is no longer available" message without any partial or duplicate transaction being created. |
+
+
+## QS-04: Message Persistence After Server Failure
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Message Persistence After Server Failure |
+| **Quality attributes** | Reliability, Resilience |
+| **App status and context** | Martina (buyer) and Leo (seller) are in an active in-app chat thread linked to a specific product listing. The conversation contains 15 messages including price negotiation and an agreed meetup location. The chat backend is running normally. |
+| **Changes in the context** | The chat microservice crashes unexpectedly and restarts after 30 seconds due to a memory overflow. |
+| **System reaction** | Upon recovery, the system restores the full message history from persistent storage without any data loss. Both users can reopen the chat thread and see all 15 previous messages intact, and new messages can be sent without requiring any manual reconnection. |
+
+
+## QS-05: Connection Loss During Purchase Confirmation
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Connection Loss During Purchase Confirmation |
+| **Quality attributes** | Eventual connectivity, Resilience |
+| **App status and context** | Farid (Persona 2) is in the purchase confirmation flow. He has agreed on a price and delivery location with the seller via chat. The app has sent a POST request to create the purchase transaction. The device is connected to campus Wi-Fi. |
+| **Changes in the context** | Farid walks into a building basement (lie-fi zone) and the internet connection drops before the server response is received. |
+| **System reaction** | The app detects the network timeout, cancels the pending transaction without altering the chat or product state, displays a clear "Transaction could not be completed, no internet connection" banner, and preserves the purchase intent locally so Farid can retry with a single tap once connectivity is restored. Caching strategy: Network falling back to cache (strategy 3). Storage: Shared Preferences, key-value (String, String) storing the serialized pending transaction. Antipatterns avoided: 1 (silent failure), 3 (data loss), 7 (stale state). |
+
+
+## QS-06: Browsing Product Feed Offline
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Browsing Product Feed Offline |
+| **Quality attributes** | Eventual connectivity, Availability |
+| **App status and context** | Martina (Persona 1) opened the app 5 minutes ago and loaded the personalized "Special for You" feed with 20 product cards (titles, prices, thumbnails). The data was cached locally on the last successful network response. She is now walking between campus buildings. |
+| **Changes in the context** | Martina enters a dead Wi-Fi zone and loses all internet connectivity. She scrolls down the feed attempting to load more products. |
+| **System reaction** | The app displays the 20 previously cached products with their thumbnails from local storage, shows a non-intrusive "You are offline" banner at the top of the screen, disables pull-to-refresh with a tooltip explaining the reason, and automatically retries data sync when connectivity is detected via the connectivity monitor background service. Caching strategy: Cache, falling back to network (strategy 1). Storage: Room/SQLite for product data; Cache Manager for images. Data fetching: Cached on network response (strategy 4) during normal operation. Antipatterns avoided: 1 (blank screen), 7 (stale prices shown without indicator). |
+
+
+## QS-07: Personalized Feed Loading Time
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Personalized Feed Loading Time |
+| **Quality attributes** | Performance |
+| **App status and context** | Martina (Persona 1, Systems Engineering student) opens the app after authentication. Her profile has a registered major and 5 enrolled courses. The server needs to query products filtered by academic tags, apply recommendation logic, and return paginated results. The device is connected to stable 4G or campus Wi-Fi. |
+| **Changes in the context** | The app sends a GET request to /api/feed?major=systems&page=1 to load the first page of personalized product listings. |
+| **System reaction** | The server returns the first 20 product cards and the app renders them fully (including thumbnails) within 2 seconds from the moment the request was initiated. A skeleton loader is displayed during the loading period to maintain perceived responsiveness. |
+
+
+## QS-08: Real-Time Chat Message Delivery
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Real-Time Chat Message Delivery |
+| **Quality attributes** | Performance |
+| **App status and context** | Farid (buyer) and Leo (seller) are both online in an active chat thread linked to a listed product. Both devices have stable network connections. The WebSocket connection is established and healthy. |
+| **Changes in the context** | Farid types and sends a new text message: "Can we meet at ML building at 2pm?" |
+| **System reaction** | The message is persisted on the server and delivered to Leo's device via WebSocket, appearing on Leo's chat screen within 1 second of Farid pressing "Send." Farid sees a delivery confirmation indicator (single checkmark changing to double checkmark) within the same timeframe. |
+
+
+## QS-09: Clear Transaction Status Visualization
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Clear Transaction Status Visualization |
+| **Quality attributes** | Usability |
+| **App status and context** | Martina (Persona 1) navigates to "My Purchases" from the bottom navigation bar. She has 3 active purchases: one "Pending Delivery," one "Ready for Pickup," and one "Completed." The screen lists all transactions in reverse chronological order. |
+| **Changes in the context** | Martina scans the list to identify which purchase requires her immediate action. |
+| **System reaction** | Each purchase card displays a color-coded status badge (yellow for Pending, green for Ready for Pickup, gray for Completed) with an accompanying icon and label text. The "Ready for Pickup" purchase is visually prioritized at the top with a subtle highlight, enabling Martina to identify actionable items within 3 seconds without reading detailed descriptions. |
+
+
+## QS-10: Error Prevention in Incomplete Purchase Flow
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Error Prevention in Incomplete Purchase Flow |
+| **Quality attributes** | Usability |
+| **App status and context** | Farid (Persona 2) is viewing a product detail screen and wants to buy a textbook. He has not yet opened a chat with the seller, so no delivery location or price agreement exists. The "Confirm Purchase" button is visible on the product screen. |
+| **Changes in the context** | Farid taps "Confirm Purchase" directly from the product detail view without initiating any prior conversation with the seller. |
+| **System reaction** | The system prevents the action, displays a modal dialog explaining: "Before confirming, you need to agree on a delivery point with the seller. Start a chat first," and provides a direct "Start Chat" call-to-action button within the dialog. The purchase flow is not initiated and no partial transaction is created. |
+
+
+## QS-11: Scaling Concurrent Chat Sessions During Peak Hours
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Scaling Concurrent Chat Sessions During Peak Hours |
+| **Quality attributes** | Scalability |
+| **App status and context** | The system is handling 30 simultaneous active WebSocket chat connections during a regular Tuesday afternoon. The chat service is deployed on a single instance. It is the last week of the semester (high trading activity period identified from academic calendar patterns). |
+| **Changes in the context** | A surge of students post and negotiate end-of-semester items, increasing concurrent active chat sessions from 30 to 500 within a 2-hour window. |
+| **System reaction** | The system auto-scales the chat service horizontally to handle the increased WebSocket connections. All messages continue to be delivered within 2 seconds, no messages are lost during the scaling event, and no existing chat sessions are disconnected. |
+
+## QS-12: Adding a New Academic Category Without Downtime
+
+| Element | Description |
+|---|---|
+| **Scenario name** | Adding a New Academic Category Without Downtime |
+| **Quality attributes** | Maintainability |
+| **App status and context** | The system is in production serving 500+ users. Products are categorized by academic programs (e.g., Systems Engineering, Industrial Engineering). The category list is stored in a configuration collection in the database and consumed by the feed filtering and recommendation engine. |
+| **Changes in the context** | The university launches a new academic program (e.g., "Artificial Intelligence Engineering") and an administrator needs to add it as a new product category so students in that program can see personalized recommendations. |
+| **System reaction** | The administrator adds the new category via a backend configuration endpoint or admin panel. The change propagates to all clients on their next feed refresh without requiring an app update, backend redeployment, or service restart. Existing categories, filters, and user personalization settings remain unaffected. |
+
 ---
 
 ## 10. Ethics Component – Sprint Video
