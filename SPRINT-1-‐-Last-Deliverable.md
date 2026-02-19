@@ -181,6 +181,7 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 | FS-10 | The buyer presses “Confirm Pickup” on a purchase marked “Ready for Pickup” | The system updates the purchase status to “Completed” and enables rating for both parties | Authenticated user as buyer; purchase status = Ready for Pickup |
 | FS-11 | The buyer rates the seller (rating + comment) | The system saves the rating and updates the seller’s visible rating on their profile | Authenticated user; completed purchase; rating not previously submitted |
 | FS-12 | The user reports a product or conversation due to suspicion (fraud/abuse) | The system creates a report, stores related evidence (chat/product), and temporarily restricts interaction according to moderation rules | Authenticated user; existing product or chat; active moderation policy |
+
 ---
 
 ## 9. Quality Scenarios (QS)
