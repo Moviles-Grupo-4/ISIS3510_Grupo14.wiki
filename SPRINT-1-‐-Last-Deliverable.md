@@ -121,8 +121,8 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 
 | **Business Question** | **Purpose** | **Why Type 1** |
 | --- | --- | --- |
-| How many active users interact with the marketplace per day and how does this evolve over time? | To understand the overall adoption and usage level of the marketplace and detect growth, stagnation, or decline patterns. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure what users do inside the app without interpreting motivations or experience. Using automatically collected event data such as login events, session timestamps, user IDs, and interaction records, we calculate daily active users and analyze usage trends over time. |
-| What is the average session duration per user, and how has it changed over the last 3 months? | To understand the overall usage level of the marketplace, patterns in behavior and detect growth. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure what users do inside the app without interpreting motivations or experience. Using automatically collected event data such as login events, session timestamps, user IDs, and interaction records, we calculate daily active users and analyze usage trends over time. |
+| How many active users are there in the marketplace per day? | To understand the overall adoption and usage level of the marketplace. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure system usage. Using automatically collected event data such as login events, session timestamps, user IDs, and interaction records, we calculate daily active users. |
+| What is the average session duration per user? | To understand the overall usage level of the marketplace and patterns in behavior. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure what users do inside the app without interpreting motivations or experience. |
 
 ### **Type 2 - Direct user experience improvement**
 
