@@ -111,6 +111,9 @@ He is a 53 year old architecture professor that is far from being a tech guy.
 ### Empathy Map 6 – Mother
 She is a mother (former undergraduate Uniandes student) leaving her daughter at college for her first semester; they are new to the city after a long time.
 
+![Empathy Map 6](https://github.com/user-attachments/assets/f1d47d9b-0af7-4bb8-9a47-b94f20591e3d)
+
+
 <img width="3147" height="4414" alt="Empathy map Template_2026-02-21_03-21-51" src="https://github.com/user-attachments/assets/f1d47d9b-0af7-4bb8-9a47-b94f20591e3d" />
 
 ---
