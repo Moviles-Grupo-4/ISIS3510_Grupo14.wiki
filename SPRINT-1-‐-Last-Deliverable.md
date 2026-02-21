@@ -327,4 +327,4 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 
 ## 10. Ethics Component – Sprint Video
 
-> Insert the video and/or the reflection summary here.
+> https://youtu.be/RSa6wzv11N4
