@@ -159,7 +159,8 @@ She is a mother (former undergraduate Uniandes student) leaving her daughter at 
 ---
 
 ## 7. VD Map
-![alt](https://github.com/user-attachments/assets/727d6c2e-6523-499a-a0e8-a7df478d0489)
+![Untitled Diagram](https://github.com/user-attachments/assets/cc3bb7fb-f296-4a19-986c-ec196a465a33)
+
 
 ---
 
