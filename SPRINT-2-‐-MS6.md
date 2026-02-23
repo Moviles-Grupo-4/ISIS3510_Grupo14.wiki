@@ -23,12 +23,25 @@
 ## 2.1 Color Palette
 
 ### Primary Colors
-- Color 1:
-- Color 2:
+- Color 1: Uniandes Black #1A1A1A
+- Color 2: Primary Yelow #F4D03F
 
 ### Secondary Colors
-- Color 3:
+- Color 3: 
 - Color 4:
+- Color 5:
+
+### Neutrals: 
+- Color 6: 
+- Color 7:
+- Color 8:
+- Color 9:
+- Color 10:
+
+### Semantic: 
+- Color 11:
+- Color 12:
+- Color 13:
 
 ### Rationale
 - Why these colors?
@@ -110,20 +123,3 @@
 - Why this navigation pattern?
 - Ease of use.
 - Scalability.
-
----
-
-# Design Consistency & System Thinking
-
-## 3.1 Reusable Components
-- Buttons
-- Cards
-- Input fields
-- Modals
-- Alerts
-
-## 3.2 Design System Principles
-- Consistency
-- Accessibility
-- Simplicity
-- Feedback & States (hover, active, disabled, error)
