@@ -49,6 +49,9 @@
 - Brand alignment.
 - Accessibility considerations.
 
+<img width="1276" height="893" alt="image" src="https://github.com/user-attachments/assets/7c1c5d35-45d2-4ff8-9ec8-1852a369201a" />
+<img width="1276" height="893" alt="image" src="https://github.com/user-attachments/assets/7c1c5d35-45d2-4ff8-9ec8-1852a369201a" />
+
 ---
 
 ## 2.2 Typography (Fonts)
