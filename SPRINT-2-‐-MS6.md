@@ -173,21 +173,7 @@ Overall, the typography system reinforces **clarity, trust, and accessibility**,
 ## 2.4 UI Prototype
 
 ### Prototype Link
-- Figma / Adobe XD / Sketch link:
-
-### Key Screens
-- Login / Onboarding
-- Home
-- Main Feature Screen
-- Detail Screen
-- Profile
-- Settings
-
-### Design Decisions
-- Layout structure
-- Spacing system
-- Grid system
-- Component consistency
+- Figma: https://www.figma.com/design/NtI9QlqMHn4vkewWvvlHf7/Untitled?node-id=10-3191
 
 ---
 
