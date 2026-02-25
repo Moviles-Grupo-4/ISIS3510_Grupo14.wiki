@@ -1,20 +1,80 @@
 # Value Proposition
 
 ## 1.1 Problem We Solve
-- Clear description of the user problem.
+Students within the Universidad de los Andes community frequently buy and sell second-hand items such as furniture, technology, academic materials, and everyday household goods. However, current peer-to-peer solutions rely on fragmented channels like social media groups or messaging apps that are unreliable and not designed for the university environment.
+
+These platforms lack trust mechanisms, verified identities, proximity-based discovery, and structured transaction processes. As a result, students face uncertainty when meeting strangers, risk receiving items that do not match descriptions, waste time searching across multiple channels, and experience inefficient coordination when arranging purchases.
+
+The absence of a centralized, trusted marketplace tailored to campus life makes buying and selling slow, unsafe, and cognitively demanding for students operating in a high-pressure academic context.
 
 ## 1.2 Target Users
-- Primary users:
-- Secondary users:
+* **Primary Users:**
+
+  * University students who need fast and reliable access to academic materials during peak academic periods.
+
+  * Students with limited budgets seeking affordable second-hand alternatives.
+
+  * Students who want to sell items they no longer use, such as electronics, furniture, or study materials.
+
+  * Students living in shared housing who frequently exchange everyday goods within the campus community.
+
+* **Secondary Users:**
+
+  * Owners of local stores near the university (e.g., stationery shops, printing services, technology repair stores, bookstores, and small convenience businesses) who want direct visibility and access to the student market.
+
+  * New students looking for guidance on commonly needed items and services when adapting to campus life.
 
 ## 1.3 Our Solution
-- What the app does.
-- Core functionality.
+The proposed solution is a mobile marketplace exclusively designed for the Universidad de los Andes community, enabling students and nearby local businesses to buy and sell products within a trusted, efficient, and context-aware ecosystem.
+
+The application centralizes listings and simplifies peer-to-peer transactions through smart features based on:
+
+* Verified university identities to ensure trusted interactions.
+
+* Proximity-based discovery to find items available nearby on or around campus.
+
+* Smart search optimized for highly specific student needs.
+
+* Authenticated product photos captured directly within the app.
+
+* Reputation and rating systems for buyers and sellers.
+
+* Real-time availability and communication.
+
+* Campus-optimized meetup coordination.
+
+* Secure in-person payment confirmation mechanisms.
+
+By aligning with academic schedules, physical campus spaces, and student social dynamics, the platform transforms informal exchanges into structured and reliable transactions.
 
 ## 1.4 What Makes It Different
-- Differentiation from existing solutions.
-- Unique features.
-- Competitive advantage.
+Unlike generic marketplaces such as Facebook Marketplace or general classified platforms, this solution is purpose-built for a university ecosystem.
+
+**Unique Features:**
+
+* Exclusive access through verified university affiliation.
+
+* Trust-driven transactions supported by identity verification and reputation systems.
+
+* In-app authenticated item photography to reduce fraud.
+
+* Proximity and campus-aware recommendations.
+
+* Smart meetup coordination adapted to university locations.
+
+* Integration of both students and nearby local businesses within one ecosystem.
+
+**Competitive Advantage:**
+
+* Higher trust compared to open marketplaces.
+
+* Faster transactions due to geographic and social proximity.
+
+* Reduced risk in payments and product quality.
+
+* Lower publishing effort for sellers.
+
+* Promotion of affordability, reuse, and sustainability within the university community.
 
 ---
 
