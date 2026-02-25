@@ -25,27 +25,9 @@ The absence of a centralized, trusted marketplace tailored to campus life makes 
   * New students looking for guidance on commonly needed items and services when adapting to campus life.
 
 ## 1.3 Our Solution
-The proposed solution is a mobile marketplace exclusively designed for the Universidad de los Andes community, enabling students and nearby local businesses to buy and sell products within a trusted, efficient, and context-aware ecosystem.
+The proposed solution is a mobile marketplace exclusively designed for the Universidad de los Andes community, enabling students and nearby local businesses to buy and sell products within a trusted and efficient environment.
 
-The application centralizes listings and simplifies peer-to-peer transactions through smart features based on:
-
-* Verified university identities to ensure trusted interactions.
-
-* Proximity-based discovery to find items available nearby on or around campus.
-
-* Smart search optimized for highly specific student needs.
-
-* Authenticated product photos captured directly within the app.
-
-* Reputation and rating systems for buyers and sellers.
-
-* Real-time availability and communication.
-
-* Campus-optimized meetup coordination.
-
-* Secure in-person payment confirmation mechanisms.
-
-By aligning with academic schedules, physical campus spaces, and student social dynamics, the platform transforms informal exchanges into structured and reliable transactions.
+The platform centralizes listings and leverages verified university identities, proximity, and reputation mechanisms to simplify peer-to-peer transactions. By adapting to campus dynamics and student needs, the app transforms informal buying and selling into a secure, fast, and reliable experience.
 
 ## 1.4 What Makes It Different
 Unlike generic marketplaces such as Facebook Marketplace or general classified platforms, this solution is purpose-built for a university ecosystem.
