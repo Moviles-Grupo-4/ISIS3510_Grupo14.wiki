@@ -243,5 +243,4 @@ The navigation is centered around a Bottom Navigation Bar with five options, the
 
 ### Rationale
 - Why this navigation pattern?
-- Ease of use.
-- Scalability.
+* This navigation pattern provides quick acces to the main features of the application. Also, having a navbar matches a common mobile interface the friction to get started with the app. On the other side it gives the user a clear indication of where he is located inside the whole navigation process. Finally, this approach can be easily expanded being a right approach for a marketplace application.
