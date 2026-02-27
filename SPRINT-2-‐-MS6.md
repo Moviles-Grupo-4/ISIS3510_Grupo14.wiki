@@ -222,15 +222,24 @@ Overall, the typography system reinforces **clarity, trust, and accessibility**,
 ## 2.5 Navigational Patterns
 
 ### Navigation Type
-- Bottom Navigation Bar
-- Drawer Menu
-- Tab Navigation
-- Stack Navigation
+
+The navigation is centered around a Bottom Navigation Bar with five options, the user can either go to the main page, the Home, the user can Search, Create, go to their chats and finally the user profile. The Create (+) is the main call to action for selling.
+
 
 ### User Flow
-- Entry point:
-- Main action flow:
+- Entry point: The default landing is on the Home page with a set of recommended sections such as: Featured for you, Browse categories and Trending now. 
+- Main action flow: 
+1. Home browse featured/trending items or go to Search
+2. Apply category tabs + search bar / filters
+3. Open an item and checks for Item Detail
+4. Buy desired item
+5. The seller delivers the item on a locker and marks it as delivered.
+5.Outcome: purchase tracked under Profile/My Purchases
 - Exit points:
+* Buy completed (order tracked in My Purchases)
+* Listing published / updated / sold
+* Conversation resolved
+* Logout from Profile
 
 ### Rationale
 - Why this navigation pattern?
