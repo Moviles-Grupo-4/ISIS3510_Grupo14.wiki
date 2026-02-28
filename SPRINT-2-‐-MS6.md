@@ -65,25 +65,25 @@ Unlike generic marketplaces such as Facebook Marketplace or general classified p
 ## 2.1 Color Palette
 
 ### Primary Colors
-- Color 1: Uniandes Black #1A1A1A
-- Color 2: Primary Yelow #F4D03F
+- Color 1: Uniandes Black `#1A1A1A` ![#1A1A1A](https://img.shields.io/badge/%20-1A1A1A?style=flat-square)
+- Color 2: Primary Yellow `#F4D03F` ![#F4D03F](https://img.shields.io/badge/%20-F4D03F?style=flat-square)
 
 ### Secondary Colors
-- Color 3: Action Amber #F59E0B
-- Color 4: Dark Amber #D97706
-- Color 5: Accent Brown #922400E
+- Color 3: Action Amber `#F59E0B` ![#F59E0B](https://img.shields.io/badge/%20-F59E0B?style=flat-square)
+- Color 4: Dark Amber `#D97706` ![#D97706](https://img.shields.io/badge/%20-D97706?style=flat-square)
+- Color 5: Accent Brown `#922400` ![#922400](https://img.shields.io/badge/%20-922400?style=flat-square)
 
-### Neutrals: 
-- Color 6: Primary Text #374151 
-- Color 7: Secondary Text # 6B7280
-- Color 8: Placeholder #9CA3AF
-- Color 9: Border #E5E7EB
-- Color 10: Soft Background #F9FAFB
+### Neutrals
+- Color 6: Primary Text `#374151` ![#374151](https://img.shields.io/badge/%20-374151?style=flat-square)
+- Color 7: Secondary Text `#6B7280` ![#6B7280](https://img.shields.io/badge/%20-6B7280?style=flat-square)
+- Color 8: Placeholder `#9CA3AF` ![#9CA3AF](https://img.shields.io/badge/%20-9CA3AF?style=flat-square)
+- Color 9: Border `#E5E7EB` ![#E5E7EB](https://img.shields.io/badge/%20-E5E7EB?style=flat-square)
+- Color 10: Soft Background `#F9FAFB` ![#F9FAFB](https://img.shields.io/badge/%20-F9FAFB?style=flat-square)
 
-### Semantic: 
-- Color 11: Available #10b981
-- Color 12: Error/Sold out #EF4444
-- Color 13: Info/Link #3B82F6
+### Semantic
+- Color 11: Available `#10B981` ![#10B981](https://img.shields.io/badge/%20-10B981?style=flat-square)
+- Color 12: Error / Sold out `#EF4444` ![#EF4444](https://img.shields.io/badge/%20-EF4444?style=flat-square)
+- Color 13: Info / Link `#3B82F6` ![#3B82F6](https://img.shields.io/badge/%20-3B82F6?style=flat-square)
 
 ### Rationale
 
@@ -95,14 +95,23 @@ The use of **Uniandes Black (#1A1A1A)** and **Primary Yellow (#F4D03F)** directl
 
 #### Color Psychology
 
-- **Black (#1A1A1A)** communicates sophistication, authority, and stability. It provides strong contrast and gives the interface a modern and structured look.
-- **Yellow (#F4D03F)** represents optimism, energy, clarity, and attention. Psychologically, yellow stimulates mental activity and encourages action, making it ideal for highlights and key interactive elements.
-- **Amber tones (#F59E0B, #D97706)** add warmth and approachability. Warm colors increase engagement and create a friendly marketplace atmosphere, reducing the perception of risk in transactions.
-- **Accent Brown (#92400E)** adds depth and visual hierarchy, grounding the palette and balancing the brightness of yellow.
+- **Black `#1A1A1A`** ![#1A1A1A](https://img.shields.io/badge/%20-1A1A1A?style=flat-square) communicates sophistication, authority, and stability. It provides strong contrast and gives the interface a modern and structured look.
+
+- **Yellow `#F4D03F`** ![#F4D03F](https://img.shields.io/badge/%20-F4D03F?style=flat-square) represents optimism, energy, clarity, and attention. Psychologically, yellow stimulates mental activity and encourages action, making it ideal for highlights and key interactive elements.
+
+- **Amber tones `#F59E0B` `#D97706`**  
+  ![#F59E0B](https://img.shields.io/badge/%20-F59E0B?style=flat-square)
+  ![#D97706](https://img.shields.io/badge/%20-D97706?style=flat-square) add warmth and approachability. Warm colors increase engagement and create a friendly marketplace atmosphere, reducing the perception of risk in transactions.
+
+- **Accent Brown `#92400E`** ![#92400E](https://img.shields.io/badge/%20-92400E?style=flat-square) adds depth and visual hierarchy, grounding the palette and balancing the brightness of yellow.
+
 - **Neutrals (grays and soft backgrounds)** provide visual stability and prevent cognitive overload. They allow primary elements to stand out without overwhelming the user.
-- **Green (#10B981)** signals success and availability, leveraging universal associations with safety and confirmation.
-- **Red (#EF4444)** communicates urgency and error clearly, aligning with global usability conventions.
-- **Blue (#3B82F6)** is used for informational and navigational elements because it conveys trust, reliability, and clarity.
+
+- **Green `#10B981`** ![#10B981](https://img.shields.io/badge/%20-10B981?style=flat-square) signals success and availability, leveraging universal associations with safety and confirmation.
+
+- **Red `#EF4444`** ![#EF4444](https://img.shields.io/badge/%20-EF4444?style=flat-square) communicates urgency and error clearly, aligning with global usability conventions.
+
+- **Blue `#3B82F6`** ![#3B82F6](https://img.shields.io/badge/%20-3B82F6?style=flat-square) is used for informational and navigational elements because it conveys trust, reliability, and clarity.
 
 #### Emotional Impact
 
@@ -115,10 +124,17 @@ The warm ambers soften the contrast and make the marketplace feel inviting rathe
 
 #### Accessibility Considerations
 
-- High contrast between **black and yellow** ensures readability and visibility.
-- Text colors (#374151, #6B7280) are selected to maintain WCAG-compliant contrast ratios against light backgrounds.
-- Semantic colors (green, red, blue) follow widely recognized UI standards, improving usability and reducing cognitive friction.
-- Soft background tones (#F9FAFB) reduce eye strain during prolonged use.
+- High contrast between **black `#1A1A1A`** ![#1A1A1A](https://img.shields.io/badge/%20-1A1A1A?style=flat-square) and **yellow `#F4D03F`** ![#F4D03F](https://img.shields.io/badge/%20-F4D03F?style=flat-square) ensures readability and visibility.
+
+- Text colors `#374151` ![#374151](https://img.shields.io/badge/%20-374151?style=flat-square) and `#6B7280` ![#6B7280](https://img.shields.io/badge/%20-6B7280?style=flat-square) are selected to maintain WCAG-compliant contrast ratios against light backgrounds.
+
+- Semantic colors  
+  green `#10B981` ![#10B981](https://img.shields.io/badge/%20-10B981?style=flat-square)  
+  red `#EF4444` ![#EF4444](https://img.shields.io/badge/%20-EF4444?style=flat-square)  
+  blue `#3B82F6` ![#3B82F6](https://img.shields.io/badge/%20-3B82F6?style=flat-square)  
+  follow widely recognized UI standards, improving usability and reducing cognitive friction.
+
+- Soft background tones `#F9FAFB` ![#F9FAFB](https://img.shields.io/badge/%20-F9FAFB?style=flat-square) reduce eye strain during prolonged use.
 
 Overall, the palette balances **institutional identity, emotional warmth, usability, and accessibility**, making it appropriate for a university-centered digital marketplace.
 
@@ -198,17 +214,34 @@ Overall, the typography system reinforces **clarity, trust, and accessibility**,
 ## 2.3 Icons and Images
 
 ### Icon Style
-- Outline / Filled / Minimal / Rounded / Custom
-- Source (Material, SF Symbols, custom set, etc.)
+
+The marketplace uses a **hybrid icon system** that combines filled and outlined styles depending on context and interaction state. Navigation icons in the bottom bar appear in their outline form when inactive and switch to a filled version when selected, providing clear visual feedback on the user's current location within the app. Action icons (such as the search magnifier, location pin, and verification checkmark) follow a **minimal rounded style** to maintain consistency with the DM Sans typeface's geometric and approachable character.
+
+The app logo features a **custom icon** — a shopping cart with a small dinosaur silhouette integrated into it. This mascot is a direct nod to the affectionate student nickname *unianDINO*, the colloquial term for a Universidad de los Andes student. It transforms a generic commerce symbol into something with cultural belonging and campus identity, making the brand immediately recognizable and emotionally resonant within the community it serves.
+
+**Icon sources:** Custom-designed primary icons (logo, mascot), supplemented by a minimal rounded icon set compatible with both iOS and Android conventions.
+
+![Dino icon](https://github.com/user-attachments/assets/814bbd4c-cb63-45e1-9ae4-7ecee26c2af0)
 
 ### Image Style
-- Real photos / Illustrations / 3D / Minimal
-- Tone (Professional, Friendly, Academic, Modern, etc.)
+
+Product listings in UniMarket rely on **real photography** taken by sellers. To support quality and trust, the platform's UI is designed to frame and present these photos consistently — full-bleed within rounded card containers, with condition badges ("Like New", "Good") overlaid at the bottom-left corner. This gives listings a clean, editorial feel similar to consumer marketplaces while retaining authenticity.
+
+The overall image tone is **friendly and modern**: product cards use real photos rather than illustrations, which is deliberate — in a second-hand marketplace, authenticity of the item matters more than stylized visuals. The verified checkmark badge (displayed as a circular icon overlaid on product images) adds a layer of trust without cluttering the photo itself.
+
+Placeholder states and empty screens can lean on the UniDino mascot as an illustration, keeping the tone light and on-brand rather than resorting to generic empty-state graphics.
+
+![Image style](https://github.com/user-attachments/assets/65a051a0-bd98-4afb-9af0-c9bb741dcf21)
 
 ### Rationale
-- Visual consistency.
-- Usability.
-- Emotional perception.
+
+**Visual consistency** is maintained through the shared use of rounded corners (the card radius system spans 4px to fully rounded), the yellow/black accent system applied to active states, badges, and CTAs, and the consistent icon weight across the interface. This prevents the UI from feeling fragmented as users move between browsing, searching, and transacting.
+
+**Usability** is supported by the dual-state icon system (outline → filled) in the navigation bar, which reduces ambiguity about location within the app. Emoji-based category icons leverage pre-existing mental models students already have, lowering the learning curve. Real product photography, rather than stock imagery, sets accurate expectations and reduces post-transaction disputes — a critical usability concern in peer-to-peer commerce.
+
+**Emotional perception** is shaped most distinctly by the Dino mascot. In a marketplace built on trust between strangers, small humanizing details matter. The dinosaur creates a sense of shared identity and lightheartedness that counterbalances the inherently transactional nature of the platform. It signals to students: *this was made for us, by people who understand our culture* — which is a meaningful differentiator from generic open marketplaces.
+
+![components](https://github.com/user-attachments/assets/77cea7be-dad7-44c8-a358-cff658f46743)
 
 ---
 
