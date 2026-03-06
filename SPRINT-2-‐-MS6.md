@@ -1,3 +1,16 @@
+> **Note – Apology for Accidental Edit**
+>
+> I sincerely apologize for accidentally overwriting part of this wiki page. I intended to create the page for **Sprint 2 – MS7**, but mistakenly typed **MS6**, which caused me to edit a page that had already been created. This was an honest mistake on my part.
+>
+> For transparency, the version of this page from **a week ago** can still be viewed here:  
+> https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/SPRINT-2-%E2%80%90-MS6/afe2d6b2c78eb1242ec005aa711b98414cbd2f8f  
+>
+> In that version, it can be verified that the page was **not edited** and that it was **uploaded before the deadline (February 28, 5:00 AM)**.
+>
+> I appreciate your understanding and will be more careful when creating or editing pages in the future.
+>
+> — Juan David Torres
+
 # Value Proposition
 
 ## 1.1 Problem We Solve
