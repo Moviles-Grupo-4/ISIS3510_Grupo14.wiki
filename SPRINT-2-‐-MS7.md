@@ -346,6 +346,8 @@ The navigation is centered around a Bottom Navigation Bar with five options, the
 
 ## 2.5 UI Prototype (12 Views)
 
+> As per the announcement made in the MS Teams for the course, only the mockups are needed for the MS7 deliverable.
+
 ### Prototype Link
 The complete interactive prototype, including all implemented screens and navigation flows, can be explored in the following Figma file:
 
