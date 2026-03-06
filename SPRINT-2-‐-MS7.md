@@ -319,7 +319,54 @@ Placeholder states and empty screens can lean on the UniDino mascot as an illust
 ## 2.4 UI Prototype
 
 ### Prototype Link
-- Figma: https://www.figma.com/design/NtI9QlqMHn4vkewWvvlHf7/Untitled?node-id=10-3191
+The complete interactive prototype, including all implemented screens and navigation flows, can be explored in the following Figma file:
+
+- **Figma Prototype:**  
+https://www.figma.com/design/NtI9QlqMHn4vkewWvvlHf7/Untitled?node-id=10-3191
+
+Due to space considerations in the Wiki, the full UI screens are not embedded here.  
+Instead, the following list summarizes the **12 implemented views** in the prototype.  
+To explore the full interface and interactions, please refer to the Figma link above.
+
+---
+
+### Implemented Views
+
+**View 1 – Splash Screen**
+Initial loading screen displaying the Dino marketplace logo and branding associated with Universidad de los Andes. It establishes visual identity and prepares the user for authentication.
+
+**View 2 – Welcome / Onboarding Screen**
+Introductory screen explaining the purpose of the app: buying and selling within the campus community. It highlights core trust features such as verified university accounts and campus locker pickup.
+
+**View 3 – Profile Setup Screen**
+First-time user setup interface where students complete their profile by entering their name, selecting their academic major, and optionally adding courses. This information enables personalization features.
+
+**View 4 – Home Feed**
+Main landing page of the application. It displays personalized recommendations ("Featured for You"), sponsored listings, trending products, and category shortcuts. It also includes the bottom navigation bar.
+
+**View 5 – Search & Discovery Screen**
+Product discovery interface where users can search for items using keywords, browse categories, and see recent searches and popular listings.
+
+**View 6 – Messages / Chat List Screen**
+Inbox screen showing all active conversations between the user and other students. Each thread displays the item being discussed, the other user's name, a message preview, timestamp, and unread message count badges.
+
+**View 7 – Add Photos Screen (Step 1 of 3)**
+First step of the listing creation flow. Users can upload up to 5 photos of their item, with the first image automatically set as the cover. A contextual tip encourages good lighting and condition-detail shots to improve sell-through rates.
+
+**View 8 – My Purchases Screen**
+Order tracking interface displaying the user's active and completed purchases. Each entry shows the item image, name, price in COP, seller name, pickup location, scheduled date, and a status badge (e.g., "Ready!" or "Pending").
+
+**View 9 – My Listings Screen**
+Seller dashboard listing all items the user has posted. Each card shows the product image, title, price, view count, listing date, and a color-coded status badge: Active, Sale Pending, Sold, or Expired.
+
+**View 10 – Profile Screen**
+Personal profile hub showing the user's name, academic program, verified university email, and summary stats (items sold, bought, and average rating). From here, users can navigate to My Purchases, My Listings, Notifications, and Settings, or log out.
+
+**View 11 – Notifications Screen**
+Activity feed aggregating all relevant alerts for the user, including new messages, item-ready-for-pickup confirmations, price drop alerts on watched items, and listing expiration warnings. Unread notifications are marked with a yellow dot.
+
+**View 12 – Settings Screen**
+Account configuration page organized into three sections: Account (Edit Profile, Payment Methods), Notifications (toggle controls for Push Notifications, Email Notifications, Search Alerts, and Price Drop Alerts), and Support (Report a Problem, Help Center, Terms of Service).
 
 ---
 
