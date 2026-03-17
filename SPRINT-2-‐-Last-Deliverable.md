@@ -157,7 +157,7 @@ Access is restricted to:
 
 ## 2.2 Pipeline Diagram
 
-_(Diagram omitted as requested)_
+![Analytics Pipeline](https://github.com/user-attachments/assets/da9ebfc1-f947-4612-ae75-120dea29cb83)
 
 ## 2.3 Technologies Used
 
