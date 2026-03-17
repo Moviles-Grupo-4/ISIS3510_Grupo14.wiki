@@ -4,7 +4,7 @@ List all the business questions implemented in this sprint.
 
 | ID | Business Question | Type | Description | Rationale | Implemented By |
 |----|------------------|------|-------------|-----------|---------------|
-| BQ1 | | Type 1 / Type 2 | | | |
+| BQ1 | | | | | |
 | BQ2 | | | | | |
 | BQ3 | | | | | |
 
