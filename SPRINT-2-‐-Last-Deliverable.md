@@ -5,8 +5,8 @@
 
 | **Business Question** | **Purpose** | **Why Type 1** |
 | --- | --- | --- |
-| How many active users are there in the marketplace per day? | To understand the overall adoption and usage level of the marketplace. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure system usage. Using automatically collected event data such as login events, session timestamps, user IDs, and interaction records, we calculate daily active users. |
-| What is the average session duration per user? | To understand the overall usage level of the marketplace and patterns in behavior. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure what users do inside the app without interpreting motivations or experience. |
+| **How many active users are there in the marketplace per day?** | To understand the overall adoption and usage level of the marketplace. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure system usage. Using automatically collected event data such as login events, session timestamps, user IDs, and interaction records, we calculate daily active users. |
+| **What is the average session duration per user?** | To understand the overall usage level of the marketplace and patterns in behavior. | This is a Type 1 question because it relies exclusively on system-generated behavioral logs that measure what users do inside the app without interpreting motivations or experience. |
 
 ### **Type 2 - Direct user experience improvement**
 
@@ -40,7 +40,6 @@
 | **How can we use academic program information to deliver personalized in-app product recommendations that increase purchase conversion among different student segments?**| To increase transaction rates through segmentation-based personalization aligned with academic context. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. By integrating official academic program data with internal browsing and transaction logs, we can segment users by career and dynamically adjust recommendations to measure conversion uplift across segments. |
 | **How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers?**| To increase number of sales and give a better customer-centered experience. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. |
 
----
 
 ---
 
