@@ -91,20 +91,26 @@ Insert the analytics pipeline diagram.
 
 # 3. Architectural Design
 
+# 3. Architectural Design
+
+This section describes the architectural design of the application, including the overall architectural style, the main components of the system, the design patterns applied, and the architectural tactics adopted to satisfy the required quality attributes such as scalability, maintainability, security, and performance.
+
+---
+
 # 3.1 Architectural Style
 
 ## Overall Solution Architecture
 
-The application follows a client–server layered architecture with a backend deployed on Cloud Run, a web analytics dashboard hosted on Vercel, and a mobile client implemented either in Flutter or Swift.
+The application follows a **client–server layered architecture** with a **backend deployed on Cloud Run**, a **web analytics dashboard hosted on Vercel**, and a **mobile client implemented either in Flutter or Swift**.
 
 At a high level, the architecture combines:
 
-- **Layered Architecture** at system level
-- **Clean Architecture** inside the mobile applications
-- **MVVM** for the Swift presentation layer
-- **Feature-first modular organization** for Flutter
-- **RBAC-based secured backend** with Firebase Authentication
-- **Analytics pipeline** for aggregated KPIs and dashboard reporting
+- **Layered Architecture** at the system level  
+- **Clean Architecture** inside the mobile applications  
+- **MVVM** for the Swift presentation layer  
+- **Feature-first modular organization** for Flutter  
+- **RBAC-based secured backend** with Firebase Authentication  
+- **Analytics pipeline** for aggregated KPIs and dashboard reporting  
 
 ---
 
@@ -112,10 +118,10 @@ At a high level, the architecture combines:
 
 The selected architecture is a combination of:
 
-- **Layered Architecture** for the end-to-end system
-- **Clean Architecture** for the mobile applications
-- **MVVM** in the Swift client presentation layer
-- **Backend API architecture** with clearly separated authentication, business logic, persistence, and analytics responsibilities
+- **Layered Architecture** for the end-to-end system  
+- **Clean Architecture** for the mobile applications  
+- **MVVM** in the Swift client presentation layer  
+- **Backend API architecture** with clearly separated authentication, business logic, persistence, and analytics responsibilities  
 
 ---
 
@@ -146,25 +152,25 @@ Each layer has a clear responsibility:
 
 Clean Architecture reduces coupling between UI, business rules, and data sources. This makes it easier to change one part of the system, such as replacing a data source or modifying the UI, without affecting the rest of the application.
 
----
+
 
 ### Scalability
 
 The backend runs on **Cloud Run**, which supports containerized services that can scale according to demand. Analytics computation is handled through periodic jobs, preventing heavy KPI calculations from affecting transactional requests.
 
----
+
 
 ### Testability
 
 The domain layer is framework-independent, allowing use cases and business rules to be tested in isolation. Repository abstractions also enable mock implementations in both Flutter and Swift.
 
----
+
 
 ### Security
 
 Firebase Authentication with bearer tokens allows the backend to validate identities securely. Custom claims and RBAC make it possible to restrict sensitive operations such as role management and access to analytics dashboards.
 
----
+
 
 ### Technology Flexibility
 
@@ -172,9 +178,251 @@ Because business logic is abstracted behind use cases and repositories, both Flu
 
 ---
 
-# 3.2 Architecture Diagram
+# 3.2 Architecture Overview
 
-The system architecture is illustrated below.
+The system is composed of several main components that interact to provide authentication, resource management, media storage, analytics collection, and dashboard visualization.
+
+### Mobile Clients
+
+The application can be implemented using either **Flutter** or **Swift**. Both mobile implementations follow a layered internal architecture with presentation, domain, and data layers.
+
+The mobile applications are responsible for:
+
+- user authentication through Firebase Auth  
+- sending authenticated API requests to the backend  
+- creating and managing user resources  
+- uploading media using signed upload URLs  
+- sending analytics events to Firebase Analytics  
+- interacting with the backend for server-side operations  
+
+---
+
+### Backend API
+
+The backend service is deployed on **Google Cloud Run**. It exposes REST endpoints that handle:
+
+- authentication verification using Firebase ID tokens  
+- role-based access control (RBAC)  
+- CRUD operations for application resources  
+- media upload authorization through signed URLs  
+- server-side analytics event logging  
+- administrative endpoints for role management  
+
+The backend also acts as the central coordinator between the mobile clients and the data storage systems.
+
+---
+
+### Data Storage
+
+The system uses **Firebase Firestore** to store:
+
+- application resources  
+- media metadata  
+- aggregated analytics metrics  
+
+Media files are stored in **Firebase Storage**, while Firestore keeps structured metadata about each uploaded file such as owner, size, MIME type, storage path, and creation timestamp.
+
+---
+
+### Analytics Pipeline
+
+The application collects analytics data from both the mobile clients and the backend.
+
+Client applications send events through **Firebase Analytics (GA4)**. The backend also records important server-side events such as successful operations, failures, or critical system actions.
+
+Periodic jobs compute aggregated metrics including:
+
+- Daily Active Users (DAU)  
+- retention metrics (D1 and D7)  
+- funnel conversion statistics  
+- top feature usage  
+- error counts per endpoint  
+
+These metrics are stored in Firestore to support fast queries from the analytics dashboard.
+
+---
+
+### Web Analytics Dashboard
+
+The analytics dashboard is implemented as a **web frontend using Next.js and TypeScript**. It allows administrators and analysts to visualize application metrics and monitor system behavior.
+
+The dashboard includes:
+
+- user authentication with Firebase Auth  
+- data visualization with charting libraries  
+- tables and filters for analytics exploration  
+- dashboards for activity, retention, feature usage, and error tracking  
+
+---
+
+# 3.3 Design Patterns Used
+
+| Pattern | Where it is Used | Rationale |
+|------|------|------|
+| Singleton | AnalyticsService, Logger, TokenProvider | Ensures a single shared instance for cross-cutting services |
+| Factory Method | API client creation depending on environment | Allows different configurations for development and production |
+| Builder | Query parameter builders for pagination and filtering | Simplifies creation of complex request objects |
+| Adapter | DTO to Entity mapping | Keeps domain models independent from transport formats |
+| Facade | Repository implementations | Hides API + cache complexity from the domain layer |
+| Decorator | HTTP interceptors for auth and logging | Adds behavior without modifying the base client |
+| Proxy | Access control before protected operations | Ensures token validity and role authorization |
+| Chain of Responsibility | Request interceptor pipeline | Supports modular processing such as auth, retry, logging |
+| Observer | Riverpod state updates and Swift ObservableObject | Keeps UI reactive to state changes |
+| Strategy | Cache vs network policy | Allows dynamic selection of algorithms |
+| Mediator | Router / Navigation coordinator | Reduces coupling between screens |
+| Composite | Widget tree (Flutter) and View hierarchy (SwiftUI) | Enables modular UI composition |
+| Memento | UI state restoration | Improves user experience when navigating |
+| Template Method | Shared structure of use cases | Standardizes validation and execution |
+
+---
+
+# 3.4 Architectural Tactics
+
+The architecture incorporates several tactics to address key quality attributes.
+
+---
+
+## Security
+
+The system uses **Firebase Authentication** with ID tokens attached to each backend request. The backend validates the token and extracts the user identity and custom claims.
+
+Authorization is implemented through **Role-Based Access Control (RBAC)** with roles such as:
+
+- `user`
+- `admin`
+- `analyst`
+
+Users can only modify resources they own, while administrators can manage all resources.
+
+For media uploads, the backend generates **signed upload URLs**, preventing direct exposure of storage credentials.
+
+---
+
+## Modifiability and Maintainability
+
+Separation of concerns is achieved through **Clean Architecture**.
+
+- Presentation handles UI logic.
+- Domain contains business rules.
+- Data handles persistence and networking.
+
+Repository abstractions allow data sources to change without affecting business logic.
+
+---
+
+## Scalability
+
+The backend is deployed on **Cloud Run**, allowing automatic scaling.
+
+Analytics metrics are computed through **scheduled batch jobs** instead of real-time aggregation. This ensures that user-facing endpoints remain fast.
+
+The dashboard queries **pre-aggregated KPI data from Firestore**, improving performance and scalability.
+
+---
+
+## Performance
+
+Performance improvements include:
+
+- local caching to reduce network requests  
+- centralized API clients and request interceptors  
+- precomputed analytics metrics for faster dashboard queries  
+
+These optimizations help reduce latency and improve application responsiveness.
+
+---
+
+## Reliability
+
+Reliability tactics include:
+
+- **soft delete** for resources to prevent accidental data loss  
+- centralized **error handling and mapping**  
+- request interceptor pipelines for retry and logging  
+
+These mechanisms help the system recover gracefully from failures and provide consistent error behavior.
+
+---
+
+## Testability
+
+The architecture improves testability by:
+
+- keeping the **domain layer framework-independent**  
+- using **repository interfaces** that allow mock implementations  
+- supporting dependency injection in both Flutter and Swift  
+
+This allows unit testing of use cases and business rules independently from UI frameworks and infrastructure services.
+
+---
+
+# 3.5 Mobile Client Architecture Variants
+
+Because the application may be implemented in either Flutter or Swift, both clients share the same conceptual architecture but use different presentation patterns.
+
+---
+
+# 3.5.1 Flutter Architecture
+
+The Flutter application follows **Clean Architecture with feature-first organization** and **Riverpod** for state management.
+
+### Layers
+
+**Presentation Layer**
+
+- UI screens and widgets  
+- navigation  
+- Riverpod state management  
+- form validation  
+- UI analytics tracking  
+
+**Domain Layer**
+
+- entities  
+- use cases  
+- repository interfaces  
+- business rules  
+- domain errors  
+
+**Data Layer**
+
+- API datasources  
+- DTO models  
+- repository implementations  
+- network logic  
+- local cache (Hive)  
+
+---
+
+# 3.5.2 Swift Architecture
+
+The Swift client follows **Clean Architecture combined with MVVM**.
+
+### Layers
+
+**Presentation Layer**
+
+- SwiftUI Views  
+- ViewModels  
+- navigation logic  
+- UI validation  
+
+**Domain Layer**
+
+- entities  
+- use cases  
+- repository protocols  
+- domain errors  
+
+**Data Layer**
+
+- API client (URLSession or Alamofire)  
+- DTO models  
+- repository implementations  
+- data mappers  
+- optional local cache  
+
+---
 
 # 4. Implemented Features
 
