@@ -55,38 +55,123 @@
 
 # 2. Analytics Pipeline
 
-Describe the analytics pipeline used to support the business questions.
+This section describes the analytics pipeline used to collect, process, and transform application data into meaningful insights that support business and product decisions.
 
 ## 2.1 Pipeline Overview
 
-Explain the stages of the analytics pipeline.
+The analytics pipeline is composed of multiple stages that transform raw events into aggregated metrics consumed by the analytics dashboard.
 
-Example stages:
+### 1. Data Collection
 
-1. Data collection  
-2. Data processing  
-3. Data storage  
-4. Analytics processing  
-5. Visualization or app consumption  
+Data is collected from two main sources:
 
----
+- **Mobile Clients (Flutter / Swift)**  
+  Events are tracked using Firebase Analytics (GA4). These events capture user interactions such as:
+  - app opens
+  - login events
+  - resource creation
+  - media uploads
+  - feature usage
+
+- **Backend Events**  
+  The backend records critical server-side events via an `/events` endpoint. These include:
+  - successful operations
+  - failures and errors
+  - authorization issues
+  - important system actions
+
+This dual collection ensures both **user behavior tracking** and **system-level observability**.
+
+### 2. Data Processing
+
+Raw events are ingested and normalized:
+
+- Client-side events are automatically processed by Firebase Analytics
+- Backend events are validated, structured, and stored
+- Data is cleaned and standardized for further processing
+
+This stage ensures consistency across different event sources.
+
+### 3. Data Storage
+
+Data is stored in different systems depending on its type:
+
+- **Firebase Analytics (GA4)** stores raw client-side events
+- **Firestore** stores:
+  - backend events
+  - resource activity
+  - media metadata
+  - aggregated analytics results
+- **Firebase Storage** stores uploaded media files (not analytics, but related metadata is tracked)
+
+Firestore acts as the **central storage for processed and aggregated data**.
+
+### 4. Analytics Processing
+
+The system uses **scheduled jobs (daily/weekly)** to compute aggregated metrics.
+
+These jobs perform:
+
+1. Retrieval of raw events from Firebase Analytics and Firestore  
+2. Aggregation and transformation of data  
+3. Computation of KPIs  
+
+Key computed metrics include:
+
+- **User Activity**
+  - DAU (Daily Active Users)
+  - WAU / MAU (optional)
+
+- **Retention**
+  - D1 retention
+  - D7 retention
+
+- **Funnels**
+  - conversion rates
+  - drop-off analysis
+
+- **Feature Usage**
+  - most used features
+  - event frequency
+
+- **Errors**
+  - errors per endpoint
+  - error codes frequency
+
+The results are stored as **precomputed aggregates** in Firestore.
+
+### 5. Visualization / App Consumption
+
+The **web analytics dashboard (Next.js)** consumes aggregated data directly from Firestore.
+
+This enables:
+
+- fast query performance
+- real-time-like dashboards without heavy computation
+- interactive visualizations (charts, tables)
+
+Access is restricted to:
+
+- **admin** (full access)
+- **analyst** (read-only access)
 
 ## 2.2 Pipeline Diagram
 
-Insert the analytics pipeline diagram.
-
-
----
+_(Diagram omitted as requested)_
 
 ## 2.3 Technologies Used
 
 | Layer | Technology | Purpose |
 |------|------------|--------|
-| Data collection | | |
-| Backend | | |
-| Storage | | |
-| Analytics | | |
-
+| Data collection | Firebase Analytics (GA4) | Track client-side user behavior and events |
+| Data collection | Backend `/events` endpoint | Capture server-side events and critical operations |
+| Backend | Cloud Run | Process requests, validate events, and handle analytics ingestion |
+| Storage | Firestore | Store structured data and aggregated analytics metrics |
+| Storage | Firebase Storage | Store media files and support metadata tracking |
+| Analytics | Scheduled jobs (Cloud Run / Cron / Cloud Scheduler) | Compute KPIs such as DAU, retention, funnels, and errors |
+| Visualization | Next.js + TypeScript | Display analytics dashboards |
+| Visualization | Charting libraries (e.g., ECharts) | Render graphs and visual insights |
+| Auth | Firebase Auth | Secure access to analytics dashboard |
 ---
 
 
