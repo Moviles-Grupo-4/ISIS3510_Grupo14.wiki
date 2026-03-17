@@ -91,63 +91,90 @@ Insert the analytics pipeline diagram.
 
 # 3. Architectural Design
 
-Describe the architecture of the application.
+# 3.1 Architectural Style
+
+## Overall Solution Architecture
+
+The application follows a client–server layered architecture with a backend deployed on Cloud Run, a web analytics dashboard hosted on Vercel, and a mobile client implemented either in Flutter or Swift.
+
+At a high level, the architecture combines:
+
+- **Layered Architecture** at system level
+- **Clean Architecture** inside the mobile applications
+- **MVVM** for the Swift presentation layer
+- **Feature-first modular organization** for Flutter
+- **RBAC-based secured backend** with Firebase Authentication
+- **Analytics pipeline** for aggregated KPIs and dashboard reporting
 
 ---
 
-## 3.1 Architectural Style
+## Selected Style
 
-Example styles:
+The selected architecture is a combination of:
 
-- MVC
-- MVVM
-- Clean Architecture
-- Layered Architecture
-- Microservices
-
-**Selected style:**  
-
-Explain why this architecture was selected.
+- **Layered Architecture** for the end-to-end system
+- **Clean Architecture** for the mobile applications
+- **MVVM** in the Swift client presentation layer
+- **Backend API architecture** with clearly separated authentication, business logic, persistence, and analytics responsibilities
 
 ---
 
-## 3.2 Architecture Diagram
+## Why This Architecture Was Selected
 
-Insert the architecture diagram.
+This architecture was selected because the application must support several concerns simultaneously:
 
+- secure authentication and authorization with Firebase  
+- CRUD operations over protected resources  
+- media upload and metadata registration  
+- analytics event collection from client and server  
+- KPI aggregation for a dashboard  
+- support for more than one mobile technology stack  
 
-![Architecture Diagram](images/architecture.png)
+A simple monolithic UI-driven design would make the application harder to scale and maintain. By separating concerns into layers, the solution becomes easier to evolve, test, and extend.
+
+### Separation of Concerns
+
+Each layer has a clear responsibility:
+
+- The **presentation layer** handles UI and user interaction.
+- The **domain layer** encapsulates business rules.
+- The **data layer** manages communication with external systems such as the backend API, Firebase, and local cache.
 
 ---
-
-## 3.3 Design Patterns Used
-
-| Pattern | Where it is Used | Rationale |
-|--------|-----------------|-----------|
-| MVC | | |
-| Repository | | |
-| Observer | | |
-| Singleton | | |
-
----
-
-## 3.4 Architectural Tactics
-
-Explain the tactics used to address quality attributes.
-
-### Scalability
-
-Explanation
 
 ### Maintainability
 
-Explanation
-
-### Performance
-
-Explanation
+Clean Architecture reduces coupling between UI, business rules, and data sources. This makes it easier to change one part of the system, such as replacing a data source or modifying the UI, without affecting the rest of the application.
 
 ---
+
+### Scalability
+
+The backend runs on **Cloud Run**, which supports containerized services that can scale according to demand. Analytics computation is handled through periodic jobs, preventing heavy KPI calculations from affecting transactional requests.
+
+---
+
+### Testability
+
+The domain layer is framework-independent, allowing use cases and business rules to be tested in isolation. Repository abstractions also enable mock implementations in both Flutter and Swift.
+
+---
+
+### Security
+
+Firebase Authentication with bearer tokens allows the backend to validate identities securely. Custom claims and RBAC make it possible to restrict sensitive operations such as role management and access to analytics dashboards.
+
+---
+
+### Technology Flexibility
+
+Because business logic is abstracted behind use cases and repositories, both Flutter and Swift clients can implement the same behavior while keeping platform-specific presentation patterns.
+
+---
+
+# 3.2 Architecture Diagram
+
+The system architecture is illustrated below.
 
 # 4. Implemented Features
 
