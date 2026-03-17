@@ -92,10 +92,6 @@ Insert the analytics pipeline diagram.
 
 # 3. Architectural Design
 
-This section describes the architectural design of the application, including the overall architectural style, the main components of the system, the design patterns applied, and the architectural tactics adopted to satisfy the required quality attributes such as scalability, maintainability, security, and performance.
-
----
-
 # 3.1 Architectural Style
 
 ## Overall Solution Architecture
