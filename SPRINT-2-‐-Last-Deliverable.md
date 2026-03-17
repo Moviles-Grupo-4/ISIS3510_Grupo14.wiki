@@ -89,7 +89,6 @@ Insert the analytics pipeline diagram.
 
 ---
 
-# 3. Architectural Design
 
 # 3. Architectural Design
 
