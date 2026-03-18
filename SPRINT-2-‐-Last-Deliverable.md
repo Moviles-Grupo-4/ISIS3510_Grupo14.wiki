@@ -177,9 +177,13 @@ Access is restricted to:
 
 # 3. Architectural Design
 
-# 3.1 Architectural Style
+<br>
 
-## Overall Solution Architecture
+
+
+## 3.1 Architectural Style
+
+### Overall Solution Architecture
 
 The application follows a **client–server layered architecture** with a **backend deployed on Cloud Run**, a **web analytics dashboard hosted on Vercel**, and a **mobile client implemented either in Flutter or Swift**.
 
@@ -194,7 +198,7 @@ At a high level, the architecture combines:
 
 ---
 
-## Selected Style
+### Selected Style
 
 The selected architecture is a combination of:
 
@@ -205,7 +209,7 @@ The selected architecture is a combination of:
 
 ---
 
-## Why This Architecture Was Selected
+### Why This Architecture Was Selected
 
 This architecture was selected because the application must support several concerns simultaneously:
 
@@ -228,37 +232,40 @@ Each layer has a clear responsibility:
 
 ---
 
-### Maintainability
+**Maintainability**
 
 Clean Architecture reduces coupling between UI, business rules, and data sources. This makes it easier to change one part of the system, such as replacing a data source or modifying the UI, without affecting the rest of the application.
 
 
 
-### Scalability
+**Scalability**
 
 The backend runs on **Cloud Run**, which supports containerized services that can scale according to demand. Analytics computation is handled through periodic jobs, preventing heavy KPI calculations from affecting transactional requests.
 
 
 
-### Testability
+**Testability**
 
 The domain layer is framework-independent, allowing use cases and business rules to be tested in isolation. Repository abstractions also enable mock implementations in both Flutter and Swift.
 
 
 
-### Security
+**Security**
 
 Firebase Authentication with bearer tokens allows the backend to validate identities securely. Custom claims and RBAC make it possible to restrict sensitive operations such as role management and access to analytics dashboards.
 
 
 
-### Technology Flexibility
+**Technology Flexibility**
 
 Because business logic is abstracted behind use cases and repositories, both Flutter and Swift clients can implement the same behavior while keeping platform-specific presentation patterns.
 
----
 
-# 3.2 Architecture Overview
+<br>
+
+
+
+## 3.2 Architecture Overview
 
 The system is composed of several main components that interact to provide authentication, resource management, media storage, analytics collection, and dashboard visualization.
 
@@ -275,7 +282,6 @@ The mobile applications are responsible for:
 - sending analytics events to Firebase Analytics  
 - interacting with the backend for server-side operations  
 
----
 
 ### Backend API
 
@@ -290,7 +296,6 @@ The backend service is deployed on **Google Cloud Run**. It exposes REST endpoin
 
 The backend also acts as the central coordinator between the mobile clients and the data storage systems.
 
----
 
 ### Data Storage
 
@@ -302,7 +307,6 @@ The system uses **Firebase Firestore** to store:
 
 Media files are stored in **Firebase Storage**, while Firestore keeps structured metadata about each uploaded file such as owner, size, MIME type, storage path, and creation timestamp.
 
----
 
 ### Analytics Pipeline
 
@@ -320,7 +324,6 @@ Periodic jobs compute aggregated metrics including:
 
 These metrics are stored in Firestore to support fast queries from the analytics dashboard.
 
----
 
 ### Web Analytics Dashboard
 
@@ -333,7 +336,9 @@ The dashboard includes:
 - tables and filters for analytics exploration  
 - dashboards for activity, retention, feature usage, and error tracking  
 
----
+
+<br>
+
 
 # 3.3 Design Patterns Used
 
@@ -354,14 +359,13 @@ The dashboard includes:
 | Memento | UI state restoration | Improves user experience when navigating |
 | Template Method | Shared structure of use cases | Standardizes validation and execution |
 
----
+
+<br>
+
 
 # 3.4 Architectural Tactics
 
-The architecture incorporates several tactics to address key quality attributes.
-
----
-
+The architecture incorporates several tactics to address key quality attributes:
 ## Security
 
 The system uses **Firebase Authentication** with ID tokens attached to each backend request. The backend validates the token and extracts the user identity and custom claims.
@@ -376,7 +380,6 @@ Users can only modify resources they own, while administrators can manage all re
 
 For media uploads, the backend generates **signed upload URLs**, preventing direct exposure of storage credentials.
 
----
 
 ## Modifiability and Maintainability
 
@@ -388,7 +391,6 @@ Separation of concerns is achieved through **Clean Architecture**.
 
 Repository abstractions allow data sources to change without affecting business logic.
 
----
 
 ## Scalability
 
@@ -398,7 +400,6 @@ Analytics metrics are computed through **scheduled batch jobs** instead of real-
 
 The dashboard queries **pre-aggregated KPI data from Firestore**, improving performance and scalability.
 
----
 
 ## Performance
 
@@ -410,7 +411,6 @@ Performance improvements include:
 
 These optimizations help reduce latency and improve application responsiveness.
 
----
 
 ## Reliability
 
@@ -422,8 +422,6 @@ Reliability tactics include:
 
 These mechanisms help the system recover gracefully from failures and provide consistent error behavior.
 
----
-
 ## Testability
 
 The architecture improves testability by:
@@ -434,15 +432,16 @@ The architecture improves testability by:
 
 This allows unit testing of use cases and business rules independently from UI frameworks and infrastructure services.
 
----
+
+<br>
+
+
 
 # 3.5 Mobile Client Architecture Variants
 
-Because the application may be implemented in either Flutter or Swift, both clients share the same conceptual architecture but use different presentation patterns.
+Because the application may be implemented in either Flutter or Swift, both clients share the same conceptual architecture but use different presentation patterns. The are shown bellow:
 
----
-
-# 3.5.1 Flutter Architecture
+## 3.5.1 Flutter Architecture
 
 The Flutter application follows **Clean Architecture with feature-first organization** and **Riverpod** for state management.
 
@@ -472,9 +471,9 @@ The Flutter application follows **Clean Architecture with feature-first organiza
 - network logic  
 - local cache (Hive)  
 
----
 
-# 3.5.2 Swift Architecture
+
+## 3.5.2 Swift Architecture
 
 The Swift client follows **Clean Architecture combined with MVVM**.
 
@@ -501,6 +500,12 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 - repository implementations  
 - data mappers  
 - optional local cache  
+
+<br>
+
+# 3.5 Diagrams
+## System diagram
+![System diagram](https://github.com/user-attachments/assets/88d4668f-b8c9-4601-952c-92edbf6c6c81)
 
 ---
 
