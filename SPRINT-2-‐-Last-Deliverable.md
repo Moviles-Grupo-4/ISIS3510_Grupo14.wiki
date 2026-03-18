@@ -340,7 +340,7 @@ The dashboard includes:
 <br>
 
 
-# 3.3 Design Patterns Used
+## 3.3 Design Patterns Used
 
 | Pattern | Where it is Used | Rationale |
 |------|------|------|
@@ -363,10 +363,10 @@ The dashboard includes:
 <br>
 
 
-# 3.4 Architectural Tactics
+## 3.4 Architectural Tactics
 
 The architecture incorporates several tactics to address key quality attributes:
-## Security
+### Security
 
 The system uses **Firebase Authentication** with ID tokens attached to each backend request. The backend validates the token and extracts the user identity and custom claims.
 
@@ -381,7 +381,7 @@ Users can only modify resources they own, while administrators can manage all re
 For media uploads, the backend generates **signed upload URLs**, preventing direct exposure of storage credentials.
 
 
-## Modifiability and Maintainability
+### Modifiability and Maintainability
 
 Separation of concerns is achieved through **Clean Architecture**.
 
@@ -392,7 +392,7 @@ Separation of concerns is achieved through **Clean Architecture**.
 Repository abstractions allow data sources to change without affecting business logic.
 
 
-## Scalability
+### Scalability
 
 The backend is deployed on **Cloud Run**, allowing automatic scaling.
 
@@ -401,7 +401,7 @@ Analytics metrics are computed through **scheduled batch jobs** instead of real-
 The dashboard queries **pre-aggregated KPI data from Firestore**, improving performance and scalability.
 
 
-## Performance
+### Performance
 
 Performance improvements include:
 
@@ -412,7 +412,7 @@ Performance improvements include:
 These optimizations help reduce latency and improve application responsiveness.
 
 
-## Reliability
+### Reliability
 
 Reliability tactics include:
 
@@ -422,7 +422,7 @@ Reliability tactics include:
 
 These mechanisms help the system recover gracefully from failures and provide consistent error behavior.
 
-## Testability
+### Testability
 
 The architecture improves testability by:
 
@@ -437,15 +437,15 @@ This allows unit testing of use cases and business rules independently from UI f
 
 
 
-# 3.5 Mobile Client Architecture Variants
+## 3.5 Mobile Client Architecture Variants
 
-Because the application may be implemented in either Flutter or Swift, both clients share the same conceptual architecture but use different presentation patterns. The are shown bellow:
+Because the application may be implemented in either Flutter or Swift, both clients share the same conceptual architecture but use different presentation patterns. They are shown below:
 
-## 3.5.1 Flutter Architecture
+### 3.5.1 Flutter Architecture
 
 The Flutter application follows **Clean Architecture with feature-first organization** and **Riverpod** for state management.
 
-### Layers
+**Layers**
 
 **Presentation Layer**
 
@@ -473,11 +473,11 @@ The Flutter application follows **Clean Architecture with feature-first organiza
 
 
 
-## 3.5.2 Swift Architecture
+### 3.5.2 Swift Architecture
 
 The Swift client follows **Clean Architecture combined with MVVM**.
 
-### Layers
+**Layers**
 
 **Presentation Layer**
 
@@ -503,8 +503,8 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 
 <br>
 
-# 3.5 Diagrams
-## System diagram
+## 3.5 Diagrams
+### System diagram
 ![System diagram](https://github.com/user-attachments/assets/88d4668f-b8c9-4601-952c-92edbf6c6c81)
 
 ---
