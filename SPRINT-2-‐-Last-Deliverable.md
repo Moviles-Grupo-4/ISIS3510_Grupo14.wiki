@@ -539,90 +539,81 @@ List all the features implemented in this sprint.
 ### Screenshots
 
 
-
 ---
-
 
 # 6. Required Functionalities
 
-The application must include the following functionalities.
+The application includes the following functionalities implemented during this sprint.
 
 ---
 
 ## 6.1 Sensor-Based Functionality
 
 **Sensor used:**  
+- Camera  
 
-Examples:
-- GPS
-- Accelerometer
-- Camera
-
-**Description:**
-
-Explain how the sensor is used.
+**Description:**  
+- Capture images to create marketplace posts  
+- Upload images as part of product listings  
 
 ---
 
 ## 6.2 Type 2 Business Question Functionality
 
-**Related BQ:**
+**Related BQ:**  
+Which product categories are most frequently viewed or purchased by users from each academic program?
 
-Explain how the feature answers a Type 2 business question.
+**Description:**  
+- Track product views and purchases  
+- Filter data by academic program  
+- Identify most frequent categories  
+- Personalize home screen and recommendations  
 
 ---
 
 ## 6.3 Context-Aware Feature
 
-Explain how the application adapts to user context.
+**Context used:**  
+- Location (GPS)
 
-Examples:
-
-- Location
-- Time
-- Activity
-- Environment
+**Description:**  
+- Recommend nearby products  
+- Show “products near you” based on user location  
 
 ---
 
 ## 6.4 Smart Feature
 
-Describe the intelligent feature implemented.
-
-Examples:
-
-- Recommendations
-- Predictions
-- Personalized suggestions
+**Description:**  
+- When defining a meeting point for a transaction, the system evaluates weather conditions  
+- If rain is detected, the app recommends choosing a covered or indoor meeting location  
+- Provides contextual suggestions to improve user experience and safety  
 
 ---
 
 ## 6.5 User Authentication
 
-Authentication method used:
+**Authentication method used:**  
+- Firebase Authentication  
+  - Email / Password  
+  - Google Sign-In  
 
-- Email / Password
-- OAuth
-- Firebase Auth
-- Supabase Auth
-
-Explain the authentication flow.
+**Description:**  
+- User login and registration  
+- Token-based authentication with backend  
 
 ---
 
 ## 6.6 External Service Integration
 
-External service used:
+**External service used:**  
+- Backend API  
 
-Examples:
-
-- Google Maps API
-- Weather API
-- Payment API
-
-Explain how the application connects with the external service and the backend.
+**Description:**  
+- Connect mobile app with backend  
+- Create and persist posts  
+- Retrieve resources  
+- Upload media  
+- Perform CRUD operations  
 
 ---
-
-
-
