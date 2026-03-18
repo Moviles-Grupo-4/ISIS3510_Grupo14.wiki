@@ -543,6 +543,8 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 - Time since posted
 - Buy now action
 - Contact seller action
+- Extra features*
+*Functionalities in section 6
 
 ---
 
