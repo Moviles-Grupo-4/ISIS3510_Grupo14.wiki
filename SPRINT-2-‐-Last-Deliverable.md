@@ -503,11 +503,13 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 
 <br>
 
-## 3.5 Diagrams
+## 3.6 Diagrams
 ### System diagram
 ![System diagram](https://github.com/user-attachments/assets/88d4668f-b8c9-4601-952c-92edbf6c6c81)
 
----
+
+<br>
+
 
 # 4. Implemented Features
 
@@ -519,22 +521,27 @@ List all the features implemented in this sprint.
 | Feature 2 | | | |
 | Feature 3 | | | |
 
+
 ---
+
 
 # 5. Implemented Views (GUI)
 
-Each team member should implement at least one view.
-
-| View | Description | Platform | Implemented By |
+| View | Description  | Implemented By (Flutter)| Implemented by (Swift)
 |------|------------|----------|---------------|
-| View 1 | | | |
-| View 2 | | | |
+| Main view | | | |
+| Search view | | | |
+| Chat view | | | |
+| Profile view | | | |
+| Detail list view | | | |
+| Add list view | | | |
 
 ### Screenshots
 
-Insert screenshots of the implemented views.
+
 
 ---
+
 
 # 6. Required Functionalities
 
