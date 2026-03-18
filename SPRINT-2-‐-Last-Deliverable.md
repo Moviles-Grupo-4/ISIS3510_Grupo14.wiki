@@ -513,14 +513,36 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 
 # 4. Implemented Features
 
-List all the features implemented in this sprint.
-
-| Feature | Description | Platform | Implemented By |
-|--------|-------------|----------|---------------|
-| Feature 1 | | Android / iOS | |
-| Feature 2 | | | |
-| Feature 3 | | | |
-
+- Browse featured products
+- Browse trending products
+- Browse categories
+- Product search
+- Search filters
+- Recent searches
+- Popular products section
+- View product details
+- View seller information
+- View product ratings
+- Favorite products (wishlist)
+- Create listing
+- Review listing before publishing
+- Publish listing
+- View own listings
+- View purchases
+- User profile management
+- User stats (sold, bought, rating)
+- In-app chat with sellers
+- Conversations list
+- Unread message indicators
+- Notifications indicator
+- Bottom navigation (home, search, add, chat, profile)
+- Verified seller badge
+- Sponsored content display (ads)
+- Product condition tagging (e.g., like new, good)
+- Location display for listings
+- Time since posted
+- Buy now action
+- Contact seller action
 
 ---
 
