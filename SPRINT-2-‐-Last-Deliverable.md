@@ -527,17 +527,18 @@ List all the features implemented in this sprint.
 
 # 5. Implemented Views (GUI)
 
-| View | Description  | Implemented By (Flutter)| Implemented by (Swift)
-|------|------------|----------|---------------|
-| Main view | | | |
-| Search view | | | |
-| Chat view | | | |
-| Profile view | | | |
-| Detail list view | | | |
-| Add list view | | | |
+| View              | Description                                                                 | Implemented By (Flutter) | Implemented By (Swift) |
+|------------------|-----------------------------------------------------------------------------|---------------------------|-------------------------|
+| Main view        | Home screen with featured items, categories, and trending listings.         | Alejandra Fruto | Silvana Echeverry |
+| Search view      | Search bar with filters, recent searches, and popular items grid.           | Alejandra Fruto                       | Silvana Echeverry                      |
+| Chat view        | Messaging interface showing conversations and unread messages.              | Juan David Torres                       | Juan Esteban Ríos|
+| Profile view     | User profile with stats, listings, purchases, and account settings.         | Juan David Torres | Juan Esteban Ríos                    |
+| Detail listing view | Product detail page with price, seller info, description, and actions.      | Daniel Bolívar                     | José Ovalle                      |
+| Add listing view    | Final step to review listing details and publish a new product.             | Daniel Bolívar                       | José Ovalle                      |
 
-### Screenshots
 
+
+<br>
 
 ---
 
