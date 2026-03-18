@@ -585,8 +585,10 @@ Which product categories are most frequently viewed or purchased by users from e
 
 ## 6.4 Smart Feature
 
+Weather-aware feature.
+
 **Description:**  
-- When defining a meeting point for a transaction, the system evaluates weather conditions  
+- When defining a meeting point for a transaction, the system evaluates weather conditions
 - If rain is detected, the app recommends choosing a covered or indoor meeting location  
 - Provides contextual suggestions to improve user experience and safety  
 
