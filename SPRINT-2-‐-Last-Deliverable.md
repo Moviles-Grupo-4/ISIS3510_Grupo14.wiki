@@ -544,6 +544,7 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 - Buy now action
 - Contact seller action
 - Extra features*
+
 *Functionalities in section 6
 
 ---
