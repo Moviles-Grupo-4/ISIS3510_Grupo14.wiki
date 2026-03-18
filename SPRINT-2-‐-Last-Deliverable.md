@@ -544,9 +544,7 @@ List all the features implemented in this sprint.
 
 # 6. Required Functionalities
 
-The application includes the following functionalities implemented during this sprint.
-
----
+The application includes the following functionalities:
 
 ## 6.1 Sensor-Based Functionality
 
@@ -557,7 +555,9 @@ The application includes the following functionalities implemented during this s
 - Capture images to create marketplace posts  
 - Upload images as part of product listings  
 
----
+
+<br>
+
 
 ## 6.2 Type 2 Business Question Functionality
 
@@ -570,7 +570,10 @@ Which product categories are most frequently viewed or purchased by users from e
 - Identify most frequent categories  
 - Personalize home screen and recommendations  
 
----
+
+<br>
+
+
 
 ## 6.3 Context-Aware Feature
 
@@ -581,7 +584,10 @@ Which product categories are most frequently viewed or purchased by users from e
 - Recommend nearby products  
 - Show “products near you” based on user location  
 
----
+
+<br>
+
+
 
 ## 6.4 Smart Feature
 
@@ -592,7 +598,10 @@ Weather-aware feature.
 - If rain is detected, the app recommends choosing a covered or indoor meeting location  
 - Provides contextual suggestions to improve user experience and safety  
 
----
+
+<br>
+
+
 
 ## 6.5 User Authentication
 
@@ -605,7 +614,10 @@ Weather-aware feature.
 - User login and registration  
 - Token-based authentication with backend  
 
----
+
+<br>
+
+
 
 ## 6.6 External Service Integration
 
