@@ -261,9 +261,20 @@ Firebase Authentication with bearer tokens allows the backend to validate identi
 Because business logic is abstracted behind use cases and repositories, both Flutter and Swift clients can implement the same behavior while keeping platform-specific presentation patterns.
 
 
+### Juan David Torres - Selected Pattern: Repository Pattern (inside a Clean Architecture-style flow)
+
+For this deliverable, the implemented pattern I am presenting is the **Repository Pattern**.
+
+Why this pattern:
+- It decouples UI/business logic from network and persistence details.
+- It gives one stable contract (`ResourceRepository`) while allowing multiple data sources (remote API + local cache).
+- It makes the app easier to test and evolve, because upper layers do not depend on HTTP or storage implementation details.
+
+Diagram:
+
+For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
+
 <br>
-
-
 
 ## 3.2 Architecture Overview
 
@@ -609,6 +620,9 @@ Which product categories are most frequently viewed or purchased by users from e
 - Recommend nearby products  
 - Show “products near you” based on user location  
 
+## Flutter
+
+For full detail on the implementation of the Context-Aware feature on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-Context-Aware-feature-%E2%80%90-jd.torresa1).
 
 <br>
 
@@ -620,6 +634,9 @@ Which product categories are most frequently viewed or purchased by users from e
 - If rain is detected, the app recommends choosing a covered or indoor meeting location  
 - Provides contextual suggestions to improve user experience and safety  
 
+### Flutter
+
+For full detail on the implementation of the smart feature in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-Smart-Feature-%E2%80%90-jd.torresa1).
 
 <br>
 
