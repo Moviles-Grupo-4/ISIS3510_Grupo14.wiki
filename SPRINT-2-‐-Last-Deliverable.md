@@ -260,10 +260,9 @@ Firebase Authentication with bearer tokens allows the backend to validate identi
 
 Because business logic is abstracted behind use cases and repositories, both Flutter and Swift clients can implement the same behavior while keeping platform-specific presentation patterns.
 
+### Viva Voce: Implemented Patterns
 
-### Juan David Torres - Selected Pattern: Repository Pattern (inside a Clean Architecture-style flow)
-
-For this deliverable, the implemented pattern I am presenting is the **Repository Pattern**.
+#### Repository Pattern (inside a Clean Architecture-style flow)
 
 Why this pattern:
 - It decouples UI/business logic from network and persistence details.
