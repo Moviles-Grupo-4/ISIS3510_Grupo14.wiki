@@ -33,7 +33,7 @@ This separation is the core architectural argument.
 
 ---
 
-## Where this pattern is implemented (exact files)
+## Where this pattern is implemented
 
 ### 1) Repository contract (abstraction)
 - `ISIS3510_G14_FLUTTER/lib/features/resources/domain/repositories/resource_repository.dart`
