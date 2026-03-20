@@ -269,7 +269,9 @@ Why this pattern:
 - It gives one stable contract (`ResourceRepository`) while allowing multiple data sources (remote API + local cache).
 - It makes the app easier to test and evolve, because upper layers do not depend on HTTP or storage implementation details.
 
-Diagram:
+**Diagram:**
+![Repository Pattern](https://github.com/user-attachments/assets/15549526-984a-4d50-9424-24b762056390)
+
 
 For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
 
