@@ -56,123 +56,110 @@ For more detailed information on the implementation, refer to [this wiki entry](
 
 # 2. Analytics Pipeline
 
-This section describes the analytics pipeline used to collect, process, and transform application data into meaningful insights that support business and product decisions.
+This section describes the analytics pipeline used to collect, process, and transform application data into meaningful insights using **BigQuery as the central analytics platform**.
 
 ## 2.1 Pipeline Overview
 
-The analytics pipeline is composed of multiple stages that transform raw events into aggregated metrics consumed by the analytics dashboard.
+The analytics pipeline transforms raw events into aggregated metrics consumed by the analytics dashboard.
 
 ### 1. Data Collection
 
 Data is collected from two main sources:
 
-- **Mobile Clients (Flutter / Swift)**  
-  Events are tracked using Firebase Analytics (GA4). These events capture user interactions such as:
-  - app opens
-  - login events
-  - resource creation
-  - media uploads
-  - feature usage
+- **Mobile Clients (Flutter)**  
+  Events are sent to the backend via `POST /v1/events`. These include:
+  - `session_started`, `session_ended`
+  - `screen_view`
+  - `listing_viewed`, `category_filter_selected`
+  - `chat_conversation_opened`, `chat_message_sent`
 
-- **Backend Events**  
-  The backend records critical server-side events via an `/events` endpoint. These include:
-  - successful operations
-  - failures and errors
-  - authorization issues
-  - important system actions
+- **Backend Events (FastAPI)**  
+  The backend emits domain events such as:
+  - `listing_create_started`, `listing_published`, `listing_deleted`
+  - `purchase_requested`, `purchase_completed`, `purchase_cancelled`
 
-This dual collection ensures both **user behavior tracking** and **system-level observability**.
+All events are enriched with metadata such as `user_id`, `major`, `listing_id`, and `purchase_id`.
+
+---
 
 ### 2. Data Processing
 
-Raw events are ingested and normalized:
+- Events are received by the backend and handled by `BigQueryAnalyticsWriter`
+- Data is normalized into a **canonical schema**
+- Each event includes standardized fields such as:
+  - `event_name`, `event_timestamp`, `event_date`
+  - `user_id`, `major`, `category`
+  - `session_id`, `listing_id`, `purchase_id`
+  - `properties` (JSON)
 
-- Client-side events are automatically processed by Firebase Analytics
-- Backend events are validated, structured, and stored
-- Data is cleaned and standardized for further processing
-
-This stage ensures consistency across different event sources.
+---
 
 ### 3. Data Storage
 
-Data is stored in different systems depending on its type:
+All analytics data is stored in **BigQuery**:
 
-- **Firebase Analytics (GA4)** stores raw client-side events
-- **Firestore** stores:
-  - backend events
-  - resource activity
-  - media metadata
-  - aggregated analytics results
-- **Firebase Storage** stores uploaded media files (not analytics, but related metadata is tracked)
+- Dataset: `dino_analytics`
+- Table: `events`
+- Partitioned by: `event_date`
+- Clustered by: `event_name`, `user_id`, `major`, `category`
 
-Firestore acts as the **central storage for processed and aggregated data**.
+This replaces Firebase Analytics and Firestore as analytics storage.
+
+---
 
 ### 4. Analytics Processing
 
-The system uses **scheduled jobs (daily/weekly)** to compute aggregated metrics.
+Instead of scheduled aggregation jobs, the system uses **BigQuery views** as a semantic layer.
 
-These jobs perform:
+Precomputed views include:
 
-1. Retrieval of raw events from Firebase Analytics and Firestore  
-2. Aggregation and transformation of data  
-3. Computation of KPIs  
+- `vw_daily_active_users`
+- `vw_avg_session_duration_by_user`
+- `vw_engagement_time_by_category`
+- `vw_program_category_views_purchases`
+- `vw_feature_usage_abandonment`
+- `vw_chat_impact_on_transactions`
 
-Key computed metrics include:
+These views encapsulate business logic and are queried directly by the dashboard.
 
-- **User Activity**
-  - DAU (Daily Active Users)
-  - WAU / MAU (optional)
-
-- **Retention**
-  - D1 retention
-  - D7 retention
-
-- **Funnels**
-  - conversion rates
-  - drop-off analysis
-
-- **Feature Usage**
-  - most used features
-  - event frequency
-
-- **Errors**
-  - errors per endpoint
-  - error codes frequency
-
-The results are stored as **precomputed aggregates** in Firestore.
+---
 
 ### 5. Visualization / App Consumption
 
-The **web analytics dashboard (Next.js)** consumes aggregated data directly from Firestore.
+The **AnalyticsEngine (Next.js)** queries BigQuery views directly.
 
 This enables:
 
-- fast query performance
-- real-time-like dashboards without heavy computation
-- interactive visualizations (charts, tables)
+- real-time analytics (no batch delay)
+- simplified architecture (no aggregation jobs)
+- scalable querying over large datasets
 
-Access is restricted to:
+Access is controlled via IAM roles:
 
-- **admin** (full access)
-- **analyst** (read-only access)
+- `BigQuery Data Viewer`
+- `BigQuery Job User`
+
+---
 
 ## 2.2 Pipeline Diagram
 
 ![Analytics Pipeline](https://github.com/user-attachments/assets/da9ebfc1-f947-4612-ae75-120dea29cb83)
 
+---
+
 ## 2.3 Technologies Used
 
 | Layer | Technology | Purpose |
 |------|------------|--------|
-| Data collection | Firebase Analytics (GA4) | Track client-side user behavior and events |
-| Data collection | Backend `/events` endpoint | Capture server-side events and critical operations |
-| Backend | Cloud Run | Process requests, validate events, and handle analytics ingestion |
-| Storage | Firestore | Store structured data and aggregated analytics metrics |
-| Storage | Firebase Storage | Store media files and support metadata tracking |
-| Analytics | Scheduled jobs (Cloud Run / Cron / Cloud Scheduler) | Compute KPIs such as DAU, retention, funnels, and errors |
-| Visualization | Next.js + TypeScript | Display analytics dashboards |
-| Visualization | Charting libraries (e.g., ECharts) | Render graphs and visual insights |
-| Auth | Firebase Auth | Secure access to analytics dashboard |
+| Data collection | Flutter telemetry (`POST /v1/events`) | Capture client-side events |
+| Data collection | Backend domain events | Capture server-side business events |
+| Backend | FastAPI + Cloud Run | Validate, enrich, and ingest events |
+| Storage | BigQuery | Central analytics data warehouse |
+| Analytics | BigQuery Views | Compute KPIs and business metrics |
+| Visualization | Next.js + TypeScript | Analytics dashboard |
+| Visualization | Charting libraries (e.g., ECharts) | Render visual insights |
+| Auth | Google Cloud IAM | Secure access to BigQuery |
+
 ---
 
 
