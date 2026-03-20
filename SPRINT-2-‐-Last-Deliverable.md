@@ -660,3 +660,6 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 - Perform CRUD operations  
 
 ---
+
+# 7. Ethics Component – Sprint Video
+> https://youtu.be/lk7-oZ8iaak?si=Ac8zT9sfVVx2Oi7J
