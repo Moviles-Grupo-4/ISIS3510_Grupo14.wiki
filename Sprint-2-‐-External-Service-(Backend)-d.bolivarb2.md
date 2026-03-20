@@ -5,7 +5,7 @@
 
 ## What this functionality covers
 
-This functionality describes how the mobile app integrates with the **backend as its main external service**.
+This functionality describes how the mobile app integrates with the backend as its main external service.
 
 The backend is responsible for exposing the core business capabilities consumed by the app, including:
 
