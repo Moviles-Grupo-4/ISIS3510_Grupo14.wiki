@@ -10,6 +10,9 @@ Why this pattern:
 - It makes the app easier to test and evolve, because upper layers do not depend on HTTP or storage implementation details.
  
 Diagram: 
+
+![Repository Diagram](https://github.com/user-attachments/assets/15549526-984a-4d50-9424-24b762056390)
+
 ---
 
 ## What problem this pattern solves in our app
