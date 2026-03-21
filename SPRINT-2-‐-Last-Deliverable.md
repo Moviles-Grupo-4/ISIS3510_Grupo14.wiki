@@ -383,7 +383,7 @@ Why this pattern:
 
 **Diagram**:
 ![Strategy pattern](https://github.com/user-attachments/assets/0b83d9d5-b73b-4d56-9235-26b9a45a0913)
-For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
+For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-Pattern-d.bolivarb2).
 
 ## 3.4 Architectural Tactics
 
