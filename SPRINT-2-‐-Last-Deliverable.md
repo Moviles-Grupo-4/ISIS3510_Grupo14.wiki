@@ -368,7 +368,6 @@ Why this pattern:
 - It avoids unnecessary object duplication and centralizes access to a utility that should behave globally.
 
 **Diagram:**
-## Diagram
 ![Singleton Diagram](https://github.com/user-attachments/assets/90671649-4466-464b-abc1-9bea2368d497) 
 For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
 
