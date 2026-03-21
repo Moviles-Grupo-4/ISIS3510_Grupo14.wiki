@@ -659,7 +659,7 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 
 ### Flutter
 
-For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link]https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Authentication-d.bolivarb2).
+For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Authentication-d.bolivarb2).
 
 <br>
 
@@ -679,7 +679,7 @@ For full detail on the implementation of the User Authentication in the Flutter 
 
 ### Flutter
 
-For full detail on the implementation of the External Service Integration in the Flutter app, refer to [this link]https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-External-Service-(Backend)-d.bolivarb2).
+For full detail on the implementation of the External Service Integration in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-External-Service-(Backend)-d.bolivarb2).
 
 ---
 
