@@ -531,7 +531,7 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 
 ## 3.6 Diagrams
 ### System diagram
-![System diagram](https://github.com/user-attachments/assets/88d4668f-b8c9-4601-952c-92edbf6c6c81)
+![System diagram](https://github.com/user-attachments/assets/f4023a72-4031-42ae-abf3-82f376236036)
 
 This diagram summarizes all the information explained previously, but the following are the most important things shown in the diagram:
 
