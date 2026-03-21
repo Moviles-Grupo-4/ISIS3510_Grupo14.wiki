@@ -12,12 +12,6 @@ Context signals used:
 
 Because the result changes depending on where the user is, this is clearly a context-aware feature.
 
----
-
-## End-to-end flow
-
----
-
 ## Backend API endpoint used
 
 ### File
