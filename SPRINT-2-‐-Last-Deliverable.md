@@ -301,17 +301,16 @@ Media files are stored in **Firebase Storage**, while Firestore keeps structured
 
 The application collects analytics data from both the mobile clients and the backend.
 
-Client applications send events through **Firebase Analytics (GA4)**. The backend also records important server-side events such as successful operations, failures, or critical system actions.
+Client applications send analytics events to the backend via REST endpoints (/v1/events). The backend also records important server-side events such as successful operations, failures, or critical system actions.
 
-Periodic jobs compute aggregated metrics including:
+Analytics metrics are computed using BigQuery views as a semantic layer including:
 
-- Daily Active Users (DAU)  
-- retention metrics (D1 and D7)  
-- funnel conversion statistics  
+- Daily Active Users  
+- retention metrics 
 - top feature usage  
 - error counts per endpoint  
 
-These metrics are stored in Firestore to support fast queries from the analytics dashboard.
+These metrics are stored to support fast queries from the analytics dashboard.
 
 
 ### Web Analytics Dashboard
