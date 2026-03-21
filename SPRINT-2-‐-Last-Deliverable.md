@@ -636,6 +636,10 @@ For full detail on the implementation of the Sensor-Based Functionality on the F
 
 For full detail on the implementation of the Context-Aware feature on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-Context-Aware-feature-%E2%80%90-jd.torresa1).
 
+### Swift
+
+For full detail on the implementation of the Context-Aware feature on the Swift app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Features-Juan-Rios).
+
 <br>
 
 
@@ -649,6 +653,11 @@ For full detail on the implementation of the Context-Aware feature on the Flutte
 ### Flutter
 
 For full detail on the implementation of the smart feature in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-Smart-Feature-%E2%80%90-jd.torresa1).
+
+### Swift
+
+For full detail on the implementation of the smart feature in the Swift app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Features-Juan-Rios).
+
 
 <br>
 
