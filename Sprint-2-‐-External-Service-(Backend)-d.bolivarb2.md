@@ -1,4 +1,4 @@
-# External Service Integration: Backend
+# External Service Integration: Backend - Firebase
 
 <img width="1080" height="516" alt="image" src="https://github.com/user-attachments/assets/6a9c00c5-466d-492c-9a30-768a23b75832" />
 
