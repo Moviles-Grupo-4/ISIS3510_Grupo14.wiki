@@ -373,7 +373,7 @@ For full details on the implementation of this pattern and the diagram, refer to
 
 <br>
 
-### Strategy pattern
+#### Strategy pattern
 
 Why this pattern:
 - It allows the authentication feature to switch between different authentication providers behind one stable contract.
