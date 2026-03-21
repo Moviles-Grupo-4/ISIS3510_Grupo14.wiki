@@ -576,7 +576,7 @@ This diagram complements the architecture and analytics pipeline described in Se
 
 ---
 
-# 6. Required Functionalities
+# 6. Required Functionalities 
 
 The application includes the following functionalities:
 
@@ -592,6 +592,10 @@ The application includes the following functionalities:
 ### Flutter
 
 For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Camara-sensor-feature-%E2%80%90-a.fruto).
+
+### Swift 
+
+For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
 
 <br>
 
@@ -610,6 +614,10 @@ Which product categories are most frequently viewed or purchased by users from e
 ### Flutter
 
 For full detail on the implementation of the Type 2 Business Question Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-BQ-2-feature-%E2%80%90-a.fruto).
+
+### Swift 
+
+For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
 
 <br>
 
@@ -661,7 +669,12 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 
 For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Authentication-d.bolivarb2).
 
+### Swift
+For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Jose-Ovalle-Functionalities).
+
+
 <br>
+
 
 
 
@@ -680,6 +693,9 @@ For full detail on the implementation of the User Authentication in the Flutter 
 ### Flutter
 
 For full detail on the implementation of the External Service Integration in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-External-Service-(Backend)-d.bolivarb2).
+
+### Swift
+For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Jose-Ovalle-Functionalities).
 
 ---
 
