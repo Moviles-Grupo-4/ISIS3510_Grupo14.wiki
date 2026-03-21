@@ -589,6 +589,9 @@ The application includes the following functionalities:
 - Capture images to create marketplace posts  
 - Upload images as part of product listings  
 
+### Flutter
+
+For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Camara-sensor-feature-%E2%80%90-a.fruto).
 
 <br>
 
@@ -604,6 +607,9 @@ Which product categories are most frequently viewed or purchased by users from e
 - Identify most frequent categories  
 - Personalize home screen and recommendations  
 
+### Flutter
+
+For full detail on the implementation of the Type 2 Business Question Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-BQ-2-feature-%E2%80%90-a.fruto).
 
 <br>
 
@@ -618,7 +624,7 @@ Which product categories are most frequently viewed or purchased by users from e
 - Recommend nearby products  
 - Show “products near you” based on user location  
 
-## Flutter
+### Flutter
 
 For full detail on the implementation of the Context-Aware feature on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-Context-Aware-feature-%E2%80%90-jd.torresa1).
 
@@ -651,6 +657,9 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 - User login and registration  
 - Token-based authentication with backend  
 
+### Flutter
+
+For full detail on the implementation of the User Authentication in the Flutter app, refer to [this link]https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Authentication-d.bolivarb2).
 
 <br>
 
@@ -667,6 +676,10 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 - Retrieve resources  
 - Upload media  
 - Perform CRUD operations  
+
+### Flutter
+
+For full detail on the implementation of the External Service Integration in the Flutter app, refer to [this link]https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-External-Service-(Backend)-d.bolivarb2).
 
 ---
 
