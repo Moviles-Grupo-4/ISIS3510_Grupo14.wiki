@@ -7,6 +7,9 @@ For this deliverable, the implemented pattern I am presenting is the Service Lay
 
 ### Diagram
 
+<img width="1600" height="1364" alt="image" src="https://github.com/user-attachments/assets/b857f6a7-42f0-4f9c-b010-955107c1253a" />
+
+
 ```text
 SwiftUI Views
       ↓
