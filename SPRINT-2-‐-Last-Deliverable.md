@@ -331,16 +331,19 @@ The dashboard includes:
 
 | Pattern | Where it is Used | Rationale |
 |------|------|------|
-| Singleton | Logger | Ensures a single shared instance for the cross-cutting service (logger in this case) |
-| Factory Method | API client creation depending on environment | Allows different configurations for development and production |
-| Adapter | DTO to Entity mapping | Keeps domain models independent from transport formats |
+| Repository | `ResourceRepository` and other repository contracts / implementations | Decouples UI and use cases from API, cache, and persistence details behind a stable abstraction |
+| Singleton | Logger (`AppLogger.instance`) | Ensures a single shared instance for the cross-cutting logging service |
+| Factory Method | API client and auth datasource creation depending on environment | Allows different configurations for mock vs real backend, and Firebase vs non-Firebase execution |
+| Strategy | Authentication provider selection (`FirebaseAuthRemoteDataSource` vs `MockAuthRemoteDataSource`) | Allows the app to switch authentication behavior behind one stable contract without changing upper layers |
+| Adapter | DTO to Entity mapping | Keeps domain models independent from transport formats and backend response structures |
 | Facade | Repository implementations | Hides API + cache complexity from the domain layer |
-| Decorator | HTTP interceptors for auth and logging | Adds behavior without modifying the base client |
-| Chain of Responsibility | Request interceptor pipeline | Supports modular processing such as auth, retry, logging |
-| Observer | Riverpod state updates and Swift ObservableObject | Keeps UI reactive to state changes |
-| Mediator | Router / Navigation coordinator | Reduces coupling between screens |
-| Composite | Widget tree (Flutter) and View hierarchy (SwiftUI) | Enables modular UI composition |
-| Template Method | Shared structure of use cases | Standardizes validation and execution |
+| Decorator | HTTP interceptors for auth, mock backend, logging, and error mapping | Adds behavior without modifying the base HTTP client |
+| Chain of Responsibility | Request interceptor pipeline in `Dio` | Supports modular processing such as auth injection, mock handling, logging, and error transformation |
+| Observer | Riverpod state updates and listeners | Keeps the UI reactive to controller and provider state changes |
+| Mediator | Router / navigation coordinator (`GoRouter`) | Reduces coupling between screens by centralizing navigation flow |
+| Composite | Widget tree (Flutter UI composition) | Enables modular and reusable UI composition through nested widgets |
+| Template Method | Shared structure of use cases (`UseCase.call -> execute`) | Standardizes validation, error handling, and execution flow across use cases |
+
 
 ### Viva Voce: Implemented Patterns
 
