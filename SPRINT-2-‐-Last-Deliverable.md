@@ -142,9 +142,11 @@ Access is controlled via IAM roles:
 ---
 
 ## 2.2 Pipeline Diagram
-All of the previous information (rationale) is shown in this diagram:
+All of the previous information is shown in this diagram:
 
 ![Analytics Pipeline](https://github.com/user-attachments/assets/da9ebfc1-f947-4612-ae75-120dea29cb83)
+
+This diagram represents the end-to-end analytics pipeline where user and backend events are collected from mobile apps and services, enriched with contextual data, and ingested into a centralized system that standardizes and processes them into a canonical format. The data is then stored in BigQuery, where it is organized and exposed through analytical views that act as a semantic layer, enabling real-time querying without batch processing. These transformed insights power dashboards, machine learning, and data products, ultimately supporting business questions and decision-making through scalable, structured, and directly consumable analytics.
 
 ---
 
