@@ -142,6 +142,7 @@ Access is controlled via IAM roles:
 ---
 
 ## 2.2 Pipeline Diagram
+All of the previous information (rationale) is shown in this diagram:
 
 ![Analytics Pipeline](https://github.com/user-attachments/assets/da9ebfc1-f947-4612-ae75-120dea29cb83)
 
@@ -507,6 +508,27 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 ### System diagram
 ![System diagram](https://github.com/user-attachments/assets/88d4668f-b8c9-4601-952c-92edbf6c6c81)
 
+This diagram summarizes all the information explained previously, but the following are the most important things shown in the diagram:
+
+**Layered Architecture – Rationale**
+This diagram complements Section 3.1 by visualizing the separation of concerns already described. It highlights how presentation, business logic, and data layers interact, reinforcing the decision to decouple components for maintainability and scalability.
+
+
+**Authentication Flow – Rationale**
+This diagram illustrates the token-based authentication explained in Section 3.4. It clarifies how Firebase handles authentication while the backend enforces authorization (RBAC).
+
+
+ **Media Upload Flow – Rationale**
+This diagram expands the signed URL mechanism described earlier. It shows how uploads bypass the backend, improving performance and securing storage access.
+
+
+**Analytics Pipeline – Rationale**
+This diagram complements the analytics pipeline described in Section 3.2. It highlights the separation between event collection and metric aggregation to avoid impacting core operations.
+
+
+
+**Mobile Clean Architecture – Rationale**
+This diagram supports Sections 3.5.1 and 3.5.2 by visualizing layer interactions and dependency direction, reinforcing modularity and testability.
 
 <br>
 
