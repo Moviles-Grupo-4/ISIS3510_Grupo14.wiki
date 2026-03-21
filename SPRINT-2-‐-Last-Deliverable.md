@@ -535,25 +535,7 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 
 This diagram summarizes all the information explained previously, but the following are the most important things shown in the diagram:
 
-**Layered Architecture – Rationale**
-This diagram complements Section 3.1 by visualizing the separation of concerns already described. It highlights how presentation, business logic, and data layers interact, reinforcing the decision to decouple components for maintainability and scalability.
-
-
-**Authentication Flow – Rationale**
-This diagram illustrates the token-based authentication explained in Section 3.4. It clarifies how Firebase handles authentication while the backend enforces authorization (RBAC).
-
-
- **Media Upload Flow – Rationale**
-This diagram expands the signed URL mechanism described earlier. It shows how uploads bypass the backend, improving performance and securing storage access.
-
-
-**Analytics Pipeline – Rationale**
-This diagram complements the analytics pipeline described in Section 3.2. It highlights the separation between event collection and metric aggregation to avoid impacting core operations.
-
-
-
-**Mobile Clean Architecture – Rationale**
-This diagram supports Sections 3.5.1 and 3.5.2 by visualizing layer interactions and dependency direction, reinforcing modularity and testability.
+This diagram complements the architecture and analytics pipeline described in Sections 3.1 and 2 by showing how all components interact in a unified flow. It illustrates how mobile clients communicate with a single backend that centralizes authentication, business logic, and resource management, while analytics events are collected through the backend and stored in BigQuery as the central data warehouse. The introduction of BigQuery Views as a query layer enables KPI computation without additional processing components, allowing the dashboard to retrieve metrics efficiently. Rather than repeating component responsibilities, the diagram makes explicit the separation between transactional operations and analytics processing, reinforcing scalability, maintainability, and consistency across the system.
 
 <br>
 
