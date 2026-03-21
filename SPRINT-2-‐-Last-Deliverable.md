@@ -695,10 +695,10 @@ For full detail on the implementation of the smart feature in the Flutter app, r
 ## 6.6 External Service Integration
 
 **External service used:**  
-- Backend API  
+- Backend API  + Firebase
 
 **Description:**  
-- Connect mobile app with backend  
+- Connect mobile app with backend and firebase
 - Create and persist posts  
 - Retrieve resources  
 - Upload media  
