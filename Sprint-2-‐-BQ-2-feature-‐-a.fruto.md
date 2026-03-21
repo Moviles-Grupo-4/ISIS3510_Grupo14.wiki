@@ -192,7 +192,7 @@ This view:
 ---
 
 ## Where it is visualized
-Dashboard route:
+**Dashboard route:**
 - `/questions/q4-category-preference-by-program`
 
 It is shown as a table with:
@@ -201,7 +201,10 @@ It is shown as a table with:
 - Views
 - Purchases
 
-App:
+![Dashboard](https://github.com/user-attachments/assets/196600b6-2013-482e-8d55-2cbf21554a0d)
+
+
+**App:**
 
 It is shown as a recommendation section of listings (section of featured for you):
 
