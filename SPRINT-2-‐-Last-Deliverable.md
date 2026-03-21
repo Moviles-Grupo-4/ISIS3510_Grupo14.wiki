@@ -149,6 +149,10 @@ This diagram represents the end-to-end analytics pipeline where user and backend
 
 # 3. Architectural Design
 
+### Swift 
+
+For full details on the arquitectural design of the Swift App, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-Pattern-Swift-Team).
+
 <br>
 
 
@@ -595,7 +599,7 @@ For full detail on the implementation of the Sensor-Based Functionality on the F
 
 ### Swift 
 
-For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
+For full detail on the implementation of the Sensor-Based Functionality on the Swift app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
 
 <br>
 
@@ -617,7 +621,7 @@ For full detail on the implementation of the Type 2 Business Question Functional
 
 ### Swift 
 
-For full detail on the implementation of the Sensor-Based Functionality on the Flutter app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
+For full detail on the implementation of the Sensor-Based Functionality on the Swift app, refer to [this link](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Silvana-Echeverry-Functionalities).
 
 <br>
 
