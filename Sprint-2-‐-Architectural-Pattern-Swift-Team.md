@@ -147,6 +147,7 @@ It is reusing one shared service layer across the system.
 For this deliverable, the implemented pattern I am presenting is the Coordinator Pattern and Navigation Flow.
 
 ### Diagram
+<img width="1600" height="667" alt="image" src="https://github.com/user-attachments/assets/e665482a-5378-480e-a1c4-cd9ade9de072" />
 
 ```text
 AppState.currentScreen
