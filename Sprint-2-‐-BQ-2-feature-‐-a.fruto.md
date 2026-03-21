@@ -201,6 +201,12 @@ It is shown as a table with:
 - Views
 - Purchases
 
+App:
+
+It is shown as a recommendation section of listings (section of featured for you):
+
+<img width="497" height="885" alt="image" src="https://github.com/user-attachments/assets/9190722c-286f-433f-b695-6b678c2d54cd" />
+
 ---
 
 
