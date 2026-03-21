@@ -355,7 +355,7 @@ Why this pattern:
 ![Repository Pattern](https://github.com/user-attachments/assets/15549526-984a-4d50-9424-24b762056390)
 
 
-For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
+For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
 
 <br>
 
@@ -367,7 +367,10 @@ Why this pattern:
 - It ensures consistent behavior across the application, because all layers use the same AppLogger.instance.
 - It avoids unnecessary object duplication and centralizes access to a utility that should behave globally.
 
-For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
+**Diagram:**
+## Diagram
+![Singleton Diagram](https://github.com/user-attachments/assets/90671649-4466-464b-abc1-9bea2368d497) 
+For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
 
 <br>
 
