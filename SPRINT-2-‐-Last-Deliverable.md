@@ -17,8 +17,6 @@
 | **Business Question** | **Purpose** | **Why Type 2** |
 | --- | --- | --- |
 | **Which categories generate the highest engagement time per session?** | To identify high-interest or friction areas that may require UX optimization or redesign. | This is a Type 2 question because it focuses on improving the in-app user experience through behavioral analysis. Using internal event logs (screen views, timestamps, navigation paths, session duration), we calculate engagement time per category to optimize flows and enable personalized recommendations. |
-| **During which academic periods do users show increased browsing or purchasing activity, and how can this trigger contextual push notifications?** | To activate timely, context-aware notifications that align with user demand patterns. | This is a Type 2 question because it aims to enhance user experience through contextual in-app interventions. By analyzing internal activity logs over time and mapping activity peaks to academic calendar periods, we can trigger automated push notifications during high-demand moments. |
-| **How is the behavior in terms of purchase frequency of users who receive personalized push notifications (based on career or enrolled courses) and how can this be leveraged for serving customers more relevant products?** | To evaluate the effectiveness of personalized notifications in increasing transaction frequency and improving user experience relevance. | This is a Type 2 question because it directly aims to improve user experience by showing more relevant products, as a way to do it the impact of personalized in-app communication on user behavior is evaluated. |
 | **Which product categories are most frequently viewed or purchased by  users from each academic program?** | To enable segmentation-based personalization and tailored product recommendations. | This is a Type 2 question because it supports customized in-app experiences based on user segmentation. By combining user academic program data with internal viewing and transaction logs, we can identify category preferences and dynamically personalize the home screen and recommendations.  |
 
 <br>
@@ -29,26 +27,9 @@
 | --- | --- | --- |
 | **Which core marketplace functionalities are rarely used or frequently abandoned by users?** | To support decisions about which features should be improved, redesigned, deprecated, or replaced. | This is a Type 3 question because it evaluates the performance and relevance of existing features at a functional level. By analyzing internal telemetry data such as feature usage frequency, completion rates, and abandonment events, we can identify underperforming functionalities and make data-driven product decisions. |
 | **What percentage of successful transactions involve the “chat with seller” feature?** | To determine whether the chat functionality adds measurable value to the transaction process. | This is a Type 3 question because it assesses the impact of a specific feature on successful outcomes within the app. By linking chat interaction logs with transaction records, we can calculate the proportion of completed purchases that involved chat usage and evaluate its strategic importance. |
-| **Which payment methods have low adoption rates (<5%) and may require redesign or removal?** | To optimize the payment experience by identifying underused or inefficient payment options. | This is a Type 3 question because it focuses on evaluating and potentially redesigning a core transactional feature. By analyzing internal transaction data and calculating the percentage distribution of payment method usage, we can detect low-adoption methods and decide whether to improve or remove them. |
-| **Does the recently introduced “saved items” feature increase the likelihood of completing a purchase within 7 days?** | To optimize the buying flow and increase revenue. | This is a Type 3 question because it focuses on evaluating the effectiveness of a feature designed to increase the company's revenue. By using this data alongside number of sales and average ticket we can get insights into revenue trends in the company. |
+
 
 <br>
-
-### Type 4 - Benefits from data
-
-| **Business Question** | **Purpose** | **Why Type 4** |
-| --- | --- | --- |
-| **What categories or types of products generate the highest number of successful transactions in the marketplace?** | To understand where the marketplace delivers the most value and to prioritize categories that strengthen the platform’s impact and relevance. | This question focuses on value generation and outcomes (successful transactions), not just usage or interaction, helping quantify the benefits produced by the data.  |
-| **What is the lifetime value from repeat buyers?** | To understand how the marketplace is delivering value along our customers' journey and to understand if the marketplace is truly adding value. | This question focuses on value generation helping quantify the benefits produced by our role as marketplace.  |
-
-<br>
-
-### Type 5 - Mix
-
-| **Business Question** | **Purpose** | **Why Type 5** |
-|-----------------------|------------|---------------|
-| **How can we use academic program information to deliver personalized in-app product recommendations that increase purchase conversion among different student segments?**| To increase transaction rates through segmentation-based personalization aligned with academic context. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. By integrating official academic program data with internal browsing and transaction logs, we can segment users by career and dynamically adjust recommendations to measure conversion uplift across segments. |
-| **How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers?**| To increase number of sales and give a better customer-centered experience. | This is a Type 5 question because it combines contextual academic information (Type 4) with personalized in-app recommendations and notifications (Type 2) to influence user behavior strategically. |
 
 For more detailed information on the implementation, refer to [this wiki entry](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Viva-Voce-Guide:-6-Implemented-Business-Questions).
 
