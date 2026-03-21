@@ -3,6 +3,11 @@
 
 For this deliverable, the implemented pattern I am presenting is the **Singleton Pattern**.
 
+
+## Diagram
+![Singleton Diagram](https://github.com/user-attachments/assets/90671649-4466-464b-abc1-9bea2368d497) 
+This diagram is explained in the next sections:
+
 ## Why this pattern
 This pattern is useful for **cross-cutting services** that should exist as **one shared instance** across the application.
 
@@ -32,6 +37,8 @@ With the singleton pattern, the flow is:
 This is the architectural value of the pattern in our app.
 
 ---
+
+
 
 ## Where this pattern is implemented
 
