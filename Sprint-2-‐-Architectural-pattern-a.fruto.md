@@ -6,7 +6,9 @@ For this deliverable, the implemented pattern I am presenting is the **Singleton
 
 ## Diagram
 ![Singleton Diagram](https://github.com/user-attachments/assets/90671649-4466-464b-abc1-9bea2368d497) 
-This diagram is explained in the next sections:
+This diagram shows how the Singleton Pattern is implemented in the app through AppLogger. The class defines a private constructor and exposes a single shared instance, AppLogger.instance, which guarantees that only one logger object exists across the application. That same instance is then provided through dependency injection in di.dart using loggerProvider, and reused by different services and repositories such as AnalyticsService, AuthRepositoryImpl, ResourceRepositoryImpl, and CatalogRepositoryImpl. As a result, logging remains centralized and consistent across layers, which is exactly the architectural purpose of the Singleton Pattern for cross-cutting concerns.
+
+This pattern can be explored in more depth in the following sections:
 
 ## Why this pattern
 This pattern is useful for **cross-cutting services** that should exist as **one shared instance** across the application.
