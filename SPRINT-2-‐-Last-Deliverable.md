@@ -249,20 +249,6 @@ Firebase Authentication with bearer tokens allows the backend to validate identi
 
 Because business logic is abstracted behind use cases and repositories, both Flutter and Swift clients can implement the same behavior while keeping platform-specific presentation patterns.
 
-### Viva Voce: Implemented Patterns
-
-#### Repository Pattern (inside a Clean Architecture-style flow)
-
-Why this pattern:
-- It decouples UI/business logic from network and persistence details.
-- It gives one stable contract (`ResourceRepository`) while allowing multiple data sources (remote API + local cache).
-- It makes the app easier to test and evolve, because upper layers do not depend on HTTP or storage implementation details.
-
-**Diagram:**
-![Repository Pattern](https://github.com/user-attachments/assets/15549526-984a-4d50-9424-24b762056390)
-
-
-For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
 
 <br>
 
@@ -345,21 +331,43 @@ The dashboard includes:
 
 | Pattern | Where it is Used | Rationale |
 |------|------|------|
-| Singleton | AnalyticsService, Logger, TokenProvider | Ensures a single shared instance for cross-cutting services |
+| Singleton | Logger | Ensures a single shared instance for the cross-cutting service (logger in this case) |
 | Factory Method | API client creation depending on environment | Allows different configurations for development and production |
-| Builder | Query parameter builders for pagination and filtering | Simplifies creation of complex request objects |
 | Adapter | DTO to Entity mapping | Keeps domain models independent from transport formats |
 | Facade | Repository implementations | Hides API + cache complexity from the domain layer |
 | Decorator | HTTP interceptors for auth and logging | Adds behavior without modifying the base client |
-| Proxy | Access control before protected operations | Ensures token validity and role authorization |
 | Chain of Responsibility | Request interceptor pipeline | Supports modular processing such as auth, retry, logging |
 | Observer | Riverpod state updates and Swift ObservableObject | Keeps UI reactive to state changes |
-| Strategy | Cache vs network policy | Allows dynamic selection of algorithms |
 | Mediator | Router / Navigation coordinator | Reduces coupling between screens |
 | Composite | Widget tree (Flutter) and View hierarchy (SwiftUI) | Enables modular UI composition |
-| Memento | UI state restoration | Improves user experience when navigating |
 | Template Method | Shared structure of use cases | Standardizes validation and execution |
 
+### Viva Voce: Implemented Patterns
+
+#### Repository Pattern (inside a Clean Architecture-style flow)
+
+Why this pattern:
+- It decouples UI/business logic from network and persistence details.
+- It gives one stable contract (`ResourceRepository`) while allowing multiple data sources (remote API + local cache).
+- It makes the app easier to test and evolve, because upper layers do not depend on HTTP or storage implementation details.
+
+**Diagram:**
+![Repository Pattern](https://github.com/user-attachments/assets/15549526-984a-4d50-9424-24b762056390)
+
+
+For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-jd.torresa1).
+
+<br>
+
+#### Singleton Pattern (Logger)
+
+Why this pattern:
+
+- It provides one shared instance for cross-cutting services such as logging.
+- It ensures consistent behavior across the application, because all layers use the same AppLogger.instance.
+- It avoids unnecessary object duplication and centralizes access to a utility that should behave globally.
+
+For full details on the implementation of this pattern, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
 
 <br>
 
