@@ -1,8 +1,7 @@
 # Architectural Pattern
 
 ## Selected Pattern: Strategy Pattern
-
-<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/0b83d9d5-b73b-4d56-9235-26b9a45a0913" />
+![strategy pattern diagram](https://github.com/user-attachments/assets/0b83d9d5-b73b-4d56-9235-26b9a45a0913)
 
 For this deliverable, the implemented pattern I am presenting is the **Strategy Pattern**.
 
