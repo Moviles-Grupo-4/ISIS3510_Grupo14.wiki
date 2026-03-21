@@ -534,7 +534,6 @@ The Swift client follows **Clean Architecture combined with MVVM**.
 - In-app chat with sellers
 - Conversations list
 - Unread message indicators
-- Notifications indicator
 - Bottom navigation (home, search, add, chat, profile)
 - Verified seller badge
 - Sponsored content display (ads)
