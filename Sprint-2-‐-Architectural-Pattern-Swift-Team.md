@@ -6,8 +6,7 @@
 For this deliverable, the implemented pattern I am presenting is the Service Layer combined with a Singleton data provider.
 
 ### Diagram
-
-<img width="1600" height="1364" alt="image" src="https://github.com/user-attachments/assets/b857f6a7-42f0-4f9c-b010-955107c1253a" />
+<img width="1600" height="1334" alt="image" src="https://github.com/user-attachments/assets/56e4c2ec-afe4-4be2-a415-81af4b39f054" />
 
 
 ```text
