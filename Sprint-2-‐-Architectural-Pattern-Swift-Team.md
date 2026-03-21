@@ -302,6 +302,9 @@ For this deliverable, the implemented pattern I am presenting is MVVM (Model-Vie
 
 ### Diagram
 
+<img width="1600" height="1429" alt="image" src="https://github.com/user-attachments/assets/5c14b9f4-6c52-4757-9146-9a2525cbd095" />
+
+
 ```text
 SwiftUI View
    ↓ binds to / triggers actions on
