@@ -373,6 +373,17 @@ For full details on the implementation of this pattern and the diagram, refer to
 
 <br>
 
+### Strategy pattern
+
+Why this pattern:
+- It allows the authentication feature to switch between different authentication providers behind one stable contract.
+- It keeps the rest of the app independent from provider-specific logic.
+- It makes the auth flow easier to test, because the app can run with a mock strategy instead of the real Firebase-based one.
+- It supports configuration-based behavior without changing controller or repository code.
+
+**Diagram**:
+![Strategy pattern](https://github.com/user-attachments/assets/0b83d9d5-b73b-4d56-9235-26b9a45a0913)
+For full details on the implementation of this pattern and the diagram, refer to [this wiki page](https://github.com/Moviles-Grupo-4/ISIS3510_Grupo14/wiki/Sprint-2-%E2%80%90-Architectural-pattern-a.fruto).
 
 ## 3.4 Architectural Tactics
 
