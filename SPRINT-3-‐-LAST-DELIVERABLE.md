@@ -10,89 +10,57 @@
 
 ### 👤 Member 1
 #### 🔁 Sprint 2 Features
-- User activity tracking (sessions, timestamps)
-- Basic analytics integration (event logging)
+-
+-
 
 #### 🆕 Sprint 3 Features
-- Academic period activity analyzer
-  - Aggregates browsing and purchasing activity over time
-  - Maps activity to academic calendar periods
-- Visualization of activity peaks
-  - Timeline / bar chart showing high-demand periods
+
+-
+-
 
 ---
 
 ### 👤 Member 2
 #### 🔁 Sprint 2 Features
-- Notification system (basic push notifications)
-- Transaction tracking
+
 
 #### 🆕 Sprint 3 Features
-- Personalized notification tracking
-  - Logs which users receive personalized notifications
-- Purchase frequency analyzer
-  - Compares purchase rates between notified vs non-notified users
-- Comparative visualization
-  - Displays differences in user behavior
+
 
 ---
 
 ### 👤 Member 3
 #### 🔁 Sprint 2 Features
-- Payment processing module
-- Transaction logging
 
 #### 🆕 Sprint 3 Features
-- Payment method usage analyzer
-  - Calculates percentage usage per payment method
-- Low-adoption detection logic
-  - Flags methods with <5% usage
-- Visualization of payment distribution
-  - Pie chart or bar chart
+
 
 ---
 
 ### 👤 Member 4
 #### 🔁 Sprint 2 Features
-- Product browsing
-- Wishlist / saved items feature (basic)
+
 
 #### 🆕 Sprint 3 Features
-- Saved items tracking
-  - Logs when users save products
-- Conversion analysis (7-day window)
-  - Tracks whether saved items lead to purchases
-- Conversion rate visualization
-  - Comparison between users who save vs not
+
 
 ---
 
 ### 👤 Member 5
 #### 🔁 Sprint 2 Features
-- Product catalog with categories
-- Purchase flow
+
 
 #### 🆕 Sprint 3 Features
-- Transaction aggregation by category
-  - Counts successful purchases per category
-- Ranking logic for top categories
-- Visualization of top-performing categories
-  - Ranked bar chart
+
 
 ---
 
 ### 👤 Member 6
 #### 🔁 Sprint 2 Features
-- User accounts
-- Transaction history storage
+
 
 #### 🆕 Sprint 3 Features
-- Repeat buyer identification
-  - Detects users with multiple purchases
-- Lifetime value (LTV) calculation
-  - Computes total revenue per repeat user
-- LTV visualization
-  - Distribution or average revenue chart
+
 
 ---
 
