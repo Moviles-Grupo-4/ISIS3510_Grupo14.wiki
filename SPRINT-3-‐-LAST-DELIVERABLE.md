@@ -90,7 +90,7 @@
 
 ---
 
-### Member 3
+### Member 3 - Jose Ovalle 
 - **BQ:** Which payment methods have low adoption rates (<5%)?
 - **Type:** Type 3 – Feature Evaluation
 - **Description:** Identifies underused payment methods that may require redesign or removal.
@@ -100,7 +100,7 @@
 
 ---
 
-### Member 4
+### Member 4 - Silvana Echeverry
 - **BQ:** Does the “saved items” feature increase the likelihood of completing a purchase within 7 days?
 - **Type:** Type 3 – Feature Evaluation
 - **Description:** Evaluates whether users who save items are more likely to complete purchases.
