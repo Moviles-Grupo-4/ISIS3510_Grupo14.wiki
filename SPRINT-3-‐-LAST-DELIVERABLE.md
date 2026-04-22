@@ -81,12 +81,12 @@
 ---
 
 ### Member 2
-- **BQ:** How is the purchase frequency of users who receive personalized push notifications?
-- **Type:** Type 2 – User Experience Improvement
-- **Description:** Compares purchase frequency between users exposed to personalized notifications and those who are not.
-- **Data source:** Notification logs + transaction data
-- **Pipeline connection:** Join between notification events and purchases
-- **Visualization:** Comparative chart (with vs without notifications)
+- **BQ:** How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers?
+- **Type:** Type 5 – *
+- **Description:** To increase number of sales and give a better customer-centered experience.
+- **Data source:** DANI ARREGLA ESTO
+- **Pipeline connection:** DANI ARREGLA ESTO
+- **Visualization:** DANI ARREGLA ESTO
 
 ---
 
