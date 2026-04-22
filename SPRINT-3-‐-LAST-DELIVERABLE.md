@@ -164,7 +164,7 @@
 
 ---
 
-## Member 2
+## Member 2: Silvana Echeverry
 
 ### Multi-threading / Concurrency
 - Strategy used:
