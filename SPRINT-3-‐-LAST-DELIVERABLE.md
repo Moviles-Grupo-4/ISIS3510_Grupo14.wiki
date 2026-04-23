@@ -1,494 +1,132 @@
-# Sprint 3 – App Implementation and Definition 
+# Sprint 3 – App Implementation and Definition
 
 ---
 
-## Implemented Functionalities (Per Member)
+# 1. Implemented Functionalities
 
-> Each member implemented features associated with their Business Question and required technical strategies
+## Flutter (Alejandra Fruto, Daniel Bolívar, Juan David Torres)
 
----
+### Sprint 2 Features
 
-### Member 1
-#### Sprint 2 Features
--
--
-
-#### Sprint 3 Features
-
--
--
-
----
-
-### Member 2
-#### Sprint 2 Features
-
-
-#### Sprint 3 Features
-
+| Feature | Description | Implemented by |
+|--------|------------|----------------|
+| Nearby listings | Retrieves and displays listings based on user location | Juan David Torres |
+| Weather advice | Provides contextual recommendations based on weather conditions | Juan David Torres |
+| Forgot password | Allows users to reset password via backend flow | Juan David Torres |
+| Maps integration | Displays interactive map for selecting pickup points | Juan David Torres |
+| Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan David Torres |
+| | | |
 
 ---
 
-### Member 3
-#### Sprint 2 Features
+### Sprint 3 Newly Implemented Features
 
-#### Sprint 3 Features
-
-
----
-
-### Member 4
-#### Sprint 2 Features
-
-
-#### Sprint 3 Features
-
+| Feature | Description | Implemented by |
+|--------|------------|----------------|
+| Chat between users | Enables real-time communication between buyers and sellers | All the Flutter team |
 
 ---
 
-### Member 5
-#### Sprint 2 Features
+## Swift (Juan Esteban Ríos, Jose Ovalle, Silvana Echeverry)
 
+### Sprint 2 Features
 
-#### Sprint 3 Features
-
-
----
-
-### Member 6
-#### Sprint 2 Features
-
-
-#### Sprint 3 Features
-
+| Feature | Description | Implemented by |
+|--------|------------|----------------|
+| Nearby listings | Retrieves and displays listings based on user location | Juan Esteban Ríos |
+| Weather advice | Provides contextual recommendations based on weather conditions | Juan Esteban Ríos |
+| Forgot password | Allows users to reset password via backend flow | Juan Esteban Ríos |
+| Maps integration | Displays interactive map for selecting pickup points | Juan Esteban Ríos |
+| Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan Esteban Ríos |
+| | | |
 
 ---
 
-## Business Questions (Per Member)
+### Sprint 3 Newly Implemented Features
 
-> Each member implemented one BQ connected to the analytics pipeline and mobile app
-
----
-
-### Member 1: Alejandra Fruto
-- **BQ:** During which academic periods do users show increased browsing or purchasing activity?
-- **Type:** Type 2 – User Experience Improvement
-- **Description:** Identifies peaks in user activity aligned with academic calendar periods.
-- **Data source:** Browsing logs + transaction data + academic calendar
-- **Pipeline connection:** Time-based aggregation mapped to academic periods
-- **Visualization:** Activity over time (timeline or bar chart)
+| Feature | Description | Implemented by |
+|--------|------------|----------------|
+|Pending | | |
 
 ---
 
-### Member 2
-- **BQ:** How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers?
-- **Type:** Type 5 – *
-- **Description:** To increase number of sales and give a better customer-centered experience.
-- **Data source:** DANI ARREGLA ESTO
-- **Pipeline connection:** DANI ARREGLA ESTO
-- **Visualization:** DANI ARREGLA ESTO
+# 2. Business Questions
+
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by | Platform |
+|------------------|------|------------|------------|----------|--------------|----------------|----------|
+| During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto | Flutter |
+| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | Pending | Pending | Pending | Daniel Bolívar | Flutter |
+| Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle | Swift |
+| Does the “saved items” feature increase the likelihood of completing a purchase within 7 days? | Type 3 | Evaluates effectiveness of saved items feature | Saved items + transactions | Cohort comparison | Conversion chart | Silvana Echeverry | Swift |
+| What categories generate the highest number of successful transactions? | Type 4 | Identifies top-performing categories | Transactions + categories | Aggregation by category | Ranked bar chart | Juan David Torres | Flutter |
+| What is the lifetime value from repeat buyers? | Type 4 | Measures revenue from repeat users | Transaction history | Aggregation per user | Distribution chart | Juan Esteban Ríos | Swift |
 
 ---
 
-### Member 3 - Jose Ovalle 
-- **BQ:** Which payment methods have low adoption rates (<5%)?
-- **Type:** Type 3 – Feature Evaluation
-- **Description:** Identifies underused payment methods that may require redesign or removal.
-- **Data source:** Transaction records
-- **Pipeline connection:** Percentage distribution of payment method usage
-- **Visualization:** Pie chart or bar chart
+# 3. Sprint 3 – Technical Strategies
 
----
-
-### Member 4 - Silvana Echeverry
-- **BQ:** Does the “saved items” feature increase the likelihood of completing a purchase within 7 days?
-- **Type:** Type 3 – Feature Evaluation
-- **Description:** Evaluates whether users who save items are more likely to complete purchases.
-- **Data source:** Saved items logs + transaction data
-- **Pipeline connection:** Cohort comparison (users with saved items vs without)
-- **Visualization:** Conversion rate comparison
-
----
-
-### Member 5: Juan David Torres
-- **BQ:** What categories generate the highest number of successful transactions?
-- **Type:** Type 4 – Value from Data
-- **Description:** Identifies categories that generate the most completed purchases.
-- **Data source:** Transaction data + product categories
-- **Pipeline connection:** Aggregation of successful transactions by category
-- **Visualization:** Ranked bar chart
-
----
-
-### Member 6: Juan Esteban Ríos
-- **BQ:** What is the lifetime value from repeat buyers?
-- **Type:** Type 4 – Value from Data
-- **Description:** Measures total revenue generated by users who make multiple purchases.
-- **Data source:** Transaction history per user
-- **Pipeline connection:** Aggregation of total spend per repeat user
-- **Visualization:** Distribution or average LTV chart
-
----
-
-# Individual Implementations (CRITICAL SECTION)
-
-> Each member must justify and show their OWN implementations
-
----
-
-## Member 1: Alejandra Fruto
-
-### Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
-
-### Local Storage
-- Type (SQLite, Room, Preferences, etc.):
-- What is stored:
-- Why:
-- Implementation details:
-
-### Caching
-- Type (LRU, image caching, etc.):
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
-
-### Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
-
----
-
-## Member 2: Silvana Echeverry
-
-### Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
-
-### Local Storage
-- Type:
-- What is stored:
-- Why:
-- Implementation details:
-
-### Caching
-- Type:
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
-
-### Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
-
----
-
-## Member 3
-
-### Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
-
-### Local Storage
-- Type:
-- What is stored:
-- Why:
-- Implementation details:
-
-### Caching
-- Type:
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
-
-### Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
-
----
-
-## Member 4
-
-### Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
-
-### Local Storage
-- Type:
-- What is stored:
-- Why:
-- Implementation details:
-
-### Caching
-- Type:
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
-
-### Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
-
----
-
-## Member 5: Juan David Torres (Flutter)
-
-### Multi-threading / Concurrency
-
-- **Strategy used:**  
-  Futures + async/await + handlers (Flutter asynchronous model)
-
-- **Why needed:**  
-  To prevent UI blocking during network operations and enable a smooth offline-first experience.  
-  Specifically:
-  - Publishing a listing involves multiple sequential network calls (upload media → create resource → publish)
-  - The app must remain responsive while syncing in the background
-  - Users should not wait for network operations to complete to continue using the app
-
-- **Implementation details:**  
-  - **Non-blocking publish flow:**
-    - Draft is saved locally → user is navigated immediately → sync happens in background  
-  - **Background sync handling:**
-    - Fire-and-forget execution using:
-      - `unawaited(...then(...))` for completion callbacks  
-    - UI is notified when sync completes (snackbar)
-  - **Sequential async orchestration:**
-    - `await` ensures correct execution order:
-      - Load draft → upload media → create resource → publish  
-  - **Connectivity-aware execution:**
-    - Connectivity is checked before network calls to avoid long timeouts  
-  - **Timeout handling:**
-    - External calls (e.g., weather API) are bounded to prevent UI freezing  
-
-- **Code reference:**
-  - Publish flow + async UI handling:
-    - `lib/features/resources/presentation/resource_editor_page.dart`
-  - Background sync orchestration:
-    - `lib/core/offline/offline_listing_sync_service.dart`
-  - Dependency injection (wiring async services):
-    - `lib/app/di.dart`
-  - Global app-level async handling (notifications, lifecycle):
-    - `lib/app/app.dart`
-
-### Local Storage
-
-- **Type:**  
-  Relational local database using SQLite (via Flutter persistence layer)
-
-- **What is stored:**  
-  - Draft listings (offline-created items)
-  - Draft photos (stored as BLOBs)
-  - Pickup points (cached reference data)
-  - Cached “My Listings” responses (persistent cache)
-
-- **Why:**  
-  - Enable **offline-first functionality** (users can create listings without connectivity)  
-  - Provide **fast app startup and low latency** (avoid network calls on first load)  
-  - Ensure **data persistence across app restarts**  
-  - Support **eventual connectivity** by storing data before syncing with backend  
-
-- **Implementation details:**  
-  - **Relational schema with normalized tables:**
-    - `draft_listings` (main entity)
-    - `draft_photos` (linked via foreign key)
-    - `pickup_points` (reference data)
-    - `my_listings_cache` (persistent API cache)
-  
-  - **Key characteristics:**
-    - Foreign key constraints:
-      - `draft_photos → draft_listings (ON DELETE CASCADE)`
-    - BLOB storage for images (offline photo persistence)
-    - JSON payload storage for cached API responses
-    - Timestamp fields for synchronization (`created_at`, `updated_at`)
-  
-  - **CRUD operations implemented:**
-    - Save draft listings (`saveDraft`)
-    - Load drafts (`loadDrafts`)
-    - Replace cached listings (`replaceCachedMyListings`)
-    - Load cached listings (`loadCachedMyListings`)
-  
-  - **Migration support:**
-    - Versioned database (`version: 2`)
-    - `onUpgrade` handler ensures schema evolution without data loss
-  
-- **Code reference:**
-  - Core storage logic:
-    - `lib/core/offline/offline_listing_store.dart`
-  - SQLite implementation (I/O layer):
-    - `lib/core/offline/offline_listing_store_io.dart`
-  - Data models / schema definitions:
-    - `lib/core/offline/offline_listing_models.dart`
-
-### Caching
-
-- **Type:**  
-  Hybrid caching strategy:
-  - In-memory cache using a custom LRU (Least Recently Used) structure  
-  - Persistent cache using SQLite (disk-based)
-
-- **What is cached:**  
-  - “My Listings” API responses (full payload)
-  - Recently accessed listings (via LRU in-memory cache)
-
-- **Tools/libraries:**  
-  - Custom-built LRU cache (no external library)
-    - Implemented using HashMap + doubly linked list
-  - SQLite for persistent cache storage
-  - Integrated through a cache service layer
-
-- **Implementation details:**  
-  - **Layered caching strategy:**
-    1. First: check LRU in-memory cache (fastest)
-    2. Second: check SQLite persistent cache
-    3. Third: fetch from backend if cache miss  
-
-  - **Write-through behavior:**
-    - On successful backend fetch:
-      - Update LRU cache  
-      - Persist data in SQLite (`my_listings_cache`)  
-
-  - **Offline fallback:**
-    - If no connectivity:
-      - Return cached data immediately  
-      - Avoid long network timeouts  
-
-  - **Cold start optimization:**
-    - SQLite cache ensures fast first load after app restart  
-    - LRU ensures ultra-fast repeated accesses within session  
-
-- **Invalidation strategy:**  
-  - **After successful sync:**
-    - Invalidate LRU cache (to remove stale data)  
-    - Force refresh from backend  
-    - Write updated data to both LRU and SQLite  
-
-  - **Cache miss behavior:**
-    - If both LRU and SQLite miss:
-      - Fallback to offline drafts (if available)  
-      - Otherwise fetch from backend  
-
-  - **Consistency strategy:**
-    - SQLite writes are awaited to prevent persistence race conditions  
-    - Ensures data is available after app restart  
-
-- **Code reference:**
-  - LRU implementation:
-    - `lib/core/cache/lru_cache.dart`
-  - Cache service (TTL + orchestration):
-    - `lib/core/cache/listings_cache_service.dart`
-  - Integration / dependency injection:
-    - `lib/app/di.dart`
-  - Persistent cache storage:
-    - `lib/core/offline/offline_listing_store_io.dart`
+## Flutter (Alejandra Fruto, Daniel Bolívar, Juan David Torres)
 
 ### Eventual Connectivity
 
-- **Scenario handled:**  
-  - Fully offline listing creation (no internet at publish time)  
-  - Intermittent connectivity (connection lost during operations)  
-  - Delayed synchronization when connection is restored  
-  - Cold start with no immediate backend access  
-
-- **Offline behavior:**  
-  - Users can create and save listings completely offline  
-  - Draft listings (including photos) are stored locally in SQLite  
-  - “My Listings” view loads from:
-    - LRU cache (if available)  
-    - SQLite persistent cache (fallback)  
-  - No blocking UI:
-    - App does not wait for network responses  
-    - No long timeouts or frozen states  
-  - UI provides graceful fallbacks:
-    - Offline map placeholder  
-    - Local image preview instead of remote assets  
-
-- **Sync strategy:**  
-  - **Queue-first approach (offline-first architecture):**
-    - User action → save locally → enqueue for sync  
-  - **Background synchronization:**
-    - Sync is triggered when connectivity is restored  
-    - Runs asynchronously (non-blocking)
-  - **Sequential sync flow:**
-    - Upload media → create resource → publish listing  
-  - **Post-sync consistency:**
-    - On successful sync:
-      - Invalidate LRU cache  
-      - Fetch fresh data from backend  
-      - Write-through update to:
-        - LRU cache  
-        - SQLite cache (`my_listings_cache`)  
-  - **Connectivity-aware execution:**
-    - Network calls are skipped or short-circuited when offline  
-
-- **Conflict resolution:**  
-  - **Single-writer model (client-first drafts):**
-    - Drafts exist only locally until successfully published  
-  - **Server as source of truth after sync:**
-    - Once published, backend state overrides local state  
-  - **Failure handling:**
-    - Errors are stored in `last_error` field in draft  
-    - Draft remains available for retry  
-  - **Retry strategy:**
-    - Sync service retries pending drafts when connectivity is restored  
-  - **Consistency guarantee:**
-    - No duplication:
-      - `remote_resource_id` prevents re-creating the same listing  
-    - Deterministic flow ensures idempotent-like behavior  
-
-- **Code reference:**
-  - Offline storage and draft persistence:
-    - `lib/core/offline/offline_listing_store.dart`
-    - `lib/core/offline/offline_listing_store_io.dart`
-  - Background sync service:
-    - `lib/core/offline/offline_listing_sync_service.dart`
-  - UI integration (offline behavior + publish flow):
-    - `lib/features/resources/presentation/resource_editor_page.dart`
-  - Cache invalidation and refresh:
-    - `lib/core/cache/listings_cache_service.dart`
-    - `lib/app/di.dart`
+| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Implemented by | Showcase |
+|---------|-----------------|--------------|--------------------|----------------|----------|
+| Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | Juan David Torres | Insert images here |
 
 ---
 
-## Member 6: Juan Esteban Ríos
-
 ### Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
 
-### Local Storage
-- Type:
-- What is stored:
-- Why:
-- Implementation details:
+| Strategy | Why | Implementation | Code Reference | Implemented by |
+|---------|-----|---------------|---------------|----------------|
+| Futures + async/await + handlers | Prevent UI blocking and enable background operations | Non-blocking publish flow, background sync, sequential async execution | resource_editor_page.dart, offline_listing_sync_service.dart, di.dart, app.dart | Juan David Torres |
+
+---
 
 ### Caching
-- Type:
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
+
+| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Implemented by |
+|------|----------------|------------------|----------------------|----------------|
+| LRU (memory) + SQLite (disk) | My Listings data and recent accesses | Custom LRU + SQLite | Invalidate after sync + write-through updates | Juan David Torres |
+
+---
+
+### Local Storage
+
+| Type | What is Stored | Why | Implementation | Implemented by |
+|------|----------------|-----|----------------|----------------|
+| SQLite relational database | Drafts, photos, pickup points, cached listings | Offline support, persistence, performance | Normalized schema, foreign keys, CRUD operations, migrations | Juan David Torres |
+
+---
+
+## Swift (Juan Esteban Ríos, Jose Ovalle, Silvana Echeverry)
 
 ### Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
 
+| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Implemented by | Showcase |
+|---------|-----------------|--------------|--------------------|----------------|----------|
+| Pending | | | | | |
+
+---
+
+### Multi-threading / Concurrency
+
+| Strategy | Why | Implementation | Code Reference | Implemented by |
+|---------|-----|---------------|---------------|----------------|
+| Pending | | | | |
+
+---
+
+### Caching
+
+| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Implemented by |
+|------|----------------|------------------|----------------------|----------------|
+| Pending | | | | |
+
+---
+
+### Local Storage
+
+| Type | What is Stored | Why | Implementation | Implemented by |
+|------|----------------|-----|----------------|----------------|
+| Pending | | | | |
