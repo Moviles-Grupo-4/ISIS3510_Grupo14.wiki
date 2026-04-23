@@ -53,7 +53,7 @@
 # 2. Business Questions
 
 | Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
-|------------------|------|------------|------------|----------|--------------|----------------|----------|
+|------------------|------|------------|------------|----------|--------------|----------------|
 | During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto |
 | How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | Pending | Pending | Pending | Daniel Bolívar | 
 | Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle |
