@@ -24,7 +24,7 @@
 #### Sprint 2 Features
 
 
-#### 🆕 Sprint 3 Features
+#### Sprint 3 Features
 
 
 ---
@@ -240,7 +240,7 @@
 - Tools/libraries:
 - Invalidation strategy:
 
-### 🌐 Eventual Connectivity
+### Eventual Connectivity
 - Scenario handled:
 - Offline behavior:
 - Sync strategy:
@@ -336,7 +336,7 @@
   - Data models / schema definitions:
     - `lib/core/offline/offline_listing_models.dart`
 
-### 🚀 Caching
+### Caching
 
 - **Type:**  
   Hybrid caching strategy:
@@ -466,27 +466,27 @@
 
 ---
 
-## 👤 Member 6: Juan Esteban Ríos
+## Member 6: Juan Esteban Ríos
 
-### 🔄 Multi-threading / Concurrency
+### Multi-threading / Concurrency
 - Strategy used:
 - Why needed:
 - Implementation details:
 - Code reference:
 
-### 💾 Local Storage
+### Local Storage
 - Type:
 - What is stored:
 - Why:
 - Implementation details:
 
-### 🚀 Caching
+### Caching
 - Type:
 - What is cached:
 - Tools/libraries:
 - Invalidation strategy:
 
-### 🌐 Eventual Connectivity
+### Eventual Connectivity
 - Scenario handled:
 - Offline behavior:
 - Sync strategy:
