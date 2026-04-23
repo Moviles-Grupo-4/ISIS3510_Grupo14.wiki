@@ -69,9 +69,9 @@
 
 ### Eventual Connectivity
 
-| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Implemented by | Showcase |
-|---------|-----------------|--------------|--------------------|----------------|----------|
-| Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | Juan David Torres | Insert images here |
+| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by | Showcase |
+|---------|-----------------|--------------|--------------------|---------------|----------------|----------|
+| Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_sync_service.dart; lib/features/resources/presentation/resource_editor_page.dart; lib/core/cache/listings_cache_service.dart; lib/app/di.dart | Juan David Torres | Insert images here |
 
 ---
 
@@ -79,23 +79,23 @@
 
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
-| Futures + async/await + handlers | Prevent UI blocking and enable background operations | Non-blocking publish flow, background sync, sequential async execution | resource_editor_page.dart, offline_listing_sync_service.dart, di.dart, app.dart | Juan David Torres |
+| Futures + async/await + handlers | Prevent UI blocking and enable background operations | Non-blocking publish flow, background sync, sequential async execution | lib/features/resources/presentation/resource_editor_page.dart; lib/core/offline/offline_listing_sync_service.dart; lib/app/di.dart; lib/app/app.dart | Juan David Torres |
 
 ---
 
 ### Caching
 
-| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Implemented by |
-|------|----------------|------------------|----------------------|----------------|
-| LRU (memory) + SQLite (disk) | My Listings data and recent accesses | Custom LRU + SQLite | Invalidate after sync + write-through updates | Juan David Torres |
+| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
+|------|----------------|------------------|----------------------|---------------|----------------|
+| LRU (memory) + SQLite (disk) | My Listings data and recent accesses | Custom LRU + SQLite | Invalidate after sync + write-through updates | lib/core/cache/lru_cache.dart; lib/core/cache/listings_cache_service.dart; lib/core/offline/offline_listing_store_io.dart; lib/app/di.dart | Juan David Torres |
 
 ---
 
 ### Local Storage
 
-| Type | What is Stored | Why | Implementation | Implemented by |
-|------|----------------|-----|----------------|----------------|
-| SQLite relational database | Drafts, photos, pickup points, cached listings | Offline support, persistence, performance | Normalized schema, foreign keys, CRUD operations, migrations | Juan David Torres |
+| Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
+|------|----------------|-----|----------------|---------------|----------------|
+| SQLite relational database | Drafts, photos, pickup points, cached listings | Offline support, persistence, performance | Normalized schema, foreign keys, CRUD operations, migrations | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_models.dart | Juan David Torres |
 
 ---
 
@@ -103,9 +103,9 @@
 
 ### Eventual Connectivity
 
-| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Implemented by | Showcase |
-|---------|-----------------|--------------|--------------------|----------------|----------|
-| Pending | | | | | |
+| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by | Showcase |
+|---------|-----------------|--------------|--------------------|---------------|----------------|----------|
+| Pending | | | | | | |
 
 ---
 
@@ -119,14 +119,14 @@
 
 ### Caching
 
-| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Implemented by |
-|------|----------------|------------------|----------------------|----------------|
-| Pending | | | | |
+| Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
+|------|----------------|------------------|----------------------|---------------|----------------|
+| Pending | | | | | |
 
 ---
 
 ### Local Storage
 
-| Type | What is Stored | Why | Implementation | Implemented by |
-|------|----------------|-----|----------------|----------------|
-| Pending | | | | |
+| Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
+|------|----------------|-----|----------------|---------------|----------------|
+| Pending | | | | | |
