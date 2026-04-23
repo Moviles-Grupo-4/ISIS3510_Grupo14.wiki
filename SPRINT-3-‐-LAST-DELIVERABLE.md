@@ -52,14 +52,14 @@
 
 # 2. Business Questions
 
-| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by | Platform |
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
 |------------------|------|------------|------------|----------|--------------|----------------|----------|
-| During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto | Flutter |
-| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | Pending | Pending | Pending | Daniel Bolívar | Flutter |
-| Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle | Swift |
-| Does the “saved items” feature increase the likelihood of completing a purchase within 7 days? | Type 3 | Evaluates effectiveness of saved items feature | Saved items + transactions | Cohort comparison | Conversion chart | Silvana Echeverry | Swift |
-| What categories generate the highest number of successful transactions? | Type 4 | Identifies top-performing categories | Transactions + categories | Aggregation by category | Ranked bar chart | Juan David Torres | Flutter |
-| What is the lifetime value from repeat buyers? | Type 4 | Measures revenue from repeat users | Transaction history | Aggregation per user | Distribution chart | Juan Esteban Ríos | Swift |
+| During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto |
+| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | Pending | Pending | Pending | Daniel Bolívar | 
+| Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle |
+| Does the “saved items” feature increase the likelihood of completing a purchase within 7 days? | Type 3 | Evaluates effectiveness of saved items feature | Saved items + transactions | Cohort comparison | Conversion chart | Silvana Echeverry |
+| What categories generate the highest number of successful transactions? | Type 4 | Identifies top-performing categories | Transactions + categories | Aggregation by category | Ranked bar chart | Juan David Torres |
+| What is the lifetime value from repeat buyers? | Type 4 | Measures revenue from repeat users | Transaction history | Aggregation per user | Distribution chart | Juan Esteban Ríos |
 
 ---
 
