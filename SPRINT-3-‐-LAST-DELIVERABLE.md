@@ -248,31 +248,221 @@
 
 ---
 
-## 👤 Member 5: Juan David Torres 
+## Member 5: Juan David Torres (Flutter)
 
-### 🔄 Multi-threading / Concurrency
-- Strategy used:
-- Why needed:
-- Implementation details:
-- Code reference:
+### Multi-threading / Concurrency
 
-### 💾 Local Storage
-- Type:
-- What is stored:
-- Why:
-- Implementation details:
+- **Strategy used:**  
+  Futures + async/await + handlers (Flutter asynchronous model)
+
+- **Why needed:**  
+  To prevent UI blocking during network operations and enable a smooth offline-first experience.  
+  Specifically:
+  - Publishing a listing involves multiple sequential network calls (upload media → create resource → publish)
+  - The app must remain responsive while syncing in the background
+  - Users should not wait for network operations to complete to continue using the app
+
+- **Implementation details:**  
+  - **Non-blocking publish flow:**
+    - Draft is saved locally → user is navigated immediately → sync happens in background  
+  - **Background sync handling:**
+    - Fire-and-forget execution using:
+      - `unawaited(...then(...))` for completion callbacks  
+    - UI is notified when sync completes (snackbar)
+  - **Sequential async orchestration:**
+    - `await` ensures correct execution order:
+      - Load draft → upload media → create resource → publish  
+  - **Connectivity-aware execution:**
+    - Connectivity is checked before network calls to avoid long timeouts  
+  - **Timeout handling:**
+    - External calls (e.g., weather API) are bounded to prevent UI freezing  
+
+- **Code reference:**
+  - Publish flow + async UI handling:
+    - `lib/features/resources/presentation/resource_editor_page.dart`
+  - Background sync orchestration:
+    - `lib/core/offline/offline_listing_sync_service.dart`
+  - Dependency injection (wiring async services):
+    - `lib/app/di.dart`
+  - Global app-level async handling (notifications, lifecycle):
+    - `lib/app/app.dart`
+
+### Local Storage
+
+- **Type:**  
+  Relational local database using SQLite (via Flutter persistence layer)
+
+- **What is stored:**  
+  - Draft listings (offline-created items)
+  - Draft photos (stored as BLOBs)
+  - Pickup points (cached reference data)
+  - Cached “My Listings” responses (persistent cache)
+
+- **Why:**  
+  - Enable **offline-first functionality** (users can create listings without connectivity)  
+  - Provide **fast app startup and low latency** (avoid network calls on first load)  
+  - Ensure **data persistence across app restarts**  
+  - Support **eventual connectivity** by storing data before syncing with backend  
+
+- **Implementation details:**  
+  - **Relational schema with normalized tables:**
+    - `draft_listings` (main entity)
+    - `draft_photos` (linked via foreign key)
+    - `pickup_points` (reference data)
+    - `my_listings_cache` (persistent API cache)
+  
+  - **Key characteristics:**
+    - Foreign key constraints:
+      - `draft_photos → draft_listings (ON DELETE CASCADE)`
+    - BLOB storage for images (offline photo persistence)
+    - JSON payload storage for cached API responses
+    - Timestamp fields for synchronization (`created_at`, `updated_at`)
+  
+  - **CRUD operations implemented:**
+    - Save draft listings (`saveDraft`)
+    - Load drafts (`loadDrafts`)
+    - Replace cached listings (`replaceCachedMyListings`)
+    - Load cached listings (`loadCachedMyListings`)
+  
+  - **Migration support:**
+    - Versioned database (`version: 2`)
+    - `onUpgrade` handler ensures schema evolution without data loss
+  
+- **Code reference:**
+  - Core storage logic:
+    - `lib/core/offline/offline_listing_store.dart`
+  - SQLite implementation (I/O layer):
+    - `lib/core/offline/offline_listing_store_io.dart`
+  - Data models / schema definitions:
+    - `lib/core/offline/offline_listing_models.dart`
 
 ### 🚀 Caching
-- Type:
-- What is cached:
-- Tools/libraries:
-- Invalidation strategy:
 
-### 🌐 Eventual Connectivity
-- Scenario handled:
-- Offline behavior:
-- Sync strategy:
-- Conflict resolution:
+- **Type:**  
+  Hybrid caching strategy:
+  - In-memory cache using a custom LRU (Least Recently Used) structure  
+  - Persistent cache using SQLite (disk-based)
+
+- **What is cached:**  
+  - “My Listings” API responses (full payload)
+  - Recently accessed listings (via LRU in-memory cache)
+
+- **Tools/libraries:**  
+  - Custom-built LRU cache (no external library)
+    - Implemented using HashMap + doubly linked list
+  - SQLite for persistent cache storage
+  - Integrated through a cache service layer
+
+- **Implementation details:**  
+  - **Layered caching strategy:**
+    1. First: check LRU in-memory cache (fastest)
+    2. Second: check SQLite persistent cache
+    3. Third: fetch from backend if cache miss  
+
+  - **Write-through behavior:**
+    - On successful backend fetch:
+      - Update LRU cache  
+      - Persist data in SQLite (`my_listings_cache`)  
+
+  - **Offline fallback:**
+    - If no connectivity:
+      - Return cached data immediately  
+      - Avoid long network timeouts  
+
+  - **Cold start optimization:**
+    - SQLite cache ensures fast first load after app restart  
+    - LRU ensures ultra-fast repeated accesses within session  
+
+- **Invalidation strategy:**  
+  - **After successful sync:**
+    - Invalidate LRU cache (to remove stale data)  
+    - Force refresh from backend  
+    - Write updated data to both LRU and SQLite  
+
+  - **Cache miss behavior:**
+    - If both LRU and SQLite miss:
+      - Fallback to offline drafts (if available)  
+      - Otherwise fetch from backend  
+
+  - **Consistency strategy:**
+    - SQLite writes are awaited to prevent persistence race conditions  
+    - Ensures data is available after app restart  
+
+- **Code reference:**
+  - LRU implementation:
+    - `lib/core/cache/lru_cache.dart`
+  - Cache service (TTL + orchestration):
+    - `lib/core/cache/listings_cache_service.dart`
+  - Integration / dependency injection:
+    - `lib/app/di.dart`
+  - Persistent cache storage:
+    - `lib/core/offline/offline_listing_store_io.dart`
+
+### Eventual Connectivity
+
+- **Scenario handled:**  
+  - Fully offline listing creation (no internet at publish time)  
+  - Intermittent connectivity (connection lost during operations)  
+  - Delayed synchronization when connection is restored  
+  - Cold start with no immediate backend access  
+
+- **Offline behavior:**  
+  - Users can create and save listings completely offline  
+  - Draft listings (including photos) are stored locally in SQLite  
+  - “My Listings” view loads from:
+    - LRU cache (if available)  
+    - SQLite persistent cache (fallback)  
+  - No blocking UI:
+    - App does not wait for network responses  
+    - No long timeouts or frozen states  
+  - UI provides graceful fallbacks:
+    - Offline map placeholder  
+    - Local image preview instead of remote assets  
+
+- **Sync strategy:**  
+  - **Queue-first approach (offline-first architecture):**
+    - User action → save locally → enqueue for sync  
+  - **Background synchronization:**
+    - Sync is triggered when connectivity is restored  
+    - Runs asynchronously (non-blocking)
+  - **Sequential sync flow:**
+    - Upload media → create resource → publish listing  
+  - **Post-sync consistency:**
+    - On successful sync:
+      - Invalidate LRU cache  
+      - Fetch fresh data from backend  
+      - Write-through update to:
+        - LRU cache  
+        - SQLite cache (`my_listings_cache`)  
+  - **Connectivity-aware execution:**
+    - Network calls are skipped or short-circuited when offline  
+
+- **Conflict resolution:**  
+  - **Single-writer model (client-first drafts):**
+    - Drafts exist only locally until successfully published  
+  - **Server as source of truth after sync:**
+    - Once published, backend state overrides local state  
+  - **Failure handling:**
+    - Errors are stored in `last_error` field in draft  
+    - Draft remains available for retry  
+  - **Retry strategy:**
+    - Sync service retries pending drafts when connectivity is restored  
+  - **Consistency guarantee:**
+    - No duplication:
+      - `remote_resource_id` prevents re-creating the same listing  
+    - Deterministic flow ensures idempotent-like behavior  
+
+- **Code reference:**
+  - Offline storage and draft persistence:
+    - `lib/core/offline/offline_listing_store.dart`
+    - `lib/core/offline/offline_listing_store_io.dart`
+  - Background sync service:
+    - `lib/core/offline/offline_listing_sync_service.dart`
+  - UI integration (offline behavior + publish flow):
+    - `lib/features/resources/presentation/resource_editor_page.dart`
+  - Cache invalidation and refresh:
+    - `lib/core/cache/listings_cache_service.dart`
+    - `lib/app/di.dart`
 
 ---
 
