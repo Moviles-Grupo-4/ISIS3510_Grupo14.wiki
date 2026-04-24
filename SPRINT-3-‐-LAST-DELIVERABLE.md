@@ -38,6 +38,10 @@
 | Forgot password | Allows users to reset password via backend flow | Juan Esteban Ríos |
 | Maps integration | Displays interactive map for selecting pickup points | Juan Esteban Ríos |
 | Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan Esteban Ríos |
+| AI Listing Generator (Smart Feature) | Generates product title, description, and category from an image using AI (Gemini), integrating media upload and inference flow | Silvana Echeverry |
+| Camera Integration (Sensor) | Captures product images using the device camera and integrates them into the listing creation and AI pipeline | Silvana Echeverry |
+| Featured for You (Business Question T2) | Displays personalized listings based on backend analytics (`isFeatured`) in a horizontal carousel | Silvana Echeverry |
+| Chat Authentication (Biometric Gate) | Protects chat access using Face ID or device authentication layered over Firebase authentication | Silvana Echeverry |
 | | | |
 
 ---
@@ -113,15 +117,15 @@
 
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
-| Pending | | | | |
-
+| IO + Main Thread Separation | To prevent UI blocking and ensure smooth user experience while performing network operations | The ViewModel is annotated with `@MainActor` so all UI state updates happen on the main thread, while network requests (`URLSession`) run asynchronously on a background IO thread via `async/await` | `HomeViewModel.load()` and `APIClient.request()` | Silvana Echeverry |
 ---
 
 ### Caching
 
+
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
-| Pending | | | | | |
+| In-memory LRU Cache | Listings (`[Product]`) based on query parameters (search, category, limit, offset) | `NSCache<NSString, NSArray>` | Cache-then-network: returns cached data immediately (if available) and refreshes in background; eviction handled automatically by NSCache under memory pressure | `APIClient.fetchListings()` and cache helpers | Silvana Echeverry |
 
 ---
 
