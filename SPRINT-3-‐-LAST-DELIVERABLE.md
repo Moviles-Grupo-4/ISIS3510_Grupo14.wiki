@@ -35,7 +35,6 @@
 |--------|------------|----------------|
 | Nearby listings | Retrieves and displays listings based on user location | Juan Esteban Ríos |
 | Weather advice | Provides contextual recommendations based on weather conditions | Juan Esteban Ríos |
-| Forgot password | Allows users to reset password via backend flow | Juan Esteban Ríos |
 | Maps integration | Displays interactive map for selecting pickup points | Juan Esteban Ríos |
 | Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan Esteban Ríos |
 | AI Listing Generator (Smart Feature) | Generates product title, description, and category from an image using AI (Gemini), integrating media upload and inference flow | Silvana Echeverry |
