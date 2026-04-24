@@ -118,7 +118,7 @@
 |---------|-----|---------------|---------------|----------------|
 | IO + Main Thread Separation | To prevent UI blocking and ensure smooth user experience while performing network operations | The ViewModel is annotated with `@MainActor` so all UI state updates happen on the main thread, while network requests (`URLSession`) run asynchronously on a background IO thread via `async/await` | `HomeViewModel.load()` and `APIClient.request()` | Silvana Echeverry |
 | Multiples corrutinas una dentro de la otra y usando Input/Output | Given that a change in location/weather, will probably generate new notifications. After changes, notifications are checked. | It is implemented as a task inside a task inside a .onChange() | Inside the body from the HomeScreenView.swift | Juan Ríos |
-| Multiples corrutinas una dentro de la otra y usando Input/Output | Given that a change in location/weather, will probably generate new notifications. After changes, notifications are checked. | It is implemented as a task inside a task inside a .onChange() | Inside the body from the HomeScreenView.swift | Juan Ríos |
+| Una input/output y una en main | Given that a change in location/weather, will probably generate new notifications. After changes, notifications are checked. | It is implemented as a task inside a task inside a .onChange() | Inside the body from the HomeScreenView.swift | Juan Ríos |
 ---
 
 ### Caching
