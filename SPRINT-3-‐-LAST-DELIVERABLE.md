@@ -74,7 +74,7 @@
 
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by | Showcase |
 |---------|-----------------|--------------|--------------------|---------------|----------------|----------|
-| Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_sync_service.dart; lib/features/resources/presentation/resource_editor_page.dart; lib/core/cache/listings_cache_service.dart; lib/app/di.dart | Juan David Torres | Insert images here |
+| Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_sync_service.dart; lib/features/resources/presentation/resource_editor_page.dart; lib/core/cache/listings_cache_service.dart; lib/app/di.dart | Juan David Torres | ![Pending post screenshot](https://github.com/user-attachments/assets/dd28ba0b-1a9b-4e70-92ea-f0eaf1faf620) |
 
 ---
 
