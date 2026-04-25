@@ -265,9 +265,8 @@ The details of every item are cached so it can be viewed even if the connection 
   When connectivity returns, the app refreshes listings from the backend and replaces cached snapshots with fresh data. Product
   images also survive relaunch because they are cached under Application Support with a disk size cap.
 
-<img width="476" height="953" alt="Screenshot 2026-04-25 at 3 37 53 AM" src="https://github.com/user-attachments/assets/cdff3930-affe-4f7a-97ee-9c2cf0bd11
+<img width="476" height="953" alt="Screenshot 2026-04-25 at 3 37 53 AM" src="https://github.com/user-attachments/assets/16725222-fd06-41df-a4cd-030837746162" />
 <img width="461" height="939" alt="Screenshot 2026-04-25 at 3 38 12 AM" src="https://github.com/user-attachments/assets/a32c8b96-be86-4ba0-91f1-4c145021089d" />
-59" />
 <img width="458" height="941" alt="Screenshot 2026-04-25 at 3 38 23 AM" src="https://github.com/user-attachments/assets/83487ffb-90a0-496f-8afd-380c1f26baca" />
 
 
