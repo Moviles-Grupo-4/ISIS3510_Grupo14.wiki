@@ -15,6 +15,11 @@
 | Forgot password | Allows users to reset password via backend flow | Juan David Torres |
 | Maps integration | Displays interactive map for selecting pickup points | Juan David Torres |
 | Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan David Torres |
+| Camara (create listing) | Enables users to capture photos or videos when creating a listing | Alejandra Fruto |
+| Register | Allows users to create an account and access platform features  | Alejandra Fruto |
+| Describe the listing with AI | Generates listing descriptions automatically using AI based on the image uploaded | Alejandra Fruto |
+| Email notifications | Send emails updates through the purchase process | Alejandra Fruto |
+| Featured for you section | Displays personalized listings based on the user's academic program (Question type 2) | Alejandra Fruto |
 | | | |
 
 ---
