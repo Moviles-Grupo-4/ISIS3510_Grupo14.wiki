@@ -94,18 +94,57 @@
 ### Eventual Connectivity Showcase
 
 #### Scenario 1: Offline listing creation and intermittent connectivity
- ![Pending post screenshot](https://github.com/user-attachments/assets/dd28ba0b-1a9b-4e70-92ea-f0eaf1faf620) |
+
+In this scenario, the user creates a listing while the app does not have internet access. Instead of blocking the action or forcing the user to retry everything later, the app saves the listing locally and keeps it visible as pending. This allows the user to continue using the app naturally, with the confidence that their work was not lost.
+
+The rationale behind this decision was to reduce frustration in a high-friction flow. Creating a listing requires effort: writing a title, description, price, and often attaching media. Losing that information because of a temporary connectivity issue would create a very poor experience. By saving the listing offline first and syncing it automatically later, the app prioritizes continuity and trust.
+
+In the following image, the app shows the listing as pending and explicitly communicates that it will sync when internet connectivity returns.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/019fe047-f91f-42a0-bb8d-87e1ad181ad1" alt="Offline listing pending sync" width="320"/>
+</p>
+
+Finally, once connectivity is restored, the product uploads correctly.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/019fe047-f91f-42a0-bb8d-87e1ad181ad1" alt="Online listing pending sync" width="320"/>
+</p>
+
+<br>
 
 #### Scenario 2: Offline / intermittent purchase flow (`request`, `accept`, `cancel`, `mark ready`)
- ![Image 1](https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1)
- ![Image 2](https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131)
- ![Image 3](https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1)
+
+In this scenario, the app supports temporary offline behavior during the purchase and sale flow. If the user loses connectivity, the app still allows them to view saved purchase activity and, for selected actions, save updates locally instead of failing immediately. The user is informed clearly about what is happening, for example whether they are seeing saved data, whether an action is waiting to sync, or whether they need to reconnect to complete a sensitive step.
+
+The rationale here was to balance usability with transactional safety. Some actions such as requesting, accepting, cancelling, or marking a delivery as ready can be safely queued and synchronized later. However, highly sensitive steps such as revealing the pickup verification code or confirming the final order must remain online-only, because those actions depend on the latest backend state and must avoid inconsistencies. This design gives the user flexibility during unstable connectivity without compromising critical transaction integrity.
+
+In the first image below, the app shows an offline view banner, making it clear that the user is currently seeing saved purchase information rather than fresh server data.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1" alt="Offline purchase activity view" width="320"/>
+</p>
+
+In the next image, a sale update is saved locally while offline. The screen and snackbar both explain that the action is waiting to sync and that the buyer will receive the pickup code only after synchronization succeeds.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131" alt="Sale update waiting to sync" width="320"/>
+</p>
+
+Finally, in the last image, once connectivity is restored, the queued update is synchronized automatically and the app confirms this to the user. At that point, the transaction moves forward to the next valid step in the purchase flow.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1" alt="Synced purchase update" width="320"/>
+</p>
+
+<br>
 
 #### Scenario 3: Offline Marketplace Browsing From Cached Listings
 
 The listings appeared even though it lost connectivity and it was reloaded. It also can survive restarts. 
 
 <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/ba14ff26-9efb-4817-8fe3-f96935908061" />
+
+<br>
 
 #### Scenario 4: Offline Resource Detail Screen
 
