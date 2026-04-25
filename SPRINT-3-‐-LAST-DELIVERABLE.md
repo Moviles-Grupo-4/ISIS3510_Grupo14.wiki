@@ -114,6 +114,8 @@
 
 ---
 
+<br>
+
 ## Swift (Juan Esteban Ríos, Jose Ovalle, Silvana Echeverry)
 
 ### Eventual Connectivity
