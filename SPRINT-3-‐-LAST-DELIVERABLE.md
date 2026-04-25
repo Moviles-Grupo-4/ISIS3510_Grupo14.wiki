@@ -201,11 +201,75 @@ The details of every item are cached so it can be viewed even if the connection 
 
 ### Eventual Connectivity
 
-| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by | Showcase |
-|---------|-----------------|--------------|--------------------|---------------|----------------|----------|
-| Pending | | | | | | |
+| Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
+|---|---|---|---|---|---|
+| Offline listing creation and intermittent connectivity | Listing drafts and media are saved locally, the listing appears in My Listings as Pending sync, and the UI does not block the user when publish fails due to connectivity. | Queue-first pending listing store + disk media storage + background sync on reconnect/app foreground + write-through cache after successful publish. | Backend remains source of truth. Offline/network failures stay pending and retry; 4xx/business failures are marked failed with stored error metadata. | Dinoapp/Persistence/ListingsLocalStore.swift; Dinoapp/Persistence/LocalListingEntities.swift; Dinoapp/Persistence/PendingMediaStore.swift; Dinoapp/Repositories/ListingsRepository.swift; Dinoapp/Services/SyncCoordinator.swift; Dinoapp/ViewModels/AddProductViewModel.swift; Dinoapp/ViewModels/ListingsViewModel.swift; Dinoapp/Views/Listings/ListingCard.swift; Dinoapp/Views/Listings/MyListingsScreen.swift; Dinoapp/DinoappApp.swift | Jose Alejandro Ovalle Villamil |
+| Offline / intermittent purchase flow: request, accept, cancel, mark ready | Purchase requests/actions are saved locally, pending buyer requests appear as Pending sync, purchase lists/details can render cached data, and sensitive actions require reconnect. | Queue-first purchase action outbox + reconnect sync + local purchase projection + cache-first purchase repository. | Backend remains source of truth. Network/5xx failures stay queued; 4xx/business-state failures are marked failed. Sensitive steps such as revealing pickup code and final confirmation stay online-only. | Dinoapp/Persistence/ListingsLocalStore.swift; Dinoapp/Persistence/LocalListingEntities.swift; Dinoapp/Repositories/PurchasesRepository.swift; Dinoapp/Services/SyncCoordinator.swift; Dinoapp/ViewModels/PurchasesViewModel.swift; Dinoapp/ViewModels/SaleDetailViewModel.swift; Dinoapp/Views/ProductDetail/BuyFlowSheet.swift; Dinoapp/Views/Purchases/PurchaseCard.swift; Dinoapp/Views/Purchases/MyPurchasesScreen.swift; Dinoapp/Views/SaleDetail/SaleDetailScreen.swift | Jose Alejandro Ovalle Villamil |
+| Offline marketplace browsing and product details | Recently loaded listings, product details, and product images are available from SQLite, memory, and disk cache when backend requests fail. UI shows a stale-cache notice when saved listings may not be up to date. | Cache-then-network + write-through refresh. Successful remote listing reads update SQLite and memory cache; images are cached in memory and disk with a 50 MB cap. | Backend remains source of truth. Cached snapshots are replaced after successful remote refresh; unavailable products fall back to cached/in-memory data or placeholder. | Dinoapp/Repositories/ListingsRepository.swift; Dinoapp/Persistence/ListingsLocalStore.swift; Dinoapp/Components/CachedAsyncImage.swift; Dinoapp/Components/DinoProductImage.swift; Dinoapp/Components/DinoProductCard.swift; Dinoapp/Components/OfflineCacheNotice.swift; Dinoapp/ViewModels/HomeViewModel.swift; Dinoapp/ViewModels/SearchViewModel.swift; Dinoapp/Views/Home/HomeScreen.swift; Dinoapp/Views/Search/SearchScreen.swift; Dinoapp/Views/ProductDetail/ProductDetailScreen.swift | Jose Alejandro Ovalle Villamil |
 
----
+## Eventual Connectivity Showcase
+
+  ### Scenario 1: Offline Listing Creation And Intermittent Connectivity
+
+  In this scenario, the user creates a listing while the app does not have internet access, or while connectivity drops during
+  publishing. Instead of losing the listing or forcing the user to restart the form, Dinoapp stores the listing payload and its
+  images locally. The listing remains visible in My Listings with a Pending sync badge.
+
+  The rationale behind this decision is that listing creation is a high-effort flow. The user may have already selected photos,
+  written a title, added a description, chosen a category, and entered a price. Losing that work because of temporary
+  connectivity would create a poor experience. By queueing the listing locally and publishing it later, the app preserves user
+  effort and communicates clearly that the item is waiting to sync.
+
+  When internet connectivity returns, the sync coordinator drains the pending listing queue. It creates the draft remotely,
+  uploads the stored images, publishes the listing, removes the pending row, and refreshes the local listing cache.
+
+<img width="453" height="943" alt="Screenshot 2026-04-25 at 3 15 02 AM" src="https://github.com/user-attachments/assets/7c1b9d16-f4a2-4065-83fb-e26b85709de1" />
+
+<img width="464" height="938" alt="Screenshot 2026-04-25 at 3 16 05 AM" src="https://github.com/user-attachments/assets/e4d1f2f4-ecfb-40b2-b57a-1b268ca5361f" />
+
+<img width="468" height="956" alt="Screenshot 2026-04-25 at 3 33 14 AM" src="https://github.com/user-attachments/assets/1b4fdf8e-7999-4cab-9a6e-96eea086c63a" />
+
+<img width="464" height="951" alt="Screenshot 2026-04-25 at 3 33 32 AM" src="https://github.com/user-attachments/assets/97b6a8c6-c7c6-40da-b5cf-2bc070e13cd2" />
+
+
+
+  ### Scenario 2: Offline / Intermittent Purchase Flow
+
+  In this scenario, Dinoapp supports temporary offline behavior during purchase and sale workflows. Buyer purchase requests can
+  be saved locally when offline, and the resulting local purchase appears in My Purchases with a Pending sync badge. Seller/
+  buyer actions such as accept, reschedule, cancel, and mark ready can also be queued when connectivity is unavailable.
+
+  The rationale is to balance usability with transaction safety. Some actions are safe to queue because they represent intent
+  and can be validated by the backend later. However, sensitive actions such as revealing the pickup verification code and
+  confirming the final purchase must remain online-only. Those steps depend on the latest backend state and should not be
+  completed from stale local data.
+
+  When connectivity returns, the purchase action outbox syncs in FIFO order. Successful actions update the cached purchase state
+  and remove the queue row. Business-state failures are marked failed so they do not retry forever.
+
+<img width="474" height="945" alt="Screenshot 2026-04-25 at 3 36 12 AM" src="https://github.com/user-attachments/assets/c1c1fc06-feb6-47d9-94be-b1d4d880f12a" />
+<img width="455" height="927" alt="Screenshot 2026-04-25 at 3 36 25 AM" src="https://github.com/user-attachments/assets/d237e588-3875-42e4-b88f-3f0447f18831" />
+<img width="469" height="957" alt="Screenshot 2026-04-25 at 3 36 39 AM" src="https://github.com/user-attachments/assets/18ef5297-12fa-4bf9-b483-d780266f0f50" />
+<img width="481" height="948" alt="Screenshot 2026-04-25 at 3 36 53 AM" src="https://github.com/user-attachments/assets/20dbac6d-48b4-4939-bb56-449f15c0a305" />
+
+  ### Scenario 3: Offline Marketplace Browsing From Cached Listings
+
+  In this scenario, the user browses the marketplace or opens product details after losing internet access. Instead of showing
+  an empty screen, Dinoapp uses previously cached listings from SQLite and cached images from disk. The app also shows a message
+  explaining that saved listings are being displayed and may not be up to date.
+
+  The rationale is that marketplace browsing should remain useful during unstable connectivity. Users often compare listings,
+  revisit prices, inspect images, and open details before deciding what to buy. If the app has already loaded that information
+  successfully, it should remain available during temporary network loss.
+
+  When connectivity returns, the app refreshes listings from the backend and replaces cached snapshots with fresh data. Product
+  images also survive relaunch because they are cached under Application Support with a disk size cap.
+
+<img width="476" height="953" alt="Screenshot 2026-04-25 at 3 37 53 AM" src="https://github.com/user-attachments/assets/cdff3930-affe-4f7a-97ee-9c2cf0bd11
+<img width="461" height="939" alt="Screenshot 2026-04-25 at 3 38 12 AM" src="https://github.com/user-attachments/assets/a32c8b96-be86-4ba0-91f1-4c145021089d" />
+59" />
+<img width="458" height="941" alt="Screenshot 2026-04-25 at 3 38 23 AM" src="https://github.com/user-attachments/assets/83487ffb-90a0-496f-8afd-380c1f26baca" />
+
 
 ### Multi-threading / Concurrency
 
