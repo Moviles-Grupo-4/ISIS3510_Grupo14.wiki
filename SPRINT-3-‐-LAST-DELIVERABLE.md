@@ -53,6 +53,9 @@
 
 ---
 
+<br>
+<br>
+
 # 2. Business Questions
 
 | Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
@@ -65,6 +68,10 @@
 | What is the lifetime value from repeat buyers? | Type 4 | Measures revenue from repeat users | Transaction history | Aggregation per user | Distribution chart | Juan Esteban Ríos |
 
 ---
+
+<br>
+<br>
+
 
 # 3. Sprint 3 – Technical Strategies
 
@@ -135,3 +142,9 @@
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
 | Pending | | | | | |
+
+
+<br>
+<br>
+
+# 4. Ethics Video
