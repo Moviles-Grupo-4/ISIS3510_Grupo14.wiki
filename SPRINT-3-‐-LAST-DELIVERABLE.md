@@ -87,6 +87,7 @@
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by | Showcase |
 |---------|-----------------|--------------|--------------------|---------------|----------------|----------|
 | Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_sync_service.dart; lib/features/resources/presentation/resource_editor_page.dart; lib/core/cache/listings_cache_service.dart; lib/app/di.dart | Juan David Torres | ![Pending post screenshot](https://github.com/user-attachments/assets/dd28ba0b-1a9b-4e70-92ea-f0eaf1faf620) |
+| Offline / intermittent purchase flow (`request`, `accept`, `cancel`, `mark ready`) | Purchase actions are saved locally, user sees explicit English status messages, purchase lists/details can render from local cached data | Queue-first outbox + reconnect sync + local projection of purchase state + cached fallback reads | Backend remains source of truth; queued actions that fail with business-state errors are marked as `needs attention`; sensitive steps (`show pickup code`, `confirm order`) remain online-only | lib/features/purchases/data/services/purchase_sync_service.dart; lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/models/offline_purchase_models.dart; lib/features/purchases/presentation/purchases_controller.dart; lib/features/purchases/presentation/purchase_detail_page.dart; lib/features/purchases/presentation/purchase_flow_sheet.dart; lib/features/purchases/presentation/purchase_sync_widgets.dart; lib/app/app.dart; lib/app/di.dart | Alejandra Fruto |
 
 ---
 
@@ -103,6 +104,8 @@
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
 | LRU (memory) + SQLite (disk) | My Listings data and recent accesses | Custom LRU + SQLite | Invalidate after sync + write-through updates | lib/core/cache/lru_cache.dart; lib/core/cache/listings_cache_service.dart; lib/core/offline/offline_listing_store_io.dart; lib/app/di.dart | Juan David Torres |
+| Persistent local purchase cache | Purchase list snapshots and purchase detail snapshots used when the device is offline or the request cannot reach the backend | Hive `Box<String>` + JSON serialization | Remote reads refresh cache when successful; queued local mutations update cache immediately; synced actions overwrite local projections with backend state | lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/services/purchase_sync_service.dart; lib/core/cache/hive_keys.dart; lib/app/di.dart | Alejandra Fruto |
+
 
 ---
 
@@ -111,6 +114,7 @@
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
 | SQLite relational database | Drafts, photos, pickup points, cached listings | Offline support, persistence, performance | Normalized schema, foreign keys, CRUD operations, migrations | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_models.dart | Juan David Torres |
+| Hive key-value storage | Cached purchases and pending purchase actions (`request`, `accept`, `cancel`, `mark ready`) | Persist purchase-flow state across app restarts and support eventual connectivity | Serialized JSON payloads stored in a dedicated purchases box; queue records include action type, payload, sync state, attempts, timestamps, and error metadata | lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/models/offline_purchase_models.dart; lib/core/cache/hive_keys.dart; lib/app/di.dart | Alejandra Fruto |
 
 ---
 
