@@ -20,6 +20,10 @@
 | Describe the listing with AI | Generates listing descriptions automatically using AI based on the image uploaded | Alejandra Fruto |
 | Email notifications | Send emails updates through the purchase process | Alejandra Fruto |
 | Featured for you section | Displays personalized listings based on the user's academic program (Question type 2) | Alejandra Fruto |
+| Adaptive Brightness | Automatically adjusts screen brightness based on ambient lighting conditions | Daniel Bolivar |
+| Log In              | Allows existing users to securely access their accounts using their credentials  | Daniel Bolivar |
+| Related Listings    | Displays similar or relevant listings based on the item currently being viewed   | Daniel Bolivar |
+| Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings| Daniel Bolivar |
 | | | |
 
 ---
