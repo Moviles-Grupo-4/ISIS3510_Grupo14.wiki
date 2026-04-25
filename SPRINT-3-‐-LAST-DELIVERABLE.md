@@ -52,13 +52,11 @@
 | | | |
 
 ---
-
 ### Sprint 3 Newly Implemented Features
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
-|Pending | | |
-
+| Saved Items (Wishlist) | Implemented a complete end-to-end Saved Items feature that allows users to favorite/unfavorite listings from both product detail and listing cards. The feature follows a local-first architecture on the frontend (SQLite + repository pattern with optimistic updates) and is fully integrated with the backend through new `/me/saved-items` endpoints. The backend persists a user-to-listing relationship, enforces idempotency, and emits analytics events (`listing_favorited`, `listing_unfavorited`) to BigQuery. Additionally, the feature was designed to support behavioral analysis by enabling tracking of post-save purchase conversions within a 7-day window. | Silvana Echeverry |
 ---
 
 <br>
@@ -167,12 +165,12 @@
 
 ---
 
+
 ### Local Storage
 
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
-| Pending | | | | | |
-
+| Relational Local Database (SQLite) | Listings and Users with a many-to-one relationship (listings → seller), including sync metadata (`cached_at`, `last_synced_at`) | Enable offline access, reduce redundant API calls, improve load performance, and centralize data across Home, Search, and My Listings | Native SQLite3 database with `listings` and `users` tables, foreign key constraints, indexes, TTL (24h), max 200 records, and a `ListingsRepository` implementing a local-first strategy with conditional backend sync | Dinoapp/Persistence/ListingsLocalStore.swift, Dinoapp/Repositories/ListingsRepository.swift | Silvana Echeverry |
 
 <br>
 <br>
