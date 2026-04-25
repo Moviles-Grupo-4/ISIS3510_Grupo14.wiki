@@ -32,13 +32,13 @@
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
-| Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | Daniel Bolívar |
-| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | Daniel Bolívar |
-| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | Daniel Bolívar |
+| Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | All sub-team |
+| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | All sub-team |
+| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | All sub-team |
 
 ---
 
-## Swift (Juan Esteban Ríos, Jose Ovalle, Silvana Echeverry)
+## Swift (Juan Esteban Ríos, José Ovalle, Silvana Echeverry)
 
 ### Sprint 2 Features
 
