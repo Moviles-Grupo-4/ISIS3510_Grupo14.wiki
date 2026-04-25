@@ -124,8 +124,8 @@
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
 | IO + Main Thread Separation | To prevent UI blocking and ensure smooth user experience while performing network operations | The ViewModel is annotated with `@MainActor` so all UI state updates happen on the main thread, while network requests (`URLSession`) run asynchronously on a background IO thread via `async/await` | `HomeViewModel.load()` and `APIClient.request()` | Silvana Echeverry |
-| Multiples corrutinas una dentro de la otra y usando Input/Output | Given that a change in location/weather, will probably generate new notifications. After changes, notifications are checked. | It is implemented as a task inside a task inside a .onChange() | Inside the body from the HomeScreenView.swift | Juan Ríos |
-| Una input/output y una en main | To prevent the rendering of the map overtaking and slowing the overall UI loading, a secondary thread is built. | It is implemented as a thread with a boolean (showMap), which is created onAppear(). | Inside ProductDetailScreen.swift | Juan Ríos |
+| Multiple coroutines, one inside the other and using Input/Output | Given that a change in location/weather, will probably generate new notifications. After changes, notifications are checked. | It is implemented as a task inside a task inside a .onChange() | Inside the body from the HomeScreenView.swift | Juan Ríos |
+| One input/output and one in main | To prevent the rendering of the map overtaking and slowing the overall UI loading, a secondary thread is built. | It is implemented as a thread with a boolean (showMap), which is created onAppear(). | Inside ProductDetailScreen.swift | Juan Ríos |
 ---
 
 ### Caching
