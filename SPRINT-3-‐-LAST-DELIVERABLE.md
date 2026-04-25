@@ -96,9 +96,8 @@
 
 #### Scenario 2: Offline / intermittent purchase flow (`request`, `accept`, `cancel`, `mark ready`) 
  ![Image 1](https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1)
-![Image 1](https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1)
-<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131" />
-<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1" />
+ ![Image 2](https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131)
+ ![Image 3](https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1)
 
 ---
 
