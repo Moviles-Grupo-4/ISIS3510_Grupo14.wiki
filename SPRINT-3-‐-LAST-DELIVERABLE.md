@@ -141,20 +141,26 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 #### Scenario 3: Offline Marketplace Browsing From Cached Listings
 
 The listings appeared even though it lost connectivity and it was reloaded. It also can survive restarts. 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ba14ff26-9efb-4817-8fe3-f96935908061" alt="Name ..." width="320"/>
+</p>
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/ba14ff26-9efb-4817-8fe3-f96935908061" />
 
 <br>
 
 #### Scenario 4: Offline Resource Detail Screen
 
 The details of every item are cached so it can be viewed even if the connection is lost.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/283cb97c-c1f3-462e-9993-aa7da3f82395" alt="Name ..." width="320"/>
+</p>
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/283cb97c-c1f3-462e-9993-aa7da3f82395" />
+<br>
 
-#### Scenario 6: Adaptive Brightness Preference Survives Restart
-
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/96542dce-9a75-4c96-9221-2520034d5215" />
+#### Scenario 5: Adaptive Brightness Preference Survives Restart
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/96542dce-9a75-4c96-9221-2520034d5215" alt="Name ..." width="320"/>
+</p>
 
 
 ---
