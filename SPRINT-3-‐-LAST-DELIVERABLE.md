@@ -140,26 +140,18 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 
 #### Scenario 3: Offline Marketplace Browsing From Cached Listings
 
+In this scenario, the user browses the marketplace or opens a resource detail page after the app has lost internet access. Instead of showing an empty screen or forcing the user to wait for the backend, the app uses previously cached resource listings and detail snapshots. This allows the user to keep exploring recently loaded marketplace content even during intermittent connectivity.
+
+The rationale behind this decision was to make browsing feel reliable in a network-dependent flow. Users often compare listings, check prices, revisit details, and inspect product images before deciding whether to contact a seller or buy. Losing access to already viewed information because of a temporary connection issue would interrupt that process. By caching marketplace results, resource details, and authenticated images after successful online loads, the app prioritizes continuity, faster access, and user confidence when connectivity is unstable.
+
 The listings appeared even though it lost connectivity and it was reloaded. It also can survive restarts. 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ba14ff26-9efb-4817-8fe3-f96935908061" alt="Name ..." width="320"/>
 </p>
 
-
-<br>
-
-#### Scenario 4: Offline Resource Detail Screen
-
 The details of every item are cached so it can be viewed even if the connection is lost.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/283cb97c-c1f3-462e-9993-aa7da3f82395" alt="Name ..." width="320"/>
-</p>
-
-<br>
-
-#### Scenario 5: Adaptive Brightness Preference Survives Restart
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/96542dce-9a75-4c96-9221-2520034d5215" alt="Name ..." width="320"/>
 </p>
 
 
