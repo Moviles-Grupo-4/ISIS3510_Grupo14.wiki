@@ -28,7 +28,6 @@
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
-| Chat between users | Enables real-time communication between buyers and sellers | All the Flutter team |
 | Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | Daniel Bolívar |
 | Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | Daniel Bolívar |
 | Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | Daniel Bolívar |
