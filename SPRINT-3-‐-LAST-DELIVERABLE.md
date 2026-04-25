@@ -24,7 +24,7 @@
 | Log In              | Allows existing users to securely access their accounts using their credentials  | Daniel Bolivar |
 | Related Listings    | Displays similar or relevant listings based on the item currently being viewed   | Daniel Bolivar |
 | Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings| Daniel Bolivar |
-| | | |
+
 
 ---
 
