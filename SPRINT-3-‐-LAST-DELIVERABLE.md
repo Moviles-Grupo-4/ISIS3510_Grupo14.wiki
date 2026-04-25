@@ -52,7 +52,10 @@
 | Camera Integration (Sensor) | Captures product images using the device camera and integrates them into the listing creation and AI pipeline | Silvana Echeverry |
 | Featured for You (Business Question T2) | Displays personalized listings based on backend analytics (`isFeatured`) in a horizontal carousel | Silvana Echeverry |
 | Chat Authentication (Biometric Gate) | Protects chat access using Face ID or device authentication layered over Firebase authentication | Silvana Echeverry |
-| | | |
+| Adaptive Brightness | Automatically adjusts screen brightness based on ambient lighting conditions | José Ovalle |
+| Log In              | Allows existing users to securely access their accounts using their credentials  | José Ovalle |
+| Related Listings    | Displays similar or relevant listings based on the item currently being viewed   |  José Ovalle |
+| Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings|  José Ovalle |
 
 ---
 ### Sprint 3 Newly Implemented Features
