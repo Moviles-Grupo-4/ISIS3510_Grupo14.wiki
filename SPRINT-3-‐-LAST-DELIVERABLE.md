@@ -29,6 +29,9 @@
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
 | Chat between users | Enables real-time communication between buyers and sellers | All the Flutter team |
+| Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | Daniel Bolívar |
+| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | Daniel Bolívar |
+| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | Daniel Bolívar |
 
 ---
 
@@ -66,7 +69,7 @@
 | Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
 |------------------|------|------------|------------|----------|--------------|----------------|
 | During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto |
-| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | User academic profile data, academic semester calendar, successful transaction history, product categories, prices, transaction timestamps, and promotion response events.| Join users with semester phases, aggregate historical purchases by academic program, semester phase, product category, and user segment, then score each segment with a purchase-probability model| ranked offer/transaction bars, and a promotional calendar with timing, category, offer, probability, expected transactions, and segment size. | Daniel Bolívar | 
+| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | User academic profile data, academic semester calendar, successful transaction history, product categories, prices, transaction timestamps, and promotion response events.| Join users with semester phases, aggregate historical purchases by academic program, semester phase, product category, and user segment, then score each segment with a purchase-probability model| ranked offer/transaction bars, and a promotional calendar with timing, category, offer, probability, expected transactions, and segment size. | Daniel Bolívar |
 | Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle |
 | Does the “saved items” feature increase the likelihood of completing a purchase within 7 days? | Type 3 | Evaluates effectiveness of saved items feature | Saved items + transactions | Cohort comparison | Conversion chart | Silvana Echeverry |
 | What categories generate the highest number of successful transactions? | Type 4 | Identifies top-performing categories | Transactions + categories | Aggregation by category | Ranked bar chart | Juan David Torres |
@@ -81,50 +84,24 @@
 # 3. Sprint 3 – Technical Strategies
 
 ## Flutter (Alejandra Fruto, Daniel Bolívar, Juan David Torres)
+
 ### Eventual Connectivity
 
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
 |---------|-----------------|--------------|--------------------|---------------|----------------|
 | Offline listing creation and intermittent connectivity | Local drafts, cached listings, no UI blocking | Queue-first + background sync + write-through refresh | Backend as source of truth, retry with stored errors | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_sync_service.dart; lib/features/resources/presentation/resource_editor_page.dart; lib/core/cache/listings_cache_service.dart; lib/app/di.dart | Juan David Torres |
 | Offline / intermittent purchase flow (`request`, `accept`, `cancel`, `mark ready`) | Purchase actions are saved locally, user sees explicit English status messages, purchase lists/details can render from local cached data | Queue-first outbox + reconnect sync + local projection of purchase state + cached fallback reads | Backend remains source of truth; queued actions that fail with business-state errors are marked as `needs attention`; sensitive steps (`show pickup code`, `confirm order`) remain online-only | lib/features/purchases/data/services/purchase_sync_service.dart; lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/models/offline_purchase_models.dart; lib/features/purchases/presentation/purchases_controller.dart; lib/features/purchases/presentation/purchase_detail_page.dart; lib/features/purchases/presentation/purchase_flow_sheet.dart; lib/features/purchases/presentation/purchase_sync_widgets.dart; lib/app/app.dart; lib/app/di.dart | Alejandra Fruto |
+| Offline marketplace browsing and resource details | Recently loaded resource lists, resource details, and authenticated images can be rendered from local snapshots/cache when the backend request fails | Cache-then-network + write-through refresh: successful remote reads and mutations update in-memory, Hive, SQLite/offline-store, and image caches | Backend remains source of truth; cached snapshots are replaced after successful remote calls, while stale in-memory entries expire through the resource snapshot cache TTL | lib/features/resources/data/repositories_impl/resource_repository_impl.dart; lib/core/cache/resource_snapshot_cache_service.dart; lib/features/resources/data/datasources/resources_cache_data_source.dart; lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/cache/authenticated_image_cache_manager.dart; lib/features/resources/presentation/authenticated_network_image.dart | Daniel Bolívar |
 
 ### Eventual Connectivity Showcase
 
 #### Scenario 1: Offline listing creation and intermittent connectivity
-
-In this scenario, the user creates a listing while the app does not have internet access. Instead of blocking the action or forcing the user to retry everything later, the app saves the listing locally and keeps it visible as pending. This allows the user to continue using the app naturally, with the confidence that their work was not lost.
-
-The rationale behind this decision was to reduce frustration in a high-friction flow. Creating a listing requires effort: writing a title, description, price, and often attaching media. Losing that information because of a temporary connectivity issue would create a very poor experience. By saving the listing offline first and syncing it automatically later, the app prioritizes continuity and trust.
-
-In the following image, the app shows the listing as pending and explicitly communicates that it will sync when internet connectivity returns.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dd28ba0b-1a9b-4e70-92ea-f0eaf1faf620" alt="Offline listing pending sync" width="320"/>
-</p>
+ ![Pending post screenshot](https://github.com/user-attachments/assets/dd28ba0b-1a9b-4e70-92ea-f0eaf1faf620) |
 
 #### Scenario 2: Offline / intermittent purchase flow (`request`, `accept`, `cancel`, `mark ready`)
-
-In this scenario, the app supports temporary offline behavior during the purchase and sale flow. If the user loses connectivity, the app still allows them to view saved purchase activity and, for selected actions, save updates locally instead of failing immediately. The user is informed clearly about what is happening, for example whether they are seeing saved data, whether an action is waiting to sync, or whether they need to reconnect to complete a sensitive step.
-
-The rationale here was to balance usability with transactional safety. Some actions such as requesting, accepting, cancelling, or marking a delivery as ready can be safely queued and synchronized later. However, highly sensitive steps such as revealing the pickup verification code or confirming the final order must remain online-only, because those actions depend on the latest backend state and must avoid inconsistencies. This design gives the user flexibility during unstable connectivity without compromising critical transaction integrity.
-
-In the first image below, the app shows an offline view banner, making it clear that the user is currently seeing saved purchase information rather than fresh server data.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1" alt="Offline purchase activity view" width="320"/>
-</p>
-
-In the next image, a sale update is saved locally while offline. The screen and snackbar both explain that the action is waiting to sync and that the buyer will receive the pickup code only after synchronization succeeds.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131" alt="Sale update waiting to sync" width="320"/>
-</p>
-
-Finally, in the last image, once connectivity is restored, the queued update is synchronized automatically and the app confirms this to the user. At that point, the transaction moves forward to the next valid step in the purchase flow.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1" alt="Synced purchase update" width="320"/>
-</p>
+ ![Image 1](https://github.com/user-attachments/assets/65da74af-7cd2-49b7-9e17-b7f2cb1e1cd1)
+ ![Image 2](https://github.com/user-attachments/assets/15fc089d-808e-464d-8b17-df71b7fe5131)
+ ![Image 3](https://github.com/user-attachments/assets/c118f0ad-04fd-4c35-976f-6fc161c400d1)
 
 ---
 
@@ -133,6 +110,7 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
 | Futures + async/await + handlers | Prevent UI blocking and enable background operations | Non-blocking publish flow, background sync, sequential async execution | lib/features/resources/presentation/resource_editor_page.dart; lib/core/offline/offline_listing_sync_service.dart; lib/app/di.dart; lib/app/app.dart | Juan David Torres |
+| Async cache and preference IO | Prevent UI blocking while restoring adaptive brightness settings and reading/writing resource caches during network fallback | Repository methods, cache data sources, and SharedPreferences access use `Future` + `async/await` to coordinate network requests, local reads, and write-through cache updates off the UI flow | lib/core/brightness/adaptive_brightness_local_data_source.dart; lib/core/brightness/adaptive_brightness_controller.dart; lib/features/resources/data/repositories_impl/resource_repository_impl.dart; lib/features/resources/data/datasources/resources_cache_data_source.dart; lib/core/offline/offline_listing_store_io.dart | Daniel Bolívar |
 
 ---
 
@@ -142,6 +120,8 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 |------|----------------|------------------|----------------------|---------------|----------------|
 | LRU (memory) + SQLite (disk) | My Listings data and recent accesses | Custom LRU + SQLite | Invalidate after sync + write-through updates | lib/core/cache/lru_cache.dart; lib/core/cache/listings_cache_service.dart; lib/core/offline/offline_listing_store_io.dart; lib/app/di.dart | Juan David Torres |
 | Persistent local purchase cache | Purchase list snapshots and purchase detail snapshots used when the device is offline or the request cannot reach the backend | Hive `Box<String>` + JSON serialization | Remote reads refresh cache when successful; queued local mutations update cache immediately; synced actions overwrite local projections with backend state | lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/services/purchase_sync_service.dart; lib/core/cache/hive_keys.dart; lib/app/di.dart | Alejandra Fruto |
+| LRU memory + persistent resource snapshots | Resource listing query results and resource detail snapshots | Custom `LRUCache`, Hive resource cache, and SQLite/offline listing store | In-memory entries expire after 10 minutes; successful remote reads and resource mutations refresh both memory and disk snapshots | lib/core/cache/resource_snapshot_cache_service.dart; lib/core/cache/lru_cache.dart; lib/features/resources/data/repositories_impl/resource_repository_impl.dart; lib/features/resources/data/datasources/resources_cache_data_source.dart; lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart | Daniel Bolívar |
+| Authenticated image disk cache | Protected resource images loaded with bearer-token headers | `cached_network_image` + `flutter_cache_manager` through `AuthenticatedImageCacheManager` | Cache manager keeps images for 14 days with a maximum of 250 cached objects; failed loads fall back to the existing image error UI | lib/core/cache/authenticated_image_cache_manager.dart; lib/features/resources/presentation/authenticated_network_image.dart; pubspec.yaml | Daniel Bolívar |
 
 
 ---
@@ -152,6 +132,8 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 |------|----------------|-----|----------------|---------------|----------------|
 | SQLite relational database | Drafts, photos, pickup points, cached listings | Offline support, persistence, performance | Normalized schema, foreign keys, CRUD operations, migrations | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/core/offline/offline_listing_models.dart | Juan David Torres |
 | Hive key-value storage | Cached purchases and pending purchase actions (`request`, `accept`, `cancel`, `mark ready`) | Persist purchase-flow state across app restarts and support eventual connectivity | Serialized JSON payloads stored in a dedicated purchases box; queue records include action type, payload, sync state, attempts, timestamps, and error metadata | lib/features/purchases/data/datasources/purchases_local_data_source.dart; lib/features/purchases/data/models/offline_purchase_models.dart; lib/core/cache/hive_keys.dart; lib/app/di.dart | Alejandra Fruto |
+| SharedPreferences key-value storage | Adaptive brightness enabled/disabled preference | Persist a lightweight user setting across app restarts without requiring Hive initialization | `AdaptiveBrightnessLocalDataSource` reads and writes the `adaptive_brightness_enabled` boolean through SharedPreferences | lib/core/brightness/adaptive_brightness_local_data_source.dart; lib/core/brightness/adaptive_brightness_controller.dart; pubspec.yaml | Daniel Bolívar |
+| SQLite/Hive resource snapshot storage | Cached resource listings by query key and cached resource detail snapshots | Support offline/intermittent browsing and detail screens after data has been loaded once | Offline listing store persists resource snapshots; resources cache data source stores query/detail payloads with dedicated cache keys | lib/core/offline/offline_listing_store.dart; lib/core/offline/offline_listing_store_io.dart; lib/features/resources/data/datasources/resources_cache_data_source.dart; lib/features/resources/data/repositories_impl/resource_repository_impl.dart; lib/core/cache/hive_keys.dart | Daniel Bolívar |
 
 ---
 
@@ -196,4 +178,4 @@ Finally, in the last image, once connectivity is restored, the queued update is 
 <br>
 
 # 4. Ethics Video
-https://youtu.be/6qNnw039cfY 
+https://youtu.be/6qNnw039cfY
