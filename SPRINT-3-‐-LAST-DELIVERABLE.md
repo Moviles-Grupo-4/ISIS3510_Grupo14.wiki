@@ -287,7 +287,7 @@ The details of every item are cached so it can be viewed even if the connection 
 |------|----------------|------------------|----------------------|---------------|----------------|
 | In-memory LRU Cache | Listings (`[Product]`) based on query parameters (search, category, limit, offset) | `NSCache<NSString, NSArray>` | Cache-then-network: returns cached data immediately (if available) and refreshes in background; eviction handled automatically by NSCache under memory pressure | `APIClient.fetchListings()` and cache helpers | Silvana Echeverry |
 | KingFisher Images | All Images in the App | KingFisher | Eviction with LRU or after 7 days. | Present in DinoProductImage.swift and KingFisherImageView.swift | Juan Ríos |
-|  |  |  |  |  | Juan Ríos |
+| LRU Caching | Get API Requests and responses | Custom implementation | Least Recently Used, if cache exceeds 50MB | Present in APIClient.swift | Juan Ríos |
 ---
 
 
