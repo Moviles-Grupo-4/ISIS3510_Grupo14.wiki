@@ -296,8 +296,8 @@ The details of every item are cached so it can be viewed even if the connection 
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
 | Relational Local Database (SQLite) | Listings and Users with a many-to-one relationship (listings → seller), including sync metadata (`cached_at`, `last_synced_at`) | Enable offline access, reduce redundant API calls, improve load performance, and centralize data across Home, Search, and My Listings | Native SQLite3 database with `listings` and `users` tables, foreign key constraints, indexes, TTL (24h), max 200 records, and a `ListingsRepository` implementing a local-first strategy with conditional backend sync | Dinoapp/Persistence/ListingsLocalStore.swift, Dinoapp/Repositories/ListingsRepository.swift | Silvana Echeverry |
-|  |  |  |  |  | Juan Ríos |
-|  |  |  |  |  | Juan Ríos |
+| Relational Local Database (SQLite) | API Frequent Requests | This reduces latency by getting fast responses for frequent queries. | Native SQLite3 database. | Present in SQLiteCacheManager.swift | Juan Ríos |
+| UserDefaults | Whether on-boarding has been done previously. | It helps redirect between login and signup, in-lieu of the user doing it manually. | Native UserDefaults. | Present in AppState.swift | Juan Ríos |
 
 <br>
 <br>
