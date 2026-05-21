@@ -121,10 +121,13 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 ### 3.1 Business Questions from Sprint 2
 
-| Business Question | Type | Rationale | Implemented by |
-|------------------|------|-----------|----------------|
-| BQ1 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
-| BQ2 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
+|------------------|------|-------------|-------------|----------|---------------|----------------|
+| BQ1 |  | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+| BQ2 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+| BQ3 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+
+
 
 ### 3.2 Business Questions from Sprint 3
 
@@ -139,10 +142,12 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 ### 3.3 Business Questions from Sprint 4
 
-| Business Question | Type | Rationale | Implemented by |
-|------------------|------|-----------|----------------|
-| BQ1 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
-| BQ2 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
+|------------------|------|-------------|-------------|----------|---------------|----------------|
+| BQ1 |  | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+| BQ2 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+| BQ3 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
+
 
 ---
 
