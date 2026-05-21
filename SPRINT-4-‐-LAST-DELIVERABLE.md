@@ -1,59 +1,37 @@
 # Sprint 4 Wiki Documentation
 
 ## 1. Value Proposition
+DINO is a trusted, intelligent, and context-aware marketplace designed specifically for the Universidad de los Andes community. Unlike generic platforms such as Facebook Marketplace or WhatsApp groups, DINO combines verified university identities, personalized recommendations, integrated communication, AI-assisted listing creation, and offline resilience to simplify and improve student-to-student transactions.
 
-### 1.1 Proposed Value Proposition
+The platform creates value mainly through five key areas:
 
-Our app provides value by helping users solve a specific problem through an accessible, data-driven, and efficient digital solution. The implemented features allow users to interact with the system in a practical way, while the business questions transform collected data into useful insights for decision-making.
+- **Trust and Safety:**  
+  Verified university accounts, seller ratings, listing-scoped chat, and secure purchase flows reduce uncertainty and improve confidence during transactions.
 
-The value proposition of the app is based on:
+- **Smart and Personalized Experience:**  
+  Features such as AI-generated listing descriptions, smart pricing, nearby listings, weather-aware recommendations, and the “Featured for You” section provide a personalized and efficient marketplace experience.
 
-- The features implemented across Sprint 2, Sprint 3, and Sprint 4.
-- The business questions implemented during the development process.
-- The proposed revenue model.
-- The collected data and how it supports decision-making.
-- The app’s technical strategies, including connectivity, local storage, multi-threading, caching, and performance optimization.
+- **Data-Driven Personalization:**  
+  Through implemented business questions and BigQuery analytics, the app identifies behavioral patterns and academic preferences to recommend more relevant products and improve user engagement.
 
-### 1.2 Justification Based on Implemented Features
+- **Reliability Under Connectivity Problems:**  
+  Offline browsing, cached listings, local-first synchronization, and queued purchase actions allow users to continue interacting with the marketplace even during intermittent connectivity.
 
-| Implemented Feature | How It Supports the Value Proposition |
-|--------------------|----------------------------------------|
-| Feature 1 | Explain how this feature creates value for the users or the business. |
-| Feature 2 | Explain how this feature improves the user experience or solves a relevant problem. |
-| Feature 3 | Explain how this feature supports the main purpose of the app. |
+- **Marketplace Efficiency and Sustainability:**  
+  DINO helps students quickly buy and sell second-hand products, reducing waste, lowering costs, and encouraging the reuse of academic and personal items within the university ecosystem.
 
-### 1.3 Justification Based on Business Questions
+The implemented business questions directly support this value proposition by enabling:
+- Personalized recommendations
+- Behavioral analysis
+- Feature evaluation
+- Purchase prediction
+- Transaction optimization
 
-| Business Question | Value Generated |
-|------------------|----------------|
-| BQ1 | Explain how this question supports analysis, decision-making, or business understanding. |
-| BQ2 | Explain how this question helps transform collected data into useful insights. |
+The proposed revenue model aligns with the value delivered:
+- **Sales commissions** on successful transactions,
+- and **Contextual advertising** targeted to student needs and academic behavior.
 
-### 1.4 Justification Based on the Proposed Revenue Model
-
-The proposed revenue model is based on [insert revenue model]. This model is appropriate because it aligns with the target users, the value provided by the app, and the scalability of the product.
-
-Possible revenue models:
-
-- Freemium model.
-- Subscription model.
-- One-time payment.
-- Advertising-based model.
-- Commission-based model.
-- Business-to-business model.
-
-This revenue model allows the app to generate income while maintaining accessibility and usefulness for its intended users.
-
-### 1.5 Justification Based on Collected Data
-
-The collected data supports the value proposition because it allows the app to answer the implemented Business Questions and generate useful insights.
-
-Include:
-
-- What data is collected.
-- Why this data is useful.
-- How the data is used to answer the Business Questions.
-- How the data improves the product, the user experience, or the business strategy.
+Overall, DINO transforms fragmented and low-trust student exchanges into a secure, personalized, and intelligent marketplace experience tailored specifically to university life.
 
 ---
 
