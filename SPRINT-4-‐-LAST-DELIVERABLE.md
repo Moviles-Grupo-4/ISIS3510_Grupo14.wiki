@@ -1,6 +1,6 @@
 # Sprint 4 Wiki Documentation
 
-## 1. Value Proposition
+# 1. Value Proposition
 DINO is a trusted, intelligent, and context-aware marketplace designed specifically for the Universidad de los Andes community. Unlike generic platforms such as Facebook Marketplace or WhatsApp groups, DINO combines verified university identities, personalized recommendations, integrated communication, AI-assisted listing creation, and offline resilience to simplify and improve student-to-student transactions.
 
 The platform creates value mainly through five key areas:
@@ -35,11 +35,13 @@ Overall, DINO transforms fragmented and low-trust student exchanges into a secur
 
 ---
 
-## 2. Implemented Functionalities and Design Details
+# 2. Implemented Functionalities and Design Details
 
 This section lists all the functionalities implemented in the project, clearly differentiating which features correspond to Sprint 2, Sprint 3, and Sprint 4.
 
-### 2.1 Functionalities Implemented in Sprint 2
+## Flutter (Alejandra Fruto, Daniel Bolívar, Juan David Torres)
+
+### Functionalities Implemented in Sprint 2
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
@@ -59,7 +61,7 @@ This section lists all the functionalities implemented in the project, clearly d
 | Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings| Daniel Bolivar |
 
 
-### 2.2 Functionalities Implemented in Sprint 3
+### Functionalities Implemented in Sprint 3
 
 | Feature | Description | Implemented by |
 |--------|-------------|----------------|
@@ -67,7 +69,7 @@ This section lists all the functionalities implemented in the project, clearly d
 | Feature 2 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
 | Feature 3 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
 
-### 2.3 Functionalities Implemented in Sprint 4
+### Functionalities Implemented in Sprint 4
 
 | Feature | Description | Implemented by |
 |--------|-------------|----------------|
@@ -75,6 +77,42 @@ This section lists all the functionalities implemented in the project, clearly d
 | Feature 2 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
 | Feature 3 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
 
+
+## Swift (Juan Esteban Ríos, José Ovalle, Silvana Echeverry)
+
+### Functionalities Implemented in Sprint 2
+
+| Feature | Description | Implemented by |
+|--------|------------|----------------|
+| Nearby listings | Retrieves and displays listings based on user location | Juan Esteban Ríos |
+| Weather advice | Provides contextual recommendations based on weather conditions | Juan Esteban Ríos |
+| Maps integration | Displays interactive map for selecting pickup points | Juan Esteban Ríos |
+| Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan Esteban Ríos |
+| AI Listing Generator (Smart Feature) | Generates product title, description, and category from an image using AI (Gemini), integrating media upload and inference flow | Silvana Echeverry |
+| Camera Integration (Sensor) | Captures product images using the device camera and integrates them into the listing creation and AI pipeline | Silvana Echeverry |
+| Featured for You (Business Question T2) | Displays personalized listings based on backend analytics (`isFeatured`) in a horizontal carousel | Silvana Echeverry |
+| Chat Authentication (Biometric Gate) | Protects chat access using Face ID or device authentication layered over Firebase authentication | Silvana Echeverry |
+| Adaptive Brightness | Automatically adjusts screen brightness based on ambient lighting conditions | José Ovalle |
+| Log In              | Allows existing users to securely access their accounts using their credentials  | José Ovalle |
+| Related Listings    | Displays similar or relevant listings based on the item currently being viewed   |  José Ovalle |
+| Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings|  José Ovalle |
+
+
+### Functionalities Implemented in Sprint 3
+
+| Feature | Description | Implemented by |
+|--------|-------------|----------------|
+| Feature 1 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
+| Feature 2 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
+| Feature 3 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
+
+### Functionalities Implemented in Sprint 4
+
+| Feature | Description | Implemented by |
+|--------|-------------|----------------|
+| Feature 1 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
+| Feature 2 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
+| Feature 3 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
 ---
 
 ## 3. Business Questions
@@ -90,10 +128,14 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 ### 3.2 Business Questions from Sprint 3
 
-| Business Question | Type | Rationale | Implemented by |
-|------------------|------|-----------|----------------|
-| BQ1 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
-| BQ2 | Descriptive / Predictive / Prescriptive / Diagnostic | Explain why this question is relevant for the app and how it creates value. | Team member name |
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
+|------------------|------|------------|------------|----------|--------------|----------------|
+| During which academic periods do users show increased browsing or purchasing activity? | Type 2 | Identifies peaks in activity aligned with academic periods | Browsing logs + transactions + calendar | Time-based aggregation | Timeline / bar chart | Alejandra Fruto |
+| How can we combine users’ academic semester timeline with their past transaction history to predict high-probability purchasing periods and offer personalized promotional offers? | Type 5 | Increases sales through personalized timing strategies | User academic profile data, academic semester calendar, successful transaction history, product categories, prices, transaction timestamps, and promotion response events.| Join users with semester phases, aggregate historical purchases by academic program, semester phase, product category, and user segment, then score each segment with a purchase-probability model| ranked offer/transaction bars, and a promotional calendar with timing, category, offer, probability, expected transactions, and segment size. | Daniel Bolívar |
+| Which payment methods have low adoption rates (<5%)? | Type 3 | Identifies underused payment methods | Transaction records | Aggregation by method | Pie / bar chart | Jose Ovalle |
+| Does the “saved items” feature increase the likelihood of initiating a purchase request? | Type 3 | Evaluates effectiveness of saved items feature as an intent signal | Saved items + purchase requests | Cohort comparison | Conversion chart | Silvana Echeverry |
+| What categories generate the highest number of successful transactions? | Type 4 | Identifies top-performing categories | Transactions + categories | Aggregation by category | Ranked bar chart | Juan David Torres |
+| What is the lifetime value from repeat buyers? | Type 4 | Measures revenue from repeat users | Transaction history | Aggregation per user | Distribution chart | Juan Esteban Ríos |
 
 ### 3.3 Business Questions from Sprint 4
 
