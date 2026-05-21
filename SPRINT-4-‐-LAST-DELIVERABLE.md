@@ -463,34 +463,81 @@ The profiling data indicates that the pre-optimization implementation has measur
 
 ## Snippets of code 
 
+FILE: CachedAsyncImage.swift (line 23)
+This is the biggest target. ImageCache.image(for:) downloads and decodes full-size images with UIImage(data:) and caches full decoded UIImages, even when the UI only needs card-sized thumbnails.
+<img width="675" height="459" alt="image" src="https://github.com/user-attachments/assets/6a7ad307-a192-4347-b7fb-21924c87a5b2" />
+
+FILE: DinoProductImage.swift (line 11)
+Used in listing/purchase/saved rows. It uses Kingfisher with .cacheOriginalImage() for small thumbnails.
+<img width="527" height="309" alt="image" src="https://github.com/user-attachments/assets/0fcbced3-e795-4afe-9ef8-3156bae0503c" />
+
+FILE: ProfileAvatarView.swift (line 42)
+Same issue for avatars: remote images are cached as originals, while the UI renders tiny circular images.
+<img width="578" height="441" alt="image" src="https://github.com/user-attachments/assets/9f8fe225-7236-4e4e-9179-caeaaae4906f" />
+
+FILE: AddProductViewModel.swift (line 139)
+The add-product flow stores raw image Data plus decoded SwiftUI Images. This should later be split into upload data plus lightweight preview thumbnails.
+<img width="578" height="295" alt="image" src="https://github.com/user-attachments/assets/5721ee53-1ca1-4797-a1f7-f0ebdacf5b7c" />
+
+
 ---
 
 # 11. Design of the Micro-Optimization - Swift
 
 ## Optimization Strategy Selected
 
-Describe the selected micro-optimization strategy.
+The selected micro-optimization strategy focused on **image downsampling and cache normalization** in the most media-intensive components of the SwiftUI marketplace application. The optimization targets the image rendering pipeline used in product cards, profile avatars, cached remote images, and add-product photo previews.
 
-Possible examples:
+The strategy consists of:
 
-- Reducing unnecessary widget rebuilds.
-- Using `const` widgets.
-- Moving expensive computations outside the build method.
-- Implementing lazy loading.
-- Optimizing list rendering.
-- Caching repeated results.
-- Reducing unnecessary API calls.
-- Optimizing image loading.
-- Using asynchronous processing.
-- Improving state management.
+- Optimizing image loading by decoding images at the target UI size instead of full resolution.
+- Reducing unnecessary memory retention caused by oversized `UIImage` objects.
+- Normalizing cache behavior so thumbnail-sized UI components do not store original-size images unnecessarily.
+- Generating lightweight preview thumbnails in the add-product flow while preserving original upload data separately.
+- Reducing image decoding pressure during scrolling and rendering-heavy interactions.
+- Using asynchronous image processing where appropriate to reduce main-thread workload.
+- Minimizing duplicated image representations inside the add-product workflow.
+
+The optimization was implemented primarily in:
+
+- `CachedAsyncImage.swift`
+- `DinoProductImage.swift`
+- `ProfileAvatarView.swift`
+- `AddProductViewModel.swift`
+
+These components were identified during profiling as the highest-impact candidates because they are repeatedly used in image-heavy marketplace flows such as product grids, saved items, avatars, listing creation, and product detail rendering.
 
 ## Justification of the Strategy
 
-Explain why this optimization was selected and how it addresses the identified problem.
+This optimization strategy was selected because the profiling analysis revealed that the application suffered from significant memory pressure and CPU spikes during media-heavy interactions.
 
-Example:
+The profiling results showed:
 
-This strategy was selected because the profiling results showed that the main issue was related to unnecessary rebuilds and repeated calculations. By reducing these operations, the app can render the screen more efficiently and improve the user experience.
+- RSS memory peaks of approximately **1.2 GB**
+- CPU spikes reaching **154%**
+- Increased rendering pressure during scrolling and image rendering
+- Performance degradation in marketplace listing creation and product detail flows
+
+The audit of the SwiftUI codebase identified that several components were decoding and caching full-resolution images even when the UI only displayed small thumbnails or avatars. This behavior produced unnecessary memory allocation, large decoded image surfaces, and repeated image decoding operations during scrolling and rendering.
+
+For example:
+
+- `CachedAsyncImage.swift` cached full decoded `UIImage` objects without target-size downsampling.
+- `DinoProductImage.swift` used Kingfisher’s `.cacheOriginalImage()` for small product thumbnails.
+- `ProfileAvatarView.swift` stored full-size remote avatars for tiny circular views.
+- `AddProductViewModel.swift` retained both raw image `Data` and decoded SwiftUI `Image` representations simultaneously.
+
+These patterns directly explain the high RSS memory usage and bursty CPU activity observed in the profiling graphs.
+
+By introducing image downsampling, lightweight preview generation, and normalized cache sizing policies, the application can:
+
+- reduce decoded image memory residency,
+- lower image decode CPU cost,
+- decrease rendering pressure during scrolling,
+- improve interaction smoothness,
+- and reduce memory spikes in image-heavy screens.
+
+This strategy was prioritized because it directly targets the clearest real bottlenecks discovered during profiling and is expected to produce measurable improvements in the post-optimization profiling graphs without requiring major architectural changes.
 
 ---
 
@@ -498,28 +545,156 @@ This strategy was selected because the profiling results showed that the main is
 
 ## Code Changes Implemented
 
-Explain the changes made in the code.
+The implemented micro-optimization focused on **image downsampling and cache normalization** in the most media-intensive areas of the SwiftUI marketplace application.
 
-Example:
+The main objective was to reduce:
 
-The optimization consisted of [describe the code change]. This reduced the amount of work performed during rendering and improved the efficiency of the selected feature.
+- RSS memory usage,
+
+- CPU spikes during image rendering,
+
+- oversized decoded image memory,
+
+- and rendering pressure during scrolling and media-heavy interactions.
+
+The optimization was implemented incrementally without changing the overall caching architecture or modifying the visual behavior of the application.
+
+### `CachedAsyncImage.swift`
+
+The optimization consisted of adding **scale-aware target-size image downsampling** before images are stored in memory cache.
+
+Previously, images were decoded as full-resolution `UIImage`s using APIs such as `UIImage(data:)` and `UIImage(contentsOfFile:)`, even when the UI only displayed small thumbnails.
+
+Now, the image pipeline uses `CGImageSource` to generate a decoded thumbnail that matches the actual UI size and display scale before caching.
+
+This preserves:
+
+- disk cache behavior,
+
+- image loading behavior,
+
+- existing cache architecture,
+
+- and UI rendering behavior.
+
+At the same time, it significantly reduces oversized decoded image memory residency.
+
+
+### `DinoProductImage.swift`
+
+The optimization consisted of replacing Kingfisher’s original-image caching behavior for small product thumbnails.
+
+Previously, the implementation used:
+
+```swift
+
+.cacheOriginalImage()
+
+```
+
+This caused full-resolution images to remain cached even though the UI only displayed small `56–72pt` thumbnails.
+
+The optimized version now uses:
+
+- Kingfisher downsampling,
+
+- target-size thumbnail decoding,
+
+- and scale-aware rendering.
+
+This preserves the same UI appearance while reducing memory pressure and image decoding cost during scrolling.
+
+
+### `ProfileAvatarView.swift`
+
+The optimization consisted of applying avatar-size image downsampling to remote profile images.
+
+Previously, remote avatars were cached as original-size images even though the UI rendered very small circular avatar views.
+
+The new implementation downscales the image before rendering while preserving:
+
+- avatar loading behavior,
+
+- retry behavior,
+
+- placeholders,
+
+- animations,
+
+- and circular rendering.
+
+This reduces unnecessary memory retention and lowers rendering cost for profile-related screens.
+
+### `AddProductViewModel.swift`
+
+The optimization consisted of separating **upload image data** from **preview image rendering**.
+
+Previously, the add-product flow retained:
+
+- raw image `Data`,
+
+- decoded `UIImage`s,
+
+- and SwiftUI `Image` representations simultaneously.
+
+This created duplicated image memory surfaces during product creation.
+
+The optimized implementation now:
+
+- preserves original image data for uploads,
+
+- but generates lightweight downsampled preview thumbnails for the UI.
+
+This significantly reduces memory usage during:
+
+- image selection,
+
+- preview rendering,
+
+- and add-product interactions.
 
 ## Code After Optimization
 
-Add the relevant code snippet after the optimization.
-
-```dart
-// Insert the code after optimization here
-```
+FILE: CachedAsyncImage.swift (line 24): added scale-aware CGImageSource downsampling before memory caching, while keeping the disk cache behavior.
+<img width="662" height="297" alt="image" src="https://github.com/user-attachments/assets/c8247565-b881-4aab-b5ad-75c9ebc4f888" />
+FILE: DinoProductImage.swift (line 20): replaced original-image caching with Kingfisher downsampling for thumbnail rows.
+<img width="635" height="343" alt="image" src="https://github.com/user-attachments/assets/92a06afe-ebf2-421c-9da5-35b622121ab2" />
+FILE: ProfileAvatarView.swift (line 56): added Kingfisher avatar-size downsampling and removed original avatar caching.
+<img width="535" height="333" alt="image" src="https://github.com/user-attachments/assets/c430722d-6f43-48b0-b5fc-a06cc86ecb78" />
+FILE: AddProductViewModel.swift (line 141): kept upload data separate, but now stores lightweight preview thumbnails instead of full decoded preview images
+<img width="669" height="309" alt="image" src="https://github.com/user-attachments/assets/88646c83-e400-476e-80a4-5b6bd818fea8" />
 
 ## Explanation of the Implementation
 
-Explain how the new code improves performance.
+## Explanation of the Implementation
 
-Example:
+The optimized implementation improves performance by avoiding full-resolution image decoding when the UI only requires small thumbnails or avatar-sized images.
 
-The optimized version avoids repeated execution of expensive operations and reduces unnecessary UI updates. As a result, the component performs fewer computations and the app becomes more responsive.
+In `CachedAsyncImage.swift`, images are now decoded at the target display size before being inserted into memory cache. This reduces decoded pixel memory usage, which is critical because decoded `UIImage`s consume significantly more memory than compressed JPEG or PNG files.
 
+In `DinoProductImage.swift` and `ProfileAvatarView.swift`, Kingfisher now performs image downsampling before rendering instead of caching original-size images for small UI components. This lowers image decoding cost and reduces memory pressure during scrolling and avatar rendering.
+
+In `AddProductViewModel.swift`, the application no longer keeps large decoded preview images in memory unnecessarily. The upload flow still preserves the original image data for publishing, but the UI now uses lightweight preview thumbnails instead of full decoded images.
+
+Overall, the implementation reduces:
+
+- oversized decoded image memory,
+
+- duplicated image representations,
+
+- CPU spikes caused by image decoding,
+
+- rendering pressure during scrolling,
+
+- and RSS memory usage during image-heavy flows.
+
+This directly addresses the profiling evidence collected before optimization, where:
+
+- RSS memory reached approximately **1.2 GB**,
+
+- CPU spikes reached **154%**,
+
+- and image-heavy screens produced significant rendering pressure during scrolling and product creation flows.
 ---
 
 # 13. Performance Evaluation After Micro-Optimization - Swift
