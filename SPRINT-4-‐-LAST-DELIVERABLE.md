@@ -157,7 +157,7 @@ This section explains the main technical strategies used in the app, including c
 
 ## Flutter (Alejandra Fruto, Daniel Bolívar, Juan David Torres)
 
-## Eventual Connectivity Strategies
+### Eventual Connectivity Strategies
 
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
 |---------|-----------------|--------------|--------------------|---------------|----------------|
@@ -166,21 +166,21 @@ This section explains the main technical strategies used in the app, including c
 ### Eventual Connectivity Showcase
 
 
-## Local Storage Strategies
+### Local Storage Strategies
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
 |||||||
 
 
 
-## Multi-threading /Concurrency Strategies
+### Multi-threading /Concurrency Strategies
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
 ||||||
 
 
 
-## Caching Strategies
+### Caching Strategies
 
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
@@ -191,7 +191,7 @@ This section explains the main technical strategies used in the app, including c
 
 ## Swift (Juan Esteban Ríos, José Ovalle, Silvana Echeverry)
 
-## Eventual Connectivity Strategies
+### Eventual Connectivity Strategies
 
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
 |---------|-----------------|--------------|--------------------|---------------|----------------|
@@ -200,21 +200,21 @@ This section explains the main technical strategies used in the app, including c
 ### Eventual Connectivity Showcase
 
 
-## Local Storage Strategies
+### Local Storage Strategies
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
 |||||||
 
 
 
-## Multi-threading /Concurrency Strategies
+### Multi-threading /Concurrency Strategies
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
 ||||||
 
 
 
-## Caching Strategies
+### Caching Strategies
 
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
@@ -279,7 +279,7 @@ The profiling results showed that the component was rebuilding more times than n
 
 ---
 
-# 6. Design of the Micro-Optimization
+# 6. Design of the Micro-Optimization - Flutter
 
 ## Optimization Strategy Selected
 
@@ -308,7 +308,7 @@ This strategy was selected because the profiling results showed that the main is
 
 ---
 
-# 7. Implementation of the Micro-Optimization
+# 7. Implementation of the Micro-Optimization - Flutter
 
 ## Code Changes Implemented
 
@@ -336,7 +336,7 @@ The optimized version avoids repeated execution of expensive operations and redu
 
 ---
 
-# 8. Performance Evaluation After Micro-Optimization
+# 8. Performance Evaluation After Micro-Optimization - Flutter
 
 ## Profiling Results After Optimization
 
@@ -368,7 +368,7 @@ After implementing the micro-optimization, the profiling results showed a reduct
 
 ---
 
-# 9. Final Justification of the Micro-Optimization
+# 9. Final Justification of the Micro-Optimization - Flutter
 
 Explain why the implemented optimization is valuable for the app.
 
@@ -382,6 +382,9 @@ Include:
 Example:
 
 The implemented micro-optimization improved the app by reducing unnecessary processing and making the selected feature more efficient. The profiling comparison before and after the optimization provides evidence that the app now performs better in terms of [insert metric]. This contributes to a smoother user experience and supports the scalability of the application.
+
+
+***
 
 
 
@@ -441,7 +444,7 @@ The profiling results showed that the component was rebuilding more times than n
 
 ---
 
-# 11. Design of the Micro-Optimization
+# 11. Design of the Micro-Optimization - Swift
 
 ## Optimization Strategy Selected
 
@@ -470,7 +473,7 @@ This strategy was selected because the profiling results showed that the main is
 
 ---
 
-# 12. Implementation of the Micro-Optimization
+# 12. Implementation of the Micro-Optimization - Swift
 
 ## Code Changes Implemented
 
@@ -498,7 +501,7 @@ The optimized version avoids repeated execution of expensive operations and redu
 
 ---
 
-# 13. Performance Evaluation After Micro-Optimization
+# 13. Performance Evaluation After Micro-Optimization - Swift
 
 ## Profiling Results After Optimization
 
@@ -530,7 +533,7 @@ After implementing the micro-optimization, the profiling results showed a reduct
 
 ---
 
-# 14. Final Justification of the Micro-Optimization
+# 14. Final Justification of the Micro-Optimization - Swift
 
 Explain why the implemented optimization is valuable for the app.
 
