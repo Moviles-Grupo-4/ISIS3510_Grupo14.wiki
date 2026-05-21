@@ -405,56 +405,73 @@ The implemented micro-optimization improved the app by reducing unnecessary proc
 
 ## Feature or Component Analyzed
 
-Describe the feature, screen, or component selected for optimization.
+The analyzed feature is a marketplace listing creation flow and product detail rendering flow in a SwiftUI marketplace application. This flow allows users to create product listings, attach or preview media, enter product metadata, and render product details for review or browsing.
 
-Example:
+This feature was selected because marketplace listing and detail screens commonly combine image-heavy UI, dynamic form state, asynchronous data loading, and scrollable product previews. These characteristics make the flow sensitive to excessive UI rendering, expensive image loading, unnecessary recompositions or view rebuilds, memory pressure, main-thread blocking, expensive scrolling, network latency, and large media handling.
 
-The selected component for optimization was [insert component or screen], because it presented performance issues such as unnecessary rebuilds, high rendering time, memory usage, slow loading, or inefficient data processing.
+Visible performance issues before micro-optimization may include delayed response during listing creation, temporary stalls while product images load, increased memory usage during media preview, and uneven scrolling when product detail cards are rendered repeatedly. The suspected causes are synchronous image decoding, repeated computed filtering or sorting inside SwiftUI body updates, missing lazy containers, insufficient caching, and work being performed on the main thread.
 
 ## Profiling Tool Used
 
-Specify the profiling tool used to evaluate the app before the optimization.
+Profiling was performed using Xcode Instruments, SwiftUI rendering analysis, Time Profiler, Allocations, Core Animation, and GPU Rendering analysis.
 
-Example:
-
-The profiling analysis was performed using [Flutter DevTools / Android Studio Profiler / Chrome DevTools / Xcode Instruments / other tool].
-
+Xcode Instruments provides the profiling environment used to collect runtime samples and inspect application behavior under realistic interaction. SwiftUI rendering analysis evaluates view invalidation, body recomputation, and rendering frequency. Time Profiler identifies CPU-heavy call paths and helps determine whether expensive work is occurring on the main thread. Allocations measures object creation, memory growth, and resident memory pressure. Core Animation evaluates frame delivery, visual smoothness, and dropped or delayed frames. GPU Rendering analysis helps identify compositing cost, overdraw, and graphics pipeline pressure.
 ## Initial Profiling Results
 
-Add screenshots, tables, or exported results from the profiling tool before implementing the optimization.
 
-| Metric | Result Before Optimization | Observation |
-|--------|----------------------------|-------------|
-| CPU usage | Insert result | Explain the behavior observed. |
-| Memory usage | Insert result | Explain the behavior observed. |
-| Rendering time | Insert result | Explain the behavior observed. |
-| Frame rate / Jank | Insert result | Explain the behavior observed. |
-| Network requests | Insert result | Explain the behavior observed. |
+| Metric                      | Result Before Optimization                                         | Observation                                                                                                          |
+| --------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| CPU Percent (`cpu_percent`) | mean 18.77%, median 9.20%, p95 72.50%, max 154.0%                  | CPU exceeds one full core, indicating bursty compute work and likely expensive UI recomposition or image processing. |
+| RSS KB (`rss_kb`)           | mean 894.8 MB, median 953.8 MB, p95 1,042.3 MB, max 1,206.8 MB     | Resident memory exceeds 1 GB, suggesting image/media pressure or inefficient caching.                                |
+| VSZ KB (`vsz_kb`)           | mean 401,572 MB, median 401,694 MB, p95 401,696 MB, max 401,698 MB | Virtual memory remains very large; this is less direct than RSS but useful for spotting address-space growth.        |
+| Threads (`threads`)         | mean 6.85, median 6.00, p95 12.00, max 12.00                       | Thread count spikes suggest background work expansion and possible contention during loading.                        |
+
 
 ## Evidence Before Optimization
+### Profiling Graph Explanations
 
-Add screenshots or links to the profiling evidence.
+| Name of Graph | Use | Explanation / Analysis of Graph |
+| --- | --- | --- |
+| CPU Percent Timeline | Shows CPU usage over the sampled profiling period. | This graph identifies when the app performed the most processor-intensive work. In this run, CPU usage contains sharp spikes, including a maximum of 154.0%, which suggests bursty computation, expensive SwiftUI recomposition, synchronous image work, or other processing that may affect responsiveness during listing creation and product detail rendering. |
+| CPU Percent Distribution | Shows how CPU samples are distributed across low, medium, and high usage ranges. | The distribution helps determine whether CPU pressure is constant or spike-based. Most samples are lower than the maximum, meaning the performance issue is likely caused by short bursts of expensive work rather than continuous CPU saturation. |
+| RSS KB Timeline | Shows resident memory usage over time, converted from KB to MB in the generated report. | RSS represents physical memory actively used by the process. The timeline shows memory rising and remaining high, with a peak of approximately 1,206.8 MB. This supports the hypothesis that large image handling, repeated decoding, or inefficient caching is creating memory pressure. |
+| RSS KB Distribution | Shows the spread of resident memory usage samples. | The distribution reveals that many samples sit near a high memory range rather than only one isolated spike. This indicates sustained memory pressure during the profiled interaction, which is important for a media-heavy marketplace flow. |
+| VSZ KB Timeline | Shows virtual memory size over the sampled profiling period, converted from KB to MB in the generated report. | VSZ is not the same as physical memory, but it shows the amount of virtual address space reserved by the process. The graph remains very large and relatively stable, which suggests the process maintained a large virtual memory footprint throughout the run. |
+| VSZ KB Distribution | Shows how virtual memory values are distributed across all samples. | The narrow distribution indicates that virtual memory did not fluctuate as dramatically as CPU or RSS. This makes RSS more useful for diagnosing real memory pressure, while VSZ is useful as supporting context. |
+| Threads Timeline | Shows the number of active process threads over time. | Thread count increases up to 12 during the profiling session. These jumps suggest bursts of asynchronous work, system worker activity, image loading, or background tasks. If these tasks synchronize with the main actor, they can still contribute to UI stalls. |
+| Threads Distribution | Shows how frequently different thread counts occurred. | The distribution helps distinguish the normal thread baseline from higher thread-count events. The presence of higher thread counts indicates that the app periodically expands its work during the profiled flow. |
+| Top Spikes and Outliers | Highlights the strongest metric spikes across the profiling session. | This graph helps focus attention on the most abnormal samples. In this dataset, the most important outliers are CPU spikes, RSS memory peaks, and thread-count jumps, which are the strongest evidence of pre-optimization bottlenecks. |
+| Normalized Timeline Analysis | Plots all detected metrics on a normalized 0-1 scale for comparison. | Because CPU, memory, and thread counts use different units, normalization allows their timing patterns to be compared on the same chart. This helps determine whether CPU spikes, memory growth, and thread increases happen during the same interaction window. |
 
-```text
-Insert screenshots, links, or profiling results here.
 
 
-## Code Before Optimization
-
-Add the relevant code snippet before the optimization.
-
-```dart
-// Insert the code before optimization here
-```
+### Evidence of Graphs 
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/6ea11f2a-6aae-4197-bccb-68a8c9e04a9a" />
+<img width="1962" height="1025" alt="image" src="https://github.com/user-attachments/assets/60d0dd21-6f7c-4360-b35e-dfac61d3c142" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/270bd6fd-f250-4c8e-adbe-deaedd86f1ab" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/109fc6af-e75b-47c1-aeb0-beb1b2b92bbb" />
+<img width="2145" height="1061" alt="image" src="https://github.com/user-attachments/assets/8b012621-c6e2-4fe3-b26a-d054a9c9f917" />
+<img width="2143" height="1205" alt="image" src="https://github.com/user-attachments/assets/08890787-4bf0-43d9-a37a-129548105f17" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/91929cc3-ce67-4ee3-8ee5-596fe80c07d6" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/0d6dae4f-e310-4440-9704-7c28d7df716b" />
 
 ## Problem Identified
 
-Explain the performance problem identified through profiling.
+The profiling data indicates that the pre-optimization implementation has measurable resource pressure during the listing creation and product detail rendering flow.
 
-Example:
+The strongest CPU sample reached 154.0%, while the p95 value was 72.50%. This supports the hypothesis that the UI is performing expensive work during interaction, such as recomputing filtered lists, decoding images, or rebuilding large SwiftUI subtrees.
 
-The profiling results showed that the component was rebuilding more times than necessary, which increased rendering time and affected the smoothness of the user interface. This behavior was caused by [explain the cause].
+Resident memory peaked at 1,206.8 MB with a mean of 894.8 MB. For a marketplace flow that handles media-rich product listings, this pattern is consistent with large image loading, repeated decoding, and insufficient cache boundaries.
 
+Thread usage rose to 12.00, which suggests bursts of asynchronous work or system-created worker activity. If this work coordinates with the main actor, it can still produce visible stalls.
+
+The CSV does not contain direct FPS, jank, or frame-duration columns, so rendering smoothness is inferred from CPU, memory, and thread behavior rather than measured directly. Future exports should include Core Animation FPS, frame duration, and hitch data.
+
+Together, these measurements validate the need to reduce synchronous media work, limit repeated recomputation, and keep expensive operations off the main thread.
+
+Probable root causes include excessive rendering, unnecessary state-driven updates, expensive image decoding, blocking tasks on the main thread, poor scrolling performance from non-lazy containers, memory allocation spikes, and possible GPU overdraw in media-heavy product detail views. The profiling evidence supports these conclusions because the resource spikes occur during the same flow where image loading, product list rendering, and product detail preview composition are expected to be active.
 ---
 
 # 11. Design of the Micro-Optimization - Swift
