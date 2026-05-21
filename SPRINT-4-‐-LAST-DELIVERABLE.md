@@ -42,10 +42,22 @@ This section lists all the functionalities implemented in the project, clearly d
 ### 2.1 Functionalities Implemented in Sprint 2
 
 | Feature | Description | Implemented by |
-|--------|-------------|----------------|
-| Feature 1 | Describe the functionality implemented in Sprint 2. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 2 | Describe the functionality implemented in Sprint 2. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 3 | Describe the functionality implemented in Sprint 2. Include relevant design details, UI decisions, or user flow information. | Team member name |
+|--------|------------|----------------|
+| Nearby listings | Retrieves and displays listings based on user location | Juan David Torres |
+| Weather advice | Provides contextual recommendations based on weather conditions | Juan David Torres |
+| Forgot password | Allows users to reset password via backend flow | Juan David Torres |
+| Maps integration | Displays interactive map for selecting pickup points | Juan David Torres |
+| Voice messages (chat) | Enables recording, sending, and playing audio messages | Juan David Torres |
+| Camara (create listing) | Enables users to capture photos or videos when creating a listing | Alejandra Fruto |
+| Register | Allows users to create an account and access platform features  | Alejandra Fruto |
+| Describe the listing with AI | Generates listing descriptions automatically using AI based on the image uploaded | Alejandra Fruto |
+| Email notifications | Send emails updates through the purchase process | Alejandra Fruto |
+| Featured for you section | Displays personalized listings based on the user's academic program (Question type 2) | Alejandra Fruto |
+| Adaptive Brightness | Automatically adjusts screen brightness based on ambient lighting conditions | Daniel Bolivar |
+| Log In              | Allows existing users to access their accounts using their credentials securely | Daniel Bolivar |
+| Related Listings    | Displays similar or relevant listings based on the item currently being viewed   | Daniel Bolivar |
+| Smart Pricing       | Suggests optimal listing prices based on market trends, demand, and similar listings| Daniel Bolivar |
+
 
 ### 2.2 Functionalities Implemented in Sprint 3
 
