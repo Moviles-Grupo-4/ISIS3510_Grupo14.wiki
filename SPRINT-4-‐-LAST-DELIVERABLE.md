@@ -33,8 +33,8 @@ The proposed revenue model aligns with the value delivered:
 
 Overall, DINO transforms fragmented and low-trust student exchanges into a secure, personalized, and intelligent marketplace experience tailored specifically to university life.
 
-<br>
 ---
+<br>
 <br>
 
 # 2. Implemented Functionalities and Design Details
@@ -118,8 +118,8 @@ This section lists all the functionalities implemented in the project, clearly d
 | Feature 2 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
 | Feature 3 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
 
-<br>
 ---
+<br>
 <br>
 
 # 3. Business Questions
@@ -156,8 +156,8 @@ This section describes the Business Questions implemented in each sprint. Each B
 | BQ3 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
 
 
-<br>
 ---
+<br>
 <br>
 
 # 4. Technical Strategies
@@ -232,8 +232,8 @@ This section explains the main technical strategies used in the app, including c
 |||||||
 
 
-<br>
 ---
+<br>
 <br>
 
 # 5. Performance Evaluation Before Micro-Optimization - Flutter
@@ -397,8 +397,8 @@ Example:
 The implemented micro-optimization improved the app by reducing unnecessary processing and making the selected feature more efficient. The profiling comparison before and after the optimization provides evidence that the app now performs better in terms of [insert metric]. This contributes to a smoother user experience and supports the scalability of the application.
 
 
-<br>
 ---
+<br>
 <br>
 
 # 10. Performance Evaluation Before Micro-Optimization - Swift
