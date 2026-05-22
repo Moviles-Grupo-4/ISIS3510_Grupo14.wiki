@@ -105,22 +105,22 @@ This section lists all the functionalities implemented in the project, clearly d
 ### Functionalities Implemented in Sprint 3
 
 | Feature | Description | Implemented by |
-|--------|-------------|----------------|
-| Feature 1 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 2 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 3 | Describe the functionality implemented in Sprint 3. Include relevant design details, UI decisions, or user flow information. | Team member name |
+|--------|------------|----------------|
+| Saved Items (Wishlist) | Implemented a complete end-to-end Saved Items feature that allows users to favorite/unfavorite listings from both product detail and listing cards. The feature follows a local-first architecture on the frontend (SQLite + repository pattern with optimistic updates) and is fully integrated with the backend through new `/me/saved-items` endpoints. The backend persists a user-to-listing relationship, enforces idempotency, and emits analytics events (`listing_favorited`, `listing_unfavorited`) to BigQuery. Additionally, the feature was designed to support behavioral analysis by enabling tracking of post-save purchase conversions within a 7-day window. | Silvana Echeverry |
+| Buyer–Seller Chat | Implemented a full listing-scoped chat feature that lets a buyer message the seller about a specific listing with a "Chat" icon button on the listing detail screen, and lets sellers reply from within an existing thread accessible via the dedicated Chat tab. Conversations are uniquely keyed by the `(buyer_id, seller_id, listing_id)` tuple with idempotent find-or-create on start, message pagination via cursor (`before=<msg_id>`), per-user unread counts, mark-as-read with `read_at` timestamping, and access enforced to participants only. The frontend follows MVVM with `@Observable` view models and adds a `ConversationsListScreen` (with unread badges, listing context, and pull-to-refresh) plus a `ChatThreadScreen` (composer, polling-based refresh every 5 s, locale-aware time labels, and read receipts). The backend exposes 6 REST endpoints under `/conversations` backed by a new `ChatService` mirroring the existing purchase service pattern, with chat persistence implemented in both the in-memory store and the SQL (PostgreSQL via SQLAlchemy) store using two new tables — `conversations` (indexed on `listing_id`, `buyer_id`, `seller_id`) and `messages` (indexed on `conversation_id` and `created_at`). Each new message also creates an in-app `message_received` notification with a deeplink to the conversation, reusing the existing notification infrastructure, and the entire surface is gated behind the standard authenticated user session. The backend is covered by 8 pytest cases (idempotent start, seller-cannot-start guard, two-way messaging with unread counts, mark-read, paginated history with cursor, non-participant access denial, and notification creation) — all passing alongside the existing 27-test suite. | Jose Ovalle |
+---
 
 ### Functionalities Implemented in Sprint 4
 
 | Feature | Description | Implemented by |
-|--------|-------------|----------------|
-| Feature 1 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 2 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 3 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
-
+|--------|------------|----------------|
+| **Profile Avatar Upload & Caching** | Allows users to upload and update a personal profile picture. Profile images are asynchronously downloaded and cached locally using KingFisher memory and disk caching, reducing repeated network requests and improving loading performance across the app. | Silvana Echeverry |
+| **Personal Analytics Dashboard** | Implemented a personalized analytics dashboard inside the Profile section that provides users with historical insights about their marketplace activity, listings, and interactions. The feature uses advanced multithreading with nested IO coroutines for parallel data retrieval, along with NSCache/LRU caching and eventual connectivity strategies to support offline-first behavior, progressive loading, stale-while-revalidate updates, and optimized rendering performance. | Silvana Echeverry |
+| **User Profile Screen** | Implemented a complete public user profile screen that allows users to view seller information, marketplace statistics, ratings, and active listings. The feature uses a local relational database for offline persistence and fast profile restoration, improving navigation performance and reducing repeated backend fetches. | Silvana Echeverry |
+| **Recently Viewed Listings** | Tracks and stores recently viewed marketplace listings locally, allowing users to quickly revisit products they explored previously. The feature asynchronously persists listing metadata using lightweight local key-value storage while the UI updates on the main thread, preventing interface blocking during navigation and state restoration. | Silvana Echeverry |
+| **Pending Offline Media File Store** | Implements a persistent local media storage system for offline listing creation and deferred uploads. Images and media files are physically stored on disk using FileManager, allowing the app to preserve pending uploads across app restarts and unstable connectivity conditions. The feature supports retry flows, offline persistence, and asynchronous media restoration during synchronization. | Silvana Echeverry |
 ---
-<br>
-<br>
+
 
 # 3. Business Questions
 
@@ -149,12 +149,13 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 ## Business Questions from Sprint 4
 
-| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
-|------------------|------|-------------|-------------|----------|---------------|----------------|
-| Which product categories should be recommended to students from each academic program based on purchase behavior and engagement signals? | Type 5 | The purpose is to personalize marketplace recommendations by identifying category affinity per academic program, using confirmed purchases plus earlier intent signals. | BigQuery `dino_analytics.events` table. Uses collected app events such as `purchase_completed`, `purchase_requested`, `purchase_cancelled`, `listing_viewed`, `item_saved`, `listing_favorited`, chat events, `purchase_method_selected`, listing creation/publishing events, academic program, category, listing ID, conversation ID, session duration, and price when available. | Normalize event fields, resolve category from direct event data, listing IDs, and conversation-linked listings, remove Unknown programs/categories, deduplicate purchase events, aggregate purchase and engagement signals by academic program and category, calculate a weighted `recommendation_score`, calculate confidence share within each program, rank categories, and assign recommendation tiers. Higher score means stronger recommendation. | A page in the dashboard for Q12 with KPI cards, bar chart for top recommendation score by program, bar chart for recommendation confidence by program, and a detailed table showing program, rank, category, score, confidence, purchases, requests, views, saves, chats, and tier. | Daniel Bolivar |
-| BQ2 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
-| BQ3 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
-
+|| Business Question || Type || Description || Data Source || Pipeline || Visualization || Implemented by ||
+| Which product categories should be recommended to students from each academic program based on purchase behavior and engagement signals? | Type 5 | Helps personalize recommendations based on academic program and purchase behavior. | Marketplace analytics events, purchases, saved items, user academic program data | BigQuery analytics pipeline with aggregation and recommendation scoring | Recommendation dashboard with category ranking by academic program | Daniel Bolivar |
+| Do users who receive personalized notifications open listings more frequently? | Type 2 | Measures whether personalized notifications improve engagement with marketplace products. | Notification events, listing open events, user interaction analytics | Event-driven analytics pipeline with engagement correlation analysis | Engagement comparison charts before and after notifications | Juan Esteban Rios |
+| Which smart pricing suggestions are accepted the most by users? | Type 3 | Helps evaluate whether the Smart Pricing feature is useful and improves listing creation. | Smart pricing suggestion events, listing creation flows, accepted pricing data | Pricing analytics pipeline with acceptance-rate aggregation | Acceptance rate dashboard and pricing recommendation metrics | José Ovalle |
+| What percentage of listings created with AI are successfully published? | Type 3 | Measures whether the AI Listing Generator reduces abandonment during listing creation. | AI-generated listing events, draft listings, published listing events | Funnel analytics pipeline tracking listing completion stages | Funnel conversion visualization for AI-generated listings | Alejandra Fruto |
+| Which categories receive the highest number of saved items? | Type 4 | Helps identify products with high purchase interest and potential demand. | Saved items events, listing categories, user interaction analytics | Aggregation pipeline using saved-item engagement metrics | Category popularity charts based on saved-item counts | Silvana Echeverry |
+| Which listings generate the highest number of chat conversations? | Type 4 | Helps identify products that create the most buyer engagement and interaction. | Chat conversation events, listing interaction analytics | Messaging analytics pipeline with listing engagement aggregation | Top-engagement listings dashboard with conversation metrics | Juan David Torres |
 
 ---
 <br>
@@ -205,32 +206,60 @@ This section explains the main technical strategies used in the app, including c
 ### Eventual Connectivity Strategies
 
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
-|---------|-----------------|--------------|--------------------|---------------|----------------|
-|||||||
+|--------|-----------------|--------------|--------------------|---------------|----------------|
+| **Profile Avatar Upload & Caching** | Allows users to continue viewing and updating their profile avatar while offline using locally cached and persisted images. Pending avatar changes remain visible after app restarts. | Uses deferred synchronization with background retry queues and automatic upload restoration once connectivity is recovered. | Avatar revision protection ensures newer avatar updates always replace stale pending uploads and prevents outdated overwrites. | `ProfileAvatarView.swift`, `AvatarImageProcessor.swift`, `ProfileRepository.swift` | Silvana Echeverry |
+| **Personal Analytics Dashboard** | Displays previously cached analytics metrics and historical dashboard data when the device is offline, avoiding empty loading states. | Uses stale-while-revalidate behavior with background refresh tasks and nested IO coroutines for progressive synchronization when connectivity returns. | Cached analytics snapshots are replaced only when newer server responses are successfully retrieved. | `DashboardRepository.swift`, `AnalyticsDashboardViewModel.swift`, `AnalyticsCache.swift` | Silvana Echeverry |
+| **User Profile Screen** | Restores previously visited seller profiles and listing information from the local relational database while offline. | Synchronizes profile data asynchronously in the background whenever connectivity becomes available. | Local database entries are updated using last-write-wins replacement from the newest backend profile snapshot. | `UserProfileRepository.swift`, `SellerProfileDao.swift`, `UserProfileScreen.swift` | Silvana Echeverry |
+| **Recently Viewed Listings** | Recently viewed products remain accessible offline using persistent local UserDefaults storage. | Local listing history synchronizes automatically with the UI on app relaunch and during navigation restoration. | The most recent view timestamp always takes priority, avoiding duplicate listing entries. | `RecentlyViewedStore.swift`, `RecentlyViewedViewModel.swift`, `HomeView.swift` | Silvana Echeverry |
 
 ### Eventual Connectivity Showcase
 
+#### Scenario 1: Profile Avatar Upload & Caching
+<img width="585" height="1266" alt="IMG_1402" src="https://github.com/user-attachments/assets/eda8b295-7ffa-45f0-9340-001d29b497eb" />
+<img width="585" height="1266" alt="IMG_1403" src="https://github.com/user-attachments/assets/b5e7e8cd-e4e4-405b-bee5-37f505a54a48" />
+<img width="585" height="1266" alt="IMG_1404" src="https://github.com/user-attachments/assets/3e5a5267-3196-4917-9aaf-1f8088e2b672" />
+
+#### Scenario 2: Personal Analytics Dashboard
+<img width="585" height="s 1266" alt="IMG_1405" src="https://github.com/user-attachments/assets/96f03ec3-7505-4756-971e-3402635febd0" />
+mark all notifications as seen
+<img width="585" height="1266" alt="IMG_1407" src="https://github.com/user-attachments/assets/0eb2b672-9eb5-44f6-9180-0ab4529b50f8" />
+and then when we go back to the dashboard and refresh  it shows the 0 notificatios
+<img width="585" height="1266" alt="IMG_1408" src="https://github.com/user-attachments/assets/a17c4650-5baa-4554-9ec4-811e4bb2b940" />
+
+#### Scenario 3: User Profile Screen
+<img width="585" height="1266" alt="IMG_1409" src="https://github.com/user-attachments/assets/4b0602a7-c58c-4bd9-9301-a5e915d9485f" />
+<img width="585" height="1266" alt="IMG_1410" src="https://github.com/user-attachments/assets/4c1ce849-6926-4425-ada0-f983442e2b8a" />
+
+#### Scenario 4 : Recently viewed Listings
+home page:
+<img width="585" height="1266" alt="IMG_1411" src="https://github.com/user-attachments/assets/7e9749bc-4351-409d-ae1d-accbe4fc57bc" />
+view an item:
+<img width="585" height="1266" alt="IMG_1413" src="https://github.com/user-attachments/assets/f3474eab-d7bb-49a6-82d8-b3fa46aa32d6" />
+the item is the first in recently viewed: 
+<img width="585" height="1266" alt="IMG_1414" src="https://github.com/user-attachments/assets/de4dff3b-0269-4925-8d63-089b5861d7e3" />
 
 ### Local Storage Strategies
+
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
-|||||||
+| **Relational Local Database** | Seller profiles, marketplace statistics, and previously visited user profile data. | Enables offline profile visualization, fast restoration, and reduced backend requests. | Local relational persistence using SQLite/DAO repositories for offline-first profile retrieval. | `UserProfileRepository.swift`, `SellerProfileDao.swift`, `UserProfileScreen.swift` | Silvana Echeverry |
+| **UserDefaults / Key-Value Storage** | Recently viewed listings metadata and navigation history. | Allows users to quickly revisit previously explored products while preserving lightweight local persistence. | UserDefaults-based local storage with asynchronous persistence and restoration flows. | `RecentlyViewedStore.swift`, `RecentlyViewedViewModel.swift` | Silvana Echeverry |
+| **Local File Storage** | Pending listing media files and offline image uploads. | Preserves media across app restarts and unstable connectivity conditions for deferred uploads. | FileManager-based persistent local media storage and retry queue restoration. | `PendingMediaStore.swift`, `OfflineUploadManager.swift` | Silvana Echeverry |
 
+### Multi-threading / Concurrency Strategies
 
-
-### Multi-threading /Concurrency Strategies
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
-||||||
-
+| **Nested IO Coroutines** | Improves dashboard loading performance by retrieving multiple analytics sources in parallel without blocking the UI thread. | Uses nested asynchronous IO coroutines for concurrent analytics fetching and progressive rendering updates. | `DashboardRepository.swift`, `AnalyticsDashboardViewModel.swift` | Silvana Echeverry |
+| **Background IO + Main Thread UI Updates** | Prevents interface blocking while saving and restoring recently viewed listings. | Listing persistence occurs on background IO threads while SwiftUI state updates execute on the main thread. | `RecentlyViewedStore.swift`, `RecentlyViewedViewModel.swift` | Silvana Echeverry |
 
 
 ### Caching Strategies
 
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
-|||||||
-
+| **Image Memory + Disk Cache** | User profile avatars and remote profile images. | KingFisher memory cache and disk cache. | Cached images are refreshed when avatar URLs or avatar revisions change. | `ProfileAvatarView.swift`, `AvatarImageProcessor.swift` | Silvana Echeverry |
+| **LRU / NSCache** | Analytics dashboard metrics, aggregated statistics, and historical insights. | NSCache with LRU-style eviction strategy. | Cache entries are replaced during stale-while-revalidate refresh cycles when newer analytics data becomes available. | `AnalyticsCache.swift`, `DashboardRepository.swift` | Silvana Echeverry |
 
 ---
 <br>
