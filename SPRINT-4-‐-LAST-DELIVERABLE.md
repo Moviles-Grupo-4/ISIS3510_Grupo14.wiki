@@ -133,11 +133,12 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 | Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
 |------------------|------|-------------|-------------|----------|---------------|----------------|
-| BQ1 |  | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
-| BQ2 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
-| BQ3 | | Describe the business question and its purpose. | Indicate the dataset, API, local storage, or collected data used. | Explain the data processing steps used to answer the question. | Describe the chart, table, dashboard, or UI component used to show the result. | Team member name |
-
-
+| BQ1 — Daily Active Users (DAU) | Metric (time series) | Counts unique active users per day to monitor adoption and retention trends. | `vw_daily_active_users` (BigQuery view over `events` table) | Server-side SQL against `vw_daily_active_users`, time-series aggregation and rolling windows | Line chart + metric card with date range selector | Juan David Torres |
+| BQ2 — Average Session Duration by User | Metric / Distribution | Measures average session length per user to evaluate engagement quality. | `vw_avg_session_duration_by_user` (derived from `session_started`/`session_ended`) | SQL aggregation of `duration_seconds` per user, percentile summaries | Bar chart (avg) + distribution histogram and tabular summary | Silvana Echeverry |
+| BQ3 — Engagement Time by Category | Breakdown / Comparison | Shows total engagement time broken down by content/category to surface high-value categories. | `vw_engagement_time_by_category` (BigQuery view) | Group-by category, sum durations, optional normalization per active user | Stacked/clustered bar chart and sortable table | José Ovalle |
+| BQ4 — Program Category Views → Purchases | Conversion funnel / Ratio | Compares category-level view counts to purchase counts to measure conversion effectiveness. | `vw_program_category_views_purchases` (views joining view and purchase events) | Join & aggregate views vs purchases, compute conversion rates and confidence intervals | Grouped bar chart (views vs purchases) + conversion rate table | Alejandra Fruto |
+| BQ5 — Feature Usage & Abandonment | Funnel / Retention | Analyzes feature entry vs drop-off points to identify abandonment hotspots. | `vw_feature_usage_abandonment` (stepwise event counts) | Funnel-stage aggregations, cohort retention queries, and drop-off rate calculations | Funnel visualization + stepwise table with percentages | Daniek Bolívar |
+| BQ6 — Chat Impact on Transactions | Cohort / Attribution | Evaluates whether chat interactions increase transaction completion and average order value. | `vw_chat_impact_on_transactions` (cohorted view derived from chat and transaction events) | Cohort analysis (chat vs no-chat), conversion rate and AOV comparisons, regression controls | Comparative bar chart + cohort table with statistical summary | Juan Esteban Ríos |
 
 ## Business Questions from Sprint 3
 
