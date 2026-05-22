@@ -70,14 +70,17 @@ This section lists all the functionalities implemented in the project, clearly d
 | Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | All sub-team |
 | Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | All sub-team |
 | Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | All sub-team |
+| Chat offline cache & pending queue | Persists recent conversation snapshots and outgoing messages locally; outgoing messages are queued with delivery status (pending/sent/failed) and automatically retried and sent when connectivity is restored | All sub-team |
+| `My listings` — pending uploads view & sync status | `My listings` shows locally-created or edited listings that are pending upload, with per-item sync status, edit/delete actions, and automatic upload-on-connectivity with conflict hints | All sub-team |
+| Create-listing eventual connectivity strategy | The create-listing flow stores media and metadata locally when offline, uploads assets + metadata in background on reconnect with retry/backoff, and surfaces progress, errors, and manual retry controls to the user | All sub-team |
 
 ### Functionalities Implemented in Sprint 4
 
 | Feature | Description | Implemented by |
 |--------|-------------|----------------|
 | Add comments to post | Implemented a dedicated view allowing users to submit and view comments on a post. The data persistence is handled via a local storage strategy utilizing SQLite to ensure reliable data management and a seamless user flow. | Daniel Bolivar |
-| Feature 2 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
-| Feature 3 | Describe the functionality implemented in Sprint 4. Include relevant design details, UI decisions, or user flow information. | Team member name |
+| Personal Analytics Dashboard | Implemented a personalized analytics dashboard inside the Profile section that provides users with historical insights about their marketplace activity, listings, and interactions. The feature uses advanced multithreading with nested IO coroutines for parallel data retrieval, along with NSCache/LRU caching and eventual connectivity strategies to support offline-first behavior, progressive loading, stale-while-revalidate updates, and optimized rendering performance. | Juan D. Torres |
+| User Profile Screen | Implemented a complete public user profile screen that allows users to view seller information, marketplace statistics, ratings, and active listings. The feature uses a local relational database for offline persistence and fast profile restoration, improving navigation performance and reducing repeated backend fetches. | Juan D. Torres |
 
 
 ***
