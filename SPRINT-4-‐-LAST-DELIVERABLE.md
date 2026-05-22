@@ -299,11 +299,11 @@ Add screenshots, tables, or exported results from the profiling tool before impl
 
 ## Evidence Before Optimization
 
-Add screenshots or links to the profiling evidence.
+### Opt A — Create & Visualize Listing
 
-## Opt A — Create & Visualize Listing
+#### Code Before Optimization
 
-### Code Before Optimization
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
 
 ```dart
 // resources_controller.dart (before)
@@ -341,15 +341,17 @@ Future<Resource?> saveResource({
 }
 ```
 
-### Problem Identified
+#### Problem Identified
 
 Profiling showed slow perceived responsiveness when creating listings: the UI waited for the network round-trip and for a full reload (`loadResources()`) before showing the newly created listing. This increased user-perceived latency and caused jank when the list reloaded.
 
 ---
 
-## Opt B — Filter Listing
+### Opt B — Filter Listing
 
-### Code Before Optimization
+#### Code Before Optimization
+
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
 
 ```dart
 // resources_controller.dart (before)
@@ -362,7 +364,11 @@ Future<void> applySearch(String value) async {
   await _analyticsService.trackEvent(...);
   await loadResources();
 }
+```
 
+File path: [lib/features/resources/data/repositories_impl/resource_repository_impl.dart](lib/features/resources/data/repositories_impl/resource_repository_impl.dart)
+
+```dart
 // resource_repository_impl.dart (before)
 Future<List<Resource>> listResources({ String? query, String? category, bool ownerOnly = false }) async {
   final cacheKey = _buildListCacheKey(...);
@@ -376,15 +382,17 @@ Future<List<Resource>> listResources({ String? query, String? category, bool own
 }
 ```
 
-### Problem Identified
+#### Problem Identified
 
 Typing in the search bar triggered many consecutive `loadResources()` requests; even with caching, frequent different queries (e.g., partial substrings) generated extra network calls and recomputations, increasing CPU and network load.
 
 ---
 
-## Opt C — Save Listing
+### Opt C — Save Listing
 
-### Code Before Optimization
+#### Code Before Optimization
+
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
 
 ```dart
 // resources_controller.dart (before)
@@ -406,7 +414,7 @@ Future<Resource?> saveResource({ ... }) async {
 }
 ```
 
-### Problem Identified
+#### Problem Identified
 
 After saving or publishing a listing the controller triggered a full `loadResources()` to refresh the list. That forces the entire list to reload and re-render, adding CPU, network, and rendering cost for small changes (single item upsert).
 
@@ -467,6 +475,8 @@ Replacing a single item in the in-memory list and snapshot cache is much cheaper
 
 ### Code After Optimization
 
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+
 ```dart
 // resources_controller.dart (after)
 Timer? _searchDebounce;
@@ -526,6 +536,8 @@ The optimistic draft avoids waiting for the remote `createResource()` call to co
 
 ### Code After Optimization
 
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+
 ```dart
 // resources_controller.dart (after) — debounced
 void setSearchQuery(String value) {
@@ -536,7 +548,11 @@ void setSearchQuery(String value) {
     () => loadResources(),
   );
 }
+```
 
+File path: [lib/features/resources/data/repositories_impl/resource_repository_impl.dart](lib/features/resources/data/repositories_impl/resource_repository_impl.dart)
+
+```dart
 // resource_repository_impl.dart (after) — snapshot cache reuse
 final cacheKey = _buildListCacheKey(query: query, category: category, ownerOnly: ownerOnly);
 if (!ownerOnly) {
@@ -562,6 +578,8 @@ Debounce batches user keystrokes so `loadResources()` is invoked only after the 
 
 ### Code After Optimization
 
+File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+
 ```dart
 // resources_controller.dart (after)
 case Success<Resource>(value: final resource):
@@ -582,10 +600,7 @@ By avoiding full list reloads and relying on the snapshot cache and optimistic s
 
 ### Notes
 
-- The code examples above use small excerpts for clarity. See the implemented files for exact changes:
-  - `lib/features/resources/presentation/resources_controller.dart`
-  - `lib/features/resources/presentation/my_listings_page.dart`
-  - `lib/features/resources/data/repositories_impl/resource_repository_impl.dart`
+The code examples above use small excerpts for clarity. The file path is placed immediately above each snippet.
 
 ---
 
