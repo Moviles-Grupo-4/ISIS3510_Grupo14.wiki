@@ -301,11 +301,6 @@ Add screenshots, tables, or exported results from the profiling tool before impl
 
 Add screenshots or links to the profiling evidence.
 
-```text
-Insert screenshots, links, or profiling results here.
-
-
-
 ## Opt A — Create & Visualize Listing
 
 ### Code Before Optimization
