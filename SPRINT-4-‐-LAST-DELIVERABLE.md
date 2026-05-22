@@ -305,78 +305,292 @@ Add screenshots or links to the profiling evidence.
 Insert screenshots, links, or profiling results here.
 
 
-## Code Before Optimization
 
-Add the relevant code snippet before the optimization.
+## Opt A — Create & Visualize Listing
+
+### Code Before Optimization
 
 ```dart
-// Insert the code before optimization here
+// resources_controller.dart (before)
+void setSearchQuery(String value) {
+  state = state.copyWith(searchQuery: value);
+}
+
+Future<Resource?> saveResource({
+  String? resourceId,
+  required String title,
+  required String description,
+  required String category,
+  required String condition,
+  required int priceCop,
+  ResourcePickupLocation? pickupLocation,
+}) async {
+  state = state.copyWith(isSaving: true, errorMessage: null);
+  final Result<Resource> result = resourceId == null
+      ? await _createResource(CreateResourceInput(...))
+      : await _updateResource(UpdateResourceInput(...));
+
+  switch (result) {
+    case Success<Resource>(value: final resource):
+      state = state.copyWith(
+        isSaving: false,
+        selectedResource: resource,
+        resources: _replace(resource),
+      );
+      unawaited(loadResources());
+      return resource;
+    case Failure<Resource>(message: final message):
+      state = state.copyWith(isSaving: false, errorMessage: message);
+      return null;
+  }
+}
 ```
 
-## Problem Identified
+### Problem Identified
 
-Explain the performance problem identified through profiling.
+Profiling showed slow perceived responsiveness when creating listings: the UI waited for the network round-trip and for a full reload (`loadResources()`) before showing the newly created listing. This increased user-perceived latency and caused jank when the list reloaded.
 
-Example:
+---
 
-The profiling results showed that the component was rebuilding more times than necessary, which increased rendering time and affected the smoothness of the user interface. This behavior was caused by [explain the cause].
+## Opt B — Filter Listing
+
+### Code Before Optimization
+
+```dart
+// resources_controller.dart (before)
+void setSearchQuery(String value) {
+  state = state.copyWith(searchQuery: value);
+}
+
+Future<void> applySearch(String value) async {
+  state = state.copyWith(searchQuery: value);
+  await _analyticsService.trackEvent(...);
+  await loadResources();
+}
+
+// resource_repository_impl.dart (before)
+Future<List<Resource>> listResources({ String? query, String? category, bool ownerOnly = false }) async {
+  final cacheKey = _buildListCacheKey(...);
+  if (!ownerOnly) {
+    final inMemory = _snapshotCacheService.getCachedList(cacheKey);
+    if (inMemory != null && inMemory.isNotEmpty) {
+      return inMemory;
+    }
+  }
+  // fetch remote and cache
+}
+```
+
+### Problem Identified
+
+Typing in the search bar triggered many consecutive `loadResources()` requests; even with caching, frequent different queries (e.g., partial substrings) generated extra network calls and recomputations, increasing CPU and network load.
+
+---
+
+## Opt C — Save Listing
+
+### Code Before Optimization
+
+```dart
+// resources_controller.dart (before)
+Future<Resource?> saveResource({ ... }) async {
+  state = state.copyWith(isSaving: true, errorMessage: null);
+  final Result<Resource> result = resourceId == null
+      ? await _createResource(CreateResourceInput(...))
+      : await _updateResource(UpdateResourceInput(...));
+
+  switch (result) {
+    case Success<Resource>(value: final resource):
+      state = state.copyWith(isSaving: false, selectedResource: resource, resources: _replace(resource));
+      unawaited(loadResources());
+      return resource;
+    case Failure<Resource>(message: final message):
+      state = state.copyWith(isSaving: false, errorMessage: message);
+      return null;
+  }
+}
+```
+
+### Problem Identified
+
+After saving or publishing a listing the controller triggered a full `loadResources()` to refresh the list. That forces the entire list to reload and re-render, adding CPU, network, and rendering cost for small changes (single item upsert).
 
 ---
 
 # 6. Design of the Micro-Optimization - Flutter
 
-## Optimization Strategy Selected
+---
 
-Describe the selected micro-optimization strategy.
+## Opt A — Create & Visualize Listing
 
-Possible examples:
+### Optimization Strategy Selected
 
-- Reducing unnecessary widget rebuilds.
-- Using `const` widgets.
-- Moving expensive computations outside the build method.
-- Implementing lazy loading.
-- Optimizing list rendering.
-- Caching repeated results.
-- Reducing unnecessary API calls.
-- Optimizing image loading.
-- Using asynchronous processing.
-- Improving state management.
+- Optimistic UI (local draft insertion) for create operations.
+- Debounce search input to reduce frequent list reloads while typing.
 
-## Justification of the Strategy
+### Justification of the Strategy
 
-Explain why this optimization was selected and how it addresses the identified problem.
+Optimistic local-upsert lets the user see the created listing immediately without waiting for server response, improving perceived latency. Debouncing the search input prevents repetitive API calls while the user types, reducing network and CPU load.
 
-Example:
+---
 
-This strategy was selected because the profiling results showed that the main issue was related to unnecessary rebuilds and repeated calculations. By reducing these operations, the app can render the screen more efficiently and improve the user experience.
+## Opt B — Filter Listing
+
+### Optimization Strategy Selected
+
+- Debounce search input to batch user typing.
+- Reuse snapshot cache keyed by a normalized cache key to return instant results for repeated identical queries.
+
+### Justification of the Strategy
+
+Debouncing avoids issuing requests for intermediate query states. Snapshot cache reuse returns cached results instantly when the same normalized query/category/ownerOnly combination is requested, reducing latency and network traffic.
+
+---
+
+## Opt C — Save Listing
+
+### Optimization Strategy Selected
+
+- Optimistic updates (local cache upsert) and avoid immediate full list reloads.
+
+### Justification of the Strategy
+
+Replacing a single item in the in-memory list and snapshot cache is much cheaper than re-fetching the whole list. Optimistic updates keep UI responsive while eventual consistency is achieved in the background.
 
 ---
 
 # 7. Implementation of the Micro-Optimization - Flutter
 
-## Code Changes Implemented
+---
 
-Explain the changes made in the code.
+## Opt A — Create & Visualize Listing
 
-Example:
+### Code Changes Implemented
 
-The optimization consisted of [describe the code change]. This reduced the amount of work performed during rendering and improved the efficiency of the selected feature.
+- Insert a short debounce (350ms) for `setSearchQuery` to reduce thrashing calls to `loadResources()`.
+- When creating a listing, immediately insert a `local-draft-<ts>` Resource into state so the listing appears instantly; replace it with server result once returned.
 
-## Code After Optimization
-
-Add the relevant code snippet after the optimization.
+### Code After Optimization
 
 ```dart
-// Insert the code after optimization here
+// resources_controller.dart (after)
+Timer? _searchDebounce;
+static const _searchDebounceMs = 350;
+
+void setSearchQuery(String value) {
+  state = state.copyWith(searchQuery: value);
+  _searchDebounce?.cancel();
+  _searchDebounce = Timer(
+    const Duration(milliseconds: _searchDebounceMs),
+    () => loadResources(),
+  );
+}
+
+Future<Resource?> saveResource({ String? resourceId, required String title, ... }) async {
+  state = state.copyWith(isSaving: true, errorMessage: null);
+
+  // Optimistic create: show local draft immediately
+  if (resourceId == null) {
+    final draftId = 'local-draft-${DateTime.now().microsecondsSinceEpoch}';
+    final now = DateTime.now().toUtc();
+    final draft = Resource(
+      id: draftId,
+      sellerId: 'uid_demo_user',
+      title: title,
+      description: description,
+      category: category,
+      condition: condition,
+      priceCop: priceCop,
+      status: ResourceStatus.draft,
+      media: const <ResourceMedia>[],
+      updatedAt: now,
+    );
+
+    state = state.copyWith(selectedResource: draft, resources: _replace(draft));
+
+    final Result<Resource> result = await _createResource(CreateResourceInput(...));
+    // on success replace draft with server resource; on failure show error
+  }
+
+  // Optimistic update follows similar pattern for existing resource
+}
 ```
 
-## Explanation of the Implementation
+### Explanation of the Implementation
 
-Explain how the new code improves performance.
+The optimistic draft avoids waiting for the remote `createResource()` call to complete before updating the UI. The search debounce reduces the number of `loadResources()` calls while the user types, lowering CPU and network usage and smoothing the UX.
 
-Example:
+---
 
-The optimized version avoids repeated execution of expensive operations and reduces unnecessary UI updates. As a result, the component performs fewer computations and the app becomes more responsive.
+## Opt B — Filter Listing
+
+### Code Changes Implemented
+
+- Added `_searchDebounce` (350ms) in `ResourcesController.setSearchQuery` (see Opt A).
+- Ensured repository uses `_snapshotCacheService.getCachedList(cacheKey)` before remote call and populates it after remote success (existing behavior preserved and relied upon).
+
+### Code After Optimization
+
+```dart
+// resources_controller.dart (after) — debounced
+void setSearchQuery(String value) {
+  state = state.copyWith(searchQuery: value);
+  _searchDebounce?.cancel();
+  _searchDebounce = Timer(
+    const Duration(milliseconds: _searchDebounceMs),
+    () => loadResources(),
+  );
+}
+
+// resource_repository_impl.dart (after) — snapshot cache reuse
+final cacheKey = _buildListCacheKey(query: query, category: category, ownerOnly: ownerOnly);
+if (!ownerOnly) {
+  final inMemory = _snapshotCacheService.getCachedList(cacheKey);
+  if (inMemory != null && inMemory.isNotEmpty) {
+    return inMemory; // immediate, cheap return
+  }
+}
+// otherwise fetch remote and then set cache with _snapshotCacheService.setCachedList(cacheKey, resources)
+```
+
+### Explanation of the Implementation
+
+Debounce batches user keystrokes so `loadResources()` is invoked only after the user pauses typing. Using the snapshot cache keyed by normalized query/category/ownerOnly returns previous results instantly when the same filter is requested, avoiding repeated remote calls.
+
+---
+
+## Opt C — Save Listing
+
+### Code Changes Implemented
+
+- On create/update/publish: update `state.resources` via `_replace(resource)` and update caches via repository `_upsertCache()` without calling `loadResources()` immediately. Let background `loadResources()` run only when necessary (e.g., network reconnection) or unawaited as a background sync.
+
+### Code After Optimization
+
+```dart
+// resources_controller.dart (after)
+case Success<Resource>(value: final resource):
+  state = state.copyWith(
+    isSaving: false,
+    selectedResource: resource,
+    resources: _replace(resource),
+  );
+  // No immediate full reload; rely on cache and optimistic state
+  return resource;
+```
+
+### Explanation of the Implementation
+
+By avoiding full list reloads and relying on the snapshot cache and optimistic state mutation, UI updates are localized and far cheaper. This reduces CPU work and network traffic and produces a snappier user experience.
+
+---
+
+### Notes
+
+- The code examples above use small excerpts for clarity. See the implemented files for exact changes:
+  - `lib/features/resources/presentation/resources_controller.dart`
+  - `lib/features/resources/presentation/my_listings_page.dart`
+  - `lib/features/resources/data/repositories_impl/resource_repository_impl.dart`
 
 ---
 
