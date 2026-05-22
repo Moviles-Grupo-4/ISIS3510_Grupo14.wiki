@@ -666,7 +666,6 @@ FILE: AddProductViewModel.swift (line 141): kept upload data separate, but now s
 
 ## Explanation of the Implementation
 
-## Explanation of the Implementation
 
 The optimized implementation improves performance by avoiding full-resolution image decoding when the UI only requires small thumbnails or avatar-sized images.
 
@@ -701,54 +700,107 @@ This directly addresses the profiling evidence collected before optimization, wh
 
 ## Profiling Results After Optimization
 
-Add screenshots, tables, or exported results from the profiling tool after implementing the optimization.
-
-| Metric | Result Before Optimization | Result After Optimization | Improvement |
-|--------|----------------------------|---------------------------|-------------|
-| CPU usage | Insert result | Insert result | Explain improvement. |
-| Memory usage | Insert result | Insert result | Explain improvement. |
-| Rendering time | Insert result | Insert result | Explain improvement. |
-| Frame rate / Jank | Insert result | Insert result | Explain improvement. |
-| Network requests | Insert result | Insert result | Explain improvement. |
+| Metric | Result After Optimization |
+|--------|---------------------------|
+| CPU Percent (`cpu_percent`) | mean 18.84%, median 9.25%, p95 86.95%, max 191.6% |
+| RSS KB (`rss_kb`) | mean 708.5 MB, median 745.4 MB, p95 822.2 MB, max 829.3 MB |
+| VSZ KB (`vsz_kb`) | mean 401,569 MB, median 401,687 MB, p95 401,689 MB, max 401,691 MB |
+| Threads (`threads`) | mean 7.12, median 6.00, p95 13.00, max 17.00 |
 
 ## Evidence After Optimization
 
-Add screenshots or links to the profiling evidence after the optimization.
+### Profiling Graphs explanations
 
-```text
-Insert screenshots, links, or profiling results here.
-```
+| Name of Graph | Use | Explanation / Analysis of Graph |
+| --- | --- | --- |
+| CPU Percent Timeline | Shows CPU usage across the post-optimization profiling samples. | The graph shows that CPU activity remains bursty after the optimization. The average CPU usage is 18.84%, close to the before-optimization mean of 18.77%, but the post-optimization maximum reaches 191.6%. This means the micro-optimization reduced memory pressure, but CPU spikes still appear during some launch, loading, scrolling, or image-processing moments. |
+| CPU Percent Distribution | Shows how CPU samples are distributed across low, medium, and high usage ranges. | Most CPU samples remain in lower ranges, while a smaller number of samples create high spikes. This indicates that CPU pressure is not constant; it is concentrated in short bursts. The optimization should therefore be considered successful mainly for memory reduction, not for CPU stabilization. |
+| RSS KB Timeline | Shows resident memory usage over time, converted from KB to MB in the generated report. | This is the most important post-optimization graph. RSS peaks at 829.3 MB after optimization, compared with 1,206.8 MB before optimization. The lower memory ceiling supports the effectiveness of image downsampling, thumbnail-sized cache behavior, and lighter preview images. |
+| RSS KB Distribution | Shows the spread of resident memory usage samples after optimization. | The distribution confirms that memory usage shifted downward after the optimization. Mean RSS is now 708.5 MB, compared with 894.8 MB before optimization. This shows that the app is not only avoiding a single large peak, but also reducing sustained resident memory usage across the profiling run. |
+| VSZ KB Timeline | Shows virtual memory size over the sampled post-optimization period, converted from KB to MB. | VSZ remains very large and mostly stable, with a mean of 401,569 MB. This metric did not materially change compared with the before-optimization result. Because VSZ represents reserved virtual address space rather than physical memory pressure, RSS is the stronger metric for evaluating this image-memory optimization. |
+| VSZ KB Distribution | Shows how virtual memory values are distributed across the post-optimization samples. | The narrow distribution shows that virtual memory usage stayed stable throughout the run. This supports the conclusion that the optimization mainly affected resident decoded image memory, not the app's broad virtual address-space footprint. |
+| Threads Timeline | Shows the number of active process threads over time after optimization. | Thread count has a median of 6.00 and a maximum of 17.00 after optimization. The increase in peak thread count compared with the before-optimization maximum of 12.00 suggests that background or system work still occurs during some moments of the flow. This does not invalidate the memory improvement, but it shows that concurrency behavior remains worth monitoring. |
+| Threads Distribution | Shows how frequently different thread counts occurred after optimization. | Most samples remain near the baseline thread count, but the distribution includes higher thread-count events. These events may correspond to image loading, cache work, app startup, or system-managed background activity. |
+| Top Spikes and Outliers | Highlights the strongest abnormal samples in the post-optimization run. | The graph identifies which metrics produced the largest outliers. In the after-optimization dataset, CPU and thread spikes remain visible, while RSS memory no longer reaches the previous 1.2 GB peak. This supports the conclusion that the optimization improved memory behavior more clearly than CPU behavior. |
+| Normalized Timeline Analysis | Plots all detected metrics on a normalized 0-1 scale so their timing patterns can be compared. | Because CPU, RSS, VSZ, and threads use different units, this graph allows their relative movement to be compared on the same scale. It helps identify whether CPU bursts, memory changes, and thread-count increases occur in the same interaction windows after optimization. |
+
+#### Main Takeaway
+
+The after-optimization graphs show a clear improvement in resident memory usage. Peak RSS decreased from 1,206.8 MB to 829.3 MB, and mean RSS decreased from 894.8 MB to 708.5 MB. CPU and thread behavior still show bursts, so the strongest validated benefit of this micro-optimization is reduced memory pressure from image downsampling and cache normalization.
+
+
+### Graphs evidence 
+<img width="1962" height="1025" alt="image" src="https://github.com/user-attachments/assets/4897151e-a00a-44e8-99be-c845ee37782a" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/efc07cb2-79b2-47e2-8013-41eb51d2e7ce" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/8f242a8d-745f-454d-96f7-c897a86f20cc" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/47c18f75-4655-46ab-b8cc-356757160372" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/b462040a-c6e4-469b-8fcf-a3473b060f3d" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/846950d0-f259-4456-b654-ee5a4b55936f" />
+<img width="2145" height="1061" alt="image" src="https://github.com/user-attachments/assets/99a817bb-a7aa-41f9-8393-48fe62e58c68" />
+<img width="2143" height="1205" alt="image" src="https://github.com/user-attachments/assets/3d86a2c2-b6c0-4fa6-b546-7bf7f6cf03d7" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/078beb0c-d1f4-4225-9195-be4641a6bb1e" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/dad57cbe-8ed6-45f6-a88b-457571d237b8" />
 
 ## Comparison Before vs After
 
-Explain the difference between the profiling results before and after the optimization.
+After implementing the image downsampling and cache-normalization micro-optimization, the profiling results showed a significant reduction in resident memory usage during the marketplace listing creation and product detail rendering flows.
 
-Example:
+Before optimization, RSS memory usage reached a maximum of approximately **1,206.8 MB**, with a p95 value of **1,042.3 MB** and a mean of **894.8 MB**. After optimization, the maximum RSS memory usage decreased to approximately **829.3 MB**, the p95 RSS decreased to **822.2 MB**, and the mean RSS decreased to **708.5 MB**.
 
-After implementing the micro-optimization, the profiling results showed a reduction in [CPU usage / memory usage / rendering time / frame jank / network requests]. This indicates that the optimization improved the performance of the selected feature and reduced unnecessary resource consumption.
+These results represent:
+
+- a **31.3% reduction** in peak resident memory usage,
+- a **21.1% reduction** in p95 resident memory usage,
+- and a **20.8% reduction** in average resident memory usage.
+
+The profiling evidence strongly suggests that the implemented optimization successfully reduced oversized decoded image memory and improved cache efficiency in image-heavy marketplace screens.
+
+The optimization achieved this by:
+
+- decoding images closer to their actual display size,
+- avoiding full-resolution image caching for thumbnails and avatars,
+- reducing duplicated image representations,
+- and generating lightweight preview thumbnails during the add-product flow.
+
+CPU usage did not improve as clearly as memory usage. Average CPU usage remained nearly unchanged, while p95 and maximum CPU values increased in the post-optimization aggregate dataset. This indicates that bursty CPU activity still occurs during launch, scrolling, image loading, or asynchronous rendering work. However, the optimization was primarily designed to reduce memory pressure rather than eliminate all CPU spikes.
+
+The exported profiling CSV does not contain direct rendering-time, FPS, frame hitch, dropped-frame, or network request metrics. Therefore, improvements in rendering smoothness or network efficiency cannot be claimed as directly measured outcomes. They can only be inferred indirectly from the reduced decoded-image memory pressure and lower resident memory usage.
+
+Overall, the profiling comparison confirms that the micro-optimization improved the efficiency of the selected marketplace feature by significantly reducing unnecessary memory consumption during media-heavy interactions.
 
 ---
 
 # 14. Final Justification of the Micro-Optimization - Swift
 
-Explain why the implemented optimization is valuable for the app.
+The implemented micro-optimization is valuable because it directly addresses one of the largest performance bottlenecks identified during profiling: excessive resident memory usage caused by oversized decoded images and inefficient image caching behavior.
 
-Include:
+Before optimization, the application frequently retained full-resolution decoded images in memory even when the interface only displayed small thumbnails, avatars, or preview components. This behavior caused resident memory usage to exceed **1.2 GB**, creating unnecessary memory pressure during marketplace listing creation, product browsing, and product detail rendering.
 
-- What performance issue was solved.
-- How the optimization improves the user experience.
-- What evidence from the profiling tool supports the improvement.
-- Why this optimization is relevant for the app’s scalability or usability.
+The optimization solved this issue by introducing:
 
-Example:
+- scale-aware image downsampling,
+- thumbnail-sized image decoding,
+- cache normalization for small UI components,
+- and lightweight preview image generation.
 
-The implemented micro-optimization improved the app by reducing unnecessary processing and making the selected feature more efficient. The profiling comparison before and after the optimization provides evidence that the app now performs better in terms of [insert metric]. This contributes to a smoother user experience and supports the scalability of the application.
+The optimization improves the user experience because image-heavy screens now consume significantly less resident memory while preserving the same visual behavior and UI structure. Lower memory pressure reduces the risk of memory-related slowdowns, improves scrolling stability, and helps maintain smoother interactions during listing creation, image preview, and product browsing.
 
+The profiling evidence strongly supports the effectiveness of the optimization:
 
-***
+| RSS Metric | Before Optimization | After Optimization | Improvement |
+|------------|---------------------|--------------------|-------------|
+| Mean RSS | 894.8 MB | 708.5 MB | 20.8% lower |
+| Median RSS | 953.8 MB | 745.4 MB | 21.9% lower |
+| P95 RSS | 1,042.3 MB | 822.2 MB | 21.1% lower |
+| Max RSS | 1,206.8 MB | 829.3 MB | 31.3% lower |
 
-<br>
-<br>
+These results validate that the optimization successfully reduced decoded image memory residency and improved memory efficiency across the profiled marketplace flows.
+
+This optimization is especially important for the scalability and usability of the application because marketplace apps naturally become more media-heavy over time as product catalogs, user-uploaded photos, avatars, and listing previews increase. Without optimization, memory pressure would continue growing as the application scales.
+
+By normalizing image cache behavior and reducing unnecessary decoded image surfaces early in the architecture, the application becomes more capable of handling larger product catalogs and more image-intensive workflows while maintaining stable performance.
+
+Although CPU spikes and thread bursts still appear in some profiling samples, the strongest verified improvement is the substantial reduction in resident memory usage. Future profiling work should extend the analysis with Core Animation FPS metrics, frame-duration analysis, rendering diagnostics, and network instrumentation to validate additional performance improvements beyond memory optimization.
 
 # 15. Ethics Video
 Link:
