@@ -303,7 +303,7 @@ Add screenshots, tables, or exported results from the profiling tool before impl
 
 #### Code Before Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (before)
@@ -351,7 +351,7 @@ Profiling showed slow perceived responsiveness when creating listings: the UI wa
 
 #### Code Before Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (before)
@@ -366,7 +366,7 @@ Future<void> applySearch(String value) async {
 }
 ```
 
-File path: [lib/features/resources/data/repositories_impl/resource_repository_impl.dart](lib/features/resources/data/repositories_impl/resource_repository_impl.dart)
+File path: `lib/features/resources/data/repositories_impl/resource_repository_impl.dart`
 
 ```dart
 // resource_repository_impl.dart (before)
@@ -392,7 +392,7 @@ Typing in the search bar triggered many consecutive `loadResources()` requests; 
 
 #### Code Before Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (before)
@@ -475,7 +475,7 @@ Replacing a single item in the in-memory list and snapshot cache is much cheaper
 
 ### Code After Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (after)
@@ -536,7 +536,7 @@ The optimistic draft avoids waiting for the remote `createResource()` call to co
 
 ### Code After Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (after) — debounced
@@ -550,7 +550,7 @@ void setSearchQuery(String value) {
 }
 ```
 
-File path: [lib/features/resources/data/repositories_impl/resource_repository_impl.dart](lib/features/resources/data/repositories_impl/resource_repository_impl.dart)
+File path: `lib/features/resources/data/repositories_impl/resource_repository_impl.dart`
 
 ```dart
 // resource_repository_impl.dart (after) — snapshot cache reuse
@@ -578,7 +578,7 @@ Debounce batches user keystrokes so `loadResources()` is invoked only after the 
 
 ### Code After Optimization
 
-File path: [lib/features/resources/presentation/resources_controller.dart](lib/features/resources/presentation/resources_controller.dart)
+File path: `lib/features/resources/presentation/resources_controller.dart`
 
 ```dart
 // resources_controller.dart (after)
