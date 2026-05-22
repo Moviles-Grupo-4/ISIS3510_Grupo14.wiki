@@ -80,8 +80,6 @@ This section lists all the functionalities implemented in the project, clearly d
 |--------|-------------|----------------|
 | Add comments to post | Implemented a dedicated view allowing users to submit and view comments on a post. The data persistence is handled via a local storage strategy utilizing SQLite to ensure reliable data management and a seamless user flow. | Daniel Bolivar |
 | Personal Analytics Dashboard | Implemented a personalized analytics dashboard inside the Profile section that provides users with historical insights about their marketplace activity, listings, and interactions. The feature uses advanced multithreading with nested IO coroutines for parallel data retrieval, along with NSCache/LRU caching and eventual connectivity strategies to support offline-first behavior, progressive loading, stale-while-revalidate updates, and optimized rendering performance. | Juan D. Torres |
-| User Profile Screen | Implemented a complete public user profile screen that allows users to view seller information, marketplace statistics, ratings, and active listings. The feature uses a local relational database for offline persistence and fast profile restoration, improving navigation performance and reducing repeated backend fetches. | Juan D. Torres |
-
 
 ***
 
