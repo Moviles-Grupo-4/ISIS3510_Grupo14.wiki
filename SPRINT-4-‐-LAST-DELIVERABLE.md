@@ -149,7 +149,8 @@ This section describes the Business Questions implemented in each sprint. Each B
 
 ## Business Questions from Sprint 4
 
-|| Business Question || Type || Description || Data Source || Pipeline || Visualization || Implemented by ||
+| Business Question | Type | Description | Data Source | Pipeline | Visualization | Implemented by |
+|---|---|---|---|---|---|---|
 | Which product categories should be recommended to students from each academic program based on purchase behavior and engagement signals? | Type 5 | Helps personalize recommendations based on academic program and purchase behavior. | Marketplace analytics events, purchases, saved items, user academic program data | BigQuery analytics pipeline with aggregation and recommendation scoring | Recommendation dashboard with category ranking by academic program | Daniel Bolivar |
 | Do users who receive personalized notifications open listings more frequently? | Type 2 | Measures whether personalized notifications improve engagement with marketplace products. | Notification events, listing open events, user interaction analytics | Event-driven analytics pipeline with engagement correlation analysis | Engagement comparison charts before and after notifications | Juan Esteban Rios |
 | Which smart pricing suggestions are accepted the most by users? | Type 3 | Helps evaluate whether the Smart Pricing feature is useful and improves listing creation. | Smart pricing suggestion events, listing creation flows, accepted pricing data | Pricing analytics pipeline with acceptance-rate aggregation | Acceptance rate dashboard and pricing recommendation metrics | José Ovalle |
