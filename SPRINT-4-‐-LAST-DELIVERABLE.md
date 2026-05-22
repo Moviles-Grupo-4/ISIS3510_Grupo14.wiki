@@ -187,21 +187,18 @@ This section explains the main technical strategies used in the app, including c
 |||||||
 
 
-
 ### Multi-threading /Concurrency Strategies
+
 | Strategy | Why | Implementation | Code Reference | Implemented by |
 |---------|-----|---------------|---------------|----------------|
-||||||
-
-
+| Parallel async coroutines (parallel fetch) | Reduce end-to-end latency by fetching multiple data sources concurrently (summary, cohorts, charts). | Use Future-based async functions and `Future.wait` to run multiple HTTP/DB calls in parallel, then merge results. UI awaits combined result or renders partial data as it arrives. | profile_statistics_repository_impl.dart, profile_statistics_repository_impl.dart | Juan David Torres |
+| Isolates for CPU-bound aggregation | Offload heavy JSON parsing and aggregation to avoid UI jank on the main thread. | Use `compute()` (or explicit `Isolate`) to run aggregation/rollups and return summarized payloads to the main isolate. | profile_statistics_repository_impl.dart | Juan David Torres |
 
 ### Caching Strategies
 
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
-|||||||
-
-
+| In-memory LRU | Profile statistics snapshots (most-recent queries) | Custom `LRUCache` implementation | Capacity-based eviction (LRU) + explicit TTL check in service | lru_cache.dart, profile_statistics_cache_service.dart | Juan David Torres |
 
 ***
 
