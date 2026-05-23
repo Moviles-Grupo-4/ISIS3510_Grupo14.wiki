@@ -306,6 +306,7 @@ the item is the first in recently viewed:
 |---------|-----|---------------|---------------|----------------|
 | **Nested IO Coroutines** | Improves dashboard loading performance by retrieving multiple analytics sources in parallel without blocking the UI thread. | Uses nested asynchronous IO coroutines for concurrent analytics fetching and progressive rendering updates. | `DashboardRepository.swift`, `AnalyticsDashboardViewModel.swift` | Silvana Echeverry |
 | **Background IO + Main Thread UI Updates** | Prevents interface blocking while saving and restoring recently viewed listings. | Listing persistence occurs on background IO threads while SwiftUI state updates execute on the main thread. | `RecentlyViewedStore.swift`, `RecentlyViewedViewModel.swift` | Silvana Echeverry |
+| **Background IO + Main Thread UI Updates** | Prevents interface blocking while loading chat status. | Status for chats occurs on background IO threads while SwiftUI state updates execute on the main thread. | `ChatThreadViewModel.swift` | Juan Ríos |
 
 
 ### Caching Strategies
