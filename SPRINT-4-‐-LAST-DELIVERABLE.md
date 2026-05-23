@@ -322,33 +322,59 @@ the item is the first in recently viewed:
 
 # 5. Performance Evaluation Before Micro-Optimization - Flutter
 
-## Feature or Component Analyzed
+## Scenario 1: Create and visualize Listing
+### Feature or Component Analyzed
 
-Describe the feature, screen, or component selected for optimization.
+The selected component for optimization was the create listing and listing visualization flow. This scenario includes creating a new marketplace listing, attaching or displaying media, publishing the listing, and then viewing the created listing in the marketplace.
 
-Example:
+This flow was selected because it involves several potentially expensive operations: image handling, form rendering, network communication, local state updates, listing refresh, and UI rendering after the listing is created.
 
-The selected component for optimization was [insert component or screen], because it presented performance issues such as unnecessary rebuilds, high rendering time, memory usage, slow loading, or inefficient data processing.
+### Profiling Tool Used
 
-## Profiling Tool Used
+The profiling analysis was performed using Flutter DevTools and Android Developer Mode. The evaluation included memory profiling, CPU/GPU performance, threading behavior, and overdraw visualization before implementing any micro-optimization.
 
-Specify the profiling tool used to evaluate the app before the optimization.
-
-Example:
-
-The profiling analysis was performed using [Flutter DevTools / Android Studio Profiler / Chrome DevTools / Xcode Instruments / other tool].
-
-## Initial Profiling Results
-
-Add screenshots, tables, or exported results from the profiling tool before implementing the optimization.
+### Initial Profiling Results
 
 | Metric | Result Before Optimization | Observation |
-|--------|----------------------------|-------------|
-| CPU usage | Insert result | Explain the behavior observed. |
-| Memory usage | Insert result | Explain the behavior observed. |
-| Rendering time | Insert result | Explain the behavior observed. |
-| Frame rate / Jank | Insert result | Explain the behavior observed. |
-| Network requests | Insert result | Explain the behavior observed. |
+|---|---|---|
+| CPU usage | CPU overlay showed around **21% CPU usage** during the Add Photos flow. Flutter CPU profiler captured a **4.4 s** profiling window with **9,286 samples at 2,127 Hz**. | CPU work increased while selecting/uploading a photo and rebuilding the Add Photos UI. The top CPU methods included Flutter frame scheduling, rendering, scene building, painting, and socket/network activity. |
+| Memory usage | Flutter DevTools memory snapshot showed approximately **19.5 MB total size** and **19.4 MB Dart heap**. The snapshot included **49 Resource instances**, **62 ResourceMedia instances**, **31 MarketplaceListing instances**, **23 CachedNetworkImage instances**, and **23 AuthenticatedNetworkImage instances**. | Memory usage was not extremely high, but image-related widgets and resource/listing models were present in memory. This suggests the screen keeps media preview data, listing objects, and cached image components active while creating or visualizing the listing. |
+| Rendering time | The Performance view showed an average of around **118 FPS**, but one visible slow frame appeared around **frame 4361**, marked as jank. | Most frames were rendered quickly, but the jank frame indicates that at least one rendering operation exceeded the expected frame budget. This likely happened during image preview rendering, layout update, or upload feedback. |
+| Frame rate / Jank | FPS overlay showed a current average of around **98 FPS** during the interaction. DevTools showed one red jank bar in the frame chart. | The flow is generally responsive, but there is a noticeable frame spike during the photo interaction. This makes image preview rendering and unnecessary rebuilds good candidates for micro-optimization. |
+| GPU / Raster work | GPU overlay showed around **0.7% GPU usage**, but the timeline included long raster events such as `GPURasterizer::Draw`, `Rasterizer::DoDraw`, `SurfaceFrame::Submit`, and `Canvas::saveLayer`. | GPU load percentage was low, but the raster timeline shows that drawing and compositing work still occurred. The presence of `Canvas::saveLayer` suggests potentially expensive layer operations during rendering. |
+| Threading behavior | CPU frame chart showed work in `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `Element.rebuild`, `PipelineOwner.flushPaint`, and `RenderView.compositeFrame`. | The main thread was actively rebuilding and painting UI during the flow. This indicates that optimization should focus on reducing unnecessary widget rebuilds and expensive paint/layer operations. |
+| Overdraw | Overdraw screenshot showed mostly acceptable areas, but the photo preview row and lower UI areas had stronger overdraw colors, including red/pink regions. | The Add Photos screen has layered containers, image previews, buttons, and bottom navigation. Some areas are drawing multiple layers over each other, so simplifying backgrounds or reducing nested decorated containers could improve rendering efficiency. |
+
+### Evidence 
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e48fba34-d14a-42f2-90f9-fd3e4f20a036" alt="Memory - Scenario 1" width="900"/>
+</p>
+
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b8ba84b-f207-45c1-b2b7-9b84ff8e5970" alt="threading1_S1" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/33879c15-16a1-4645-83b3-c36169be1ff9" alt="threading2_S1" width="900"/>
+</p>
+
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7f61f408-5095-4dea-ba8f-e538a7327a83" alt="performance1_S1" width="900"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2e91bedf-a096-444a-ade5-9272f0df9486" alt="performance2_S1" width="320"/>
+</p>
+
+
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c35f272b-22bf-4cda-b059-015eaeb4cdc4" alt="overdraw1_S1" width="320"/>
+</p>
+
+
 
 ## Evidence Before Optimization
 
