@@ -833,7 +833,7 @@ Xcode Instruments provides the profiling environment used to collect runtime sam
 
 
 ### Evidence of Graphs 
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/6ea11f2a-6aae-4197-bccb-68a8c9e04a9a" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/6ea11f2a-6aae-4197-bccb-68a8c9e04a9a" />
 <img width="1962" height="1025" alt="image" src="https://github.com/user-attachments/assets/60d0dd21-6f7c-4360-b35e-dfac61d3c142" />
 <img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
 <img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
