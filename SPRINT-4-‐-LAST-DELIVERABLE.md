@@ -183,7 +183,9 @@ This section explains the main technical strategies used in the app, including c
 ### Local Storage Strategies
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
 |------|----------------|-----|----------------|---------------|----------------|
-|||||||
+| BD local storage | Cached marketplace listings by query/category.| Lets Compare Listings work offline with previously loaded listings. | SQLite table `resource_query_cache`; listings are saved as JSON payloads and loaded by `cache_key`. | `offline_listing_store_io.dart:91`, `offline_listing_store_io.dart:623`, `offline_listing_store_io.dart:653`| Alejandra Fruto|
+|BD llave/valor, Hive | Cached listings payloads and current user session, including `avatarUrl`| Keeps user/profile data available after closing and reopening the app. | Hive boxes are opened at startup; `ResourcesCacheDataSource` stores resource JSON and `AuthLocalDataSource` stores the current session. | `di.dart:163`, `di.dart:166`, `resources_cache_data_source.dart:24`, `auth_local_data_source.dart:14`, `auth_local_data_source.dart:17` | Alejandra Fruto |
+| Preferences / DataStore | Pending profile update JSON: `name`, `major`, `avatar_url`, `updated_at`. | Allows profile changes to survive while offline and sync later. | `SharedPreferences stores one pending profile update under `pendingProfileUpdate`.| `profile_pending_update_store.dart:91`, `profile_pending_update_store.dart:99`, `profile_pending_update_store.dart:111` | Alejandra Fruto |
 
 
 ### Multi-threading /Concurrency Strategies
@@ -192,6 +194,8 @@ This section explains the main technical strategies used in the app, including c
 |---------|-----|---------------|---------------|----------------|
 | Parallel async coroutines (parallel fetch) | Reduce end-to-end latency by fetching multiple data sources concurrently (summary, cohorts, charts). | Use Future-based async functions and `Future.wait` to run multiple HTTP/DB calls in parallel, then merge results. UI awaits combined result or renders partial data as it arrives. | profile_statistics_repository_impl.dart, profile_statistics_repository_impl.dart | Juan David Torres |
 | Isolates for CPU-bound aggregation | Offload heavy JSON parsing and aggregation to avoid UI jank on the main thread. | Use `compute()` (or explicit `Isolate`) to run aggregation/rollups and return summarized payloads to the main isolate. | profile_statistics_repository_impl.dart | Juan David Torres |
+| Future | Resource loading and profile/media operations are asynchronous because they may hit network or local storage. (This is implemented for the compare listings feature) |`GetResources.execute()` returns `Future<List<Resource>>` | `get_resources.dart:19` | Alejandra Fruto |
+| Future con async/await ||||| |
 
 ### Caching Strategies
 
