@@ -203,6 +203,8 @@ This section explains the main technical strategies used in the app, including c
 | Type | What is Cached | Tools / Libraries | Invalidation Strategy | Code Reference | Implemented by |
 |------|----------------|------------------|----------------------|---------------|----------------|
 | In-memory LRU | Profile statistics snapshots (most-recent queries) | Custom `LRUCache` implementation | Capacity-based eviction (LRU) + explicit TTL check in service | lru_cache.dart, profile_statistics_cache_service.dart | Juan David Torres |
+| NetworkCachedImage | Listing images in comparison and profile avatars.  | `CachedNetworkImage`, wrapped by `AuthenticatedNetworkImage`, with `AuthenticatedImageCacheManager`. | Cache key is based on image URL. New uploaded avatar URL causes a new cache entry. Cache manager also uses stale period of 14 days and max 250 objects. | `compare_listings_page.dart:1057`, `edit_profile_page.dart:491`, `authenticated_network_image.dart:6`, `authenticated_network_image.dart:36`, `authenticated_image_cache_manager.dart:6` | Compare Listings / Edit Profile Photo |
+| LRU | Recent resource/listing query results in memory.  This is used for the image thumbnails of the listings.| Custom `LRUCache`, no external library. Used by `ResourceSnapshotCacheService`. | TTL of 10 minutes; query cache capacity 12 and detail cache capacity 60. Least recently used entries are evicted when capacity is exceeded. | `resource_snapshot_cache_service.dart:5`, `resource_snapshot_cache_service.dart:9`, `resource_snapshot_cache_service.dart:16`, `resource_snapshot_cache_service.dart:25`, `lru_cache.dart:19`, `lru_cache.dart:46`, `lru_cache.dart:60` | Compare Listings |
 
 ***
 
