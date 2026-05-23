@@ -67,12 +67,15 @@ This section lists all the functionalities implemented in the project, clearly d
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
-| Adaptive brightness persistence | Stores the user's adaptive brightness preference locally with SharedPreferences so the setting survives app restarts | All sub-team |
-| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity | All sub-team |
-| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads | All sub-team |
-| Chat offline cache & pending queue | Persists recent conversation snapshots and outgoing messages locally; outgoing messages are queued with delivery status (pending/sent/failed) and automatically retried and sent when connectivity is restored | All sub-team |
-| `My listings` — pending uploads view & sync status | `My listings` shows locally-created or edited listings that are pending upload, with per-item sync status, edit/delete actions, and automatic upload-on-connectivity with conflict hints | All sub-team |
-| Create-listing eventual connectivity strategy | The create-listing flow stores media and metadata locally when offline, uploads assets + metadata in background on reconnect with retry/backoff, and surfaces progress, errors, and manual retry controls to the user | All sub-team |
+| Adaptive brightness persistence | Stores the user’s adaptive brightness preference locally with SharedPreferences so the setting survives app restarts. | All sub-team |
+| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity. | All sub-team |
+| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads. | All sub-team |
+| Chat offline cache & pending queue | Persists recent conversation snapshots and outgoing messages locally; outgoing messages are queued with delivery status and automatically retried when connectivity is restored. | All sub-team |
+| `My listings` — pending uploads view & sync status | `My listings` shows locally-created or edited listings that are pending upload, with per-item sync status, edit/delete actions, and automatic upload-on-connectivity with conflict hints. | All sub-team |
+| Create-listing eventual connectivity strategy | The create-listing flow stores media and metadata locally when offline, uploads assets and metadata in background on reconnect, and surfaces progress, errors, and manual retry controls to the user. | All sub-team |
+| Edit profile name and major | Allows users to update their display name and academic program from Edit Profile. If the user is offline, the app stores the pending profile update locally, applies it optimistically to the session, and syncs it when internet returns. | All sub-team |
+| Saved items / liked listings | Allows users to save or unsave listings. When offline, the app stores pending save/unsave actions locally and later syncs them with the backend, keeping the saved listings view usable with cached data. | All sub-team |
+| Peak week push notification settings | Allows users to configure peak week alert preferences, including enabling/disabling alerts and choosing the notification time. If changes are made offline, preferences are saved locally and synced when connectivity returns. | All sub-team |
 
 ### Functionalities Implemented in Sprint 4
 
@@ -80,6 +83,8 @@ This section lists all the functionalities implemented in the project, clearly d
 |--------|-------------|----------------|
 | Add comments to post | Implemented a dedicated view allowing users to submit and view comments on a post. The data persistence is handled via a local storage strategy utilizing SQLite to ensure reliable data management and a seamless user flow. | Daniel Bolivar |
 | Personal Analytics Dashboard | Implemented a personalized analytics dashboard inside the Profile section that provides users with historical insights about their marketplace activity, listings, and interactions. The feature uses advanced multithreading with nested IO coroutines for parallel data retrieval, along with NSCache/LRU caching and eventual connectivity strategies to support offline-first behavior, progressive loading, stale-while-revalidate updates, and optimized rendering performance. | Juan D. Torres |
+| Edit profile picture | Implemented profile picture editing from the Profile section. Users can select a new image, preview it immediately, and save it even when offline. The app stores the pending avatar locally and syncs it later by uploading the image first and then updating the remote profile URL once connectivity returns. | Alejandra Fruto |
+| Compare listings | Implemented a comparison view from Search where users can select two marketplace listings and compare price, condition, category, seller, status, favorites, views, photos, pickup location, update date, and description. The feature supports eventual connectivity by using cached listings offline and refreshing automatically when the connection returns. | Alejandra Fruto |
 
 ***
 
