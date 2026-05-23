@@ -194,8 +194,9 @@ This section explains the main technical strategies used in the app, including c
 |---------|-----|---------------|---------------|----------------|
 | Parallel async coroutines (parallel fetch) | Reduce end-to-end latency by fetching multiple data sources concurrently (summary, cohorts, charts). | Use Future-based async functions and `Future.wait` to run multiple HTTP/DB calls in parallel, then merge results. UI awaits combined result or renders partial data as it arrives. | profile_statistics_repository_impl.dart, profile_statistics_repository_impl.dart | Juan David Torres |
 | Isolates for CPU-bound aggregation | Offload heavy JSON parsing and aggregation to avoid UI jank on the main thread. | Use `compute()` (or explicit `Isolate`) to run aggregation/rollups and return summarized payloads to the main isolate. | profile_statistics_repository_impl.dart | Juan David Torres |
-| Future | Resource loading and profile/media operations are asynchronous because they may hit network or local storage. (This is implemented for the compare listings feature) |`GetResources.execute()` returns `Future<List<Resource>>` | `get_resources.dart:19` | Alejandra Fruto |
-| Future con async/await ||||| |
+| Future con async/await | Keeps UI responsive while loading listings, checking connection, picking image, uploading image, and updating profile. (This is implemented for editing the profile picture and comparing listings) | `_loadListings()`, `_pickAvatar()`, `_save()`, and `_uploadAvatarIfNeeded()` use `async / await`. | `compare_listings_page.dart:214`, `compare_listings_page.dart:223`, `edit_profile_page.dart:235`, `edit_profile_page.dart:271`, `edit_profile_page.dart:322` | Alejandra Fruto |
+| Future con handler | Runs profile sync in the background and handles success, error, and cleanup.  (This is implemented for editing the profile picture) | Uses `.then(...)`, `.catchError(...)`, and `.whenComplete(...)` after `syncPendingUpdate()`. | `profile_sync_service.dart:182`, `profile_sync_service.dart:184`, `profile_sync_service.dart:187`, `profile_sync_service.dart:194` | Alejandra Fruto |
+
 
 ### Caching Strategies
 
