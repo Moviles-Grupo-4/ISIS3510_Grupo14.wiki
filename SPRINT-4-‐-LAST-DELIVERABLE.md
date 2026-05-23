@@ -173,9 +173,14 @@ This section explains the main technical strategies used in the app, including c
 
 ### Eventual Connectivity Strategies
 
+## Eventual Connectivity
+
+## Eventual Connectivity
+
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
-|---------|-----------------|--------------|--------------------|---------------|----------------|
-|||||||
+|---|---|---|---|---|---|
+| Compare two listings from Search | If there is no internet, the comparison view loads cached listings. If the scoped search/category cache is empty, it falls back to all cached marketplace listings and filters locally. | Listens to connectivity; when internet comes back, it silently refreshes listings. | Read-only feature, so there is no write conflict. Remote data replaces/refreshes cached data when available. | `compare_listings_page.dart`, `offline_listing_store_io.dart`, `resources_cache_data_source.dart` | Alejandra Fruto |
+| Edit profile photo offline | The user can pick a new profile photo without internet. The image is previewed immediately and saved as a pending local profile update. | When internet returns, `ProfileSyncService` uploads the pending avatar first, gets the remote `downloadUrl`, then updates the profile with that URL. It also tries to sync on app startup if internet is already available. | Last pending profile update wins because the pending profile update is stored under one local key. Once sync succeeds, the pending update is cleared. | `edit_profile_page.dart`, `profile_pending_update_store.dart`, `user_repository_impl.dart`, `profile_sync_service.dart`, `authenticated_network_image.dart` | Alejandra Fruto |
 
 ### Eventual Connectivity Showcase
 
