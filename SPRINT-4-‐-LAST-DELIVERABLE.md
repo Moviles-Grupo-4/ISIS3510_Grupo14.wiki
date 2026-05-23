@@ -1407,4 +1407,4 @@ By normalizing image cache behavior and reducing unnecessary decoded image surfa
 Although CPU spikes and thread bursts still appear in some profiling samples, the strongest verified improvement is the substantial reduction in resident memory usage. Future profiling work should extend the analysis with Core Animation FPS metrics, frame-duration analysis, rendering diagnostics, and network instrumentation to validate additional performance improvements beyond memory optimization.
 
 # 15. Ethics Video
-Link: https://youtu.be/lbj6A1JG9pg?si=Bbh6242yrduDVfM2
+Link: https://youtu.be/LXt9-Ek46TI?si=YX_pucSLiDh4KI4m
