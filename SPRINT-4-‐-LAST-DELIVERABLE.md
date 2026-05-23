@@ -173,10 +173,6 @@ This section explains the main technical strategies used in the app, including c
 
 ### Eventual Connectivity Strategies
 
-## Eventual Connectivity
-
-## Eventual Connectivity
-
 | Scenario | Offline Behavior | Sync Strategy | Conflict Resolution | Code Reference | Implemented by |
 |---|---|---|---|---|---|
 | Compare two listings from Search | If there is no internet, the comparison view loads cached listings. If the scoped search/category cache is empty, it falls back to all cached marketplace listings and filters locally. | Listens to connectivity; when internet comes back, it silently refreshes listings. | Read-only feature, so there is no write conflict. Remote data replaces/refreshes cached data when available. | `compare_listings_page.dart`, `offline_listing_store_io.dart`, `resources_cache_data_source.dart` | Alejandra Fruto |
