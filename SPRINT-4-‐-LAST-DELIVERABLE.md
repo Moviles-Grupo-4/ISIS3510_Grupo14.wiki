@@ -351,7 +351,7 @@ the item is the first in recently viewed:
 
 # 5. Performance Evaluation Before Micro-Optimization - Flutter
 
-## Scenario 1: Create and visualize Listing
+## Scenario A: Create and visualize Listing
 ### Feature or Component Analyzed
 
 The selected component for optimization was the create listing and listing visualization flow. This scenario includes creating a new marketplace listing, attaching or displaying media, publishing the listing, and then viewing the created listing in the marketplace.
@@ -362,7 +362,7 @@ This flow was selected because it involves several potentially expensive operati
 
 The profiling analysis was performed using Flutter DevTools and Android Developer Mode. The evaluation included memory profiling, CPU/GPU performance, threading behavior, and overdraw visualization before implementing any micro-optimization.
 
-### Initial Profiling Results
+### Profiling Results
 
 | Metric | Result Before Optimization | Observation |
 |---|---|---|
@@ -404,7 +404,7 @@ The profiling analysis was performed using Flutter DevTools and Android Develope
 </p>
 
 
-## Scenario 2: Filter Listings
+## Scenario B: Filter Listings
 ### Feature or Component Analyzed
 The selected component for optimization was the listing filtering flow. This scenario includes searching or filtering marketplace listings by query/category and updating the visible results in the Search or marketplace listing view.
 
@@ -414,7 +414,7 @@ This flow was selected because filtering can trigger repeated rebuilds, repeated
 
 The profiling analysis was performed using Flutter DevTools and Android Developer Mode. The evaluation included memory profiling, CPU/GPU performance, threading behavior, and overdraw visualization before implementing any micro-optimization.
 
-### Initial Profiling Results
+### Profiling Results
 | Metric | Result Before Optimization | Observation |
 |---|---|---|
 | CPU usage | Android performance overlay showed around **37% CPU usage** while filtering listings. Flutter CPU profiler captured a **2.6 s** profiling window with **6,318 samples at 2,475 Hz**. | CPU usage increased while typing/filtering and rebuilding the listing grid. The CPU profiler shows frame scheduling, widget rebuilds, rendering, painting, and socket read operations, meaning the filter action impacts both UI work and data/network-related work. |
@@ -456,6 +456,60 @@ The profiling analysis was performed using Flutter DevTools and Android Develope
   <img src="https://github.com/user-attachments/assets/c78a7386-6385-4257-87ca-02075aed4fe6" alt="overdraw1_S1" width="320"/>
 </p>
 
+
+## Scenario C: Save a Listing
+### Feature or Component Analyzed
+
+The selected component for optimization was the Saved Items flow, specifically the screen where users view listings they have saved and where the saved state is represented with the heart icon. This scenario includes loading saved listings, rendering listing rows with thumbnails, prices, conditions, and handling saved-item state updates.
+
+This component was selected because saving and viewing saved listings is a frequent marketplace action. It combines local persistence, possible synchronization with the backend, image loading, and UI updates. Even though the interaction is smaller than creating or filtering listings, it still needs to feel immediate and stable.
+
+### Profiling Tool Used
+
+The profiling analysis was performed using Flutter DevTools and Android Developer Mode. The evaluation included memory profiling, CPU/GPU performance, threading behavior, and overdraw visualization before implementing any micro-optimization.
+
+### Profiling Results
+| Metric | Result Before Optimization | Observation |
+|---|---|---|
+| CPU usage | Android performance overlay showed around **28% CPU usage** while displaying the Saved Items screen. Flutter CPU profiler captured a **795.7 ms** profiling window with **1,881 samples at 2,364 Hz**. | CPU usage was lower than in the filtering scenario, but the screen still triggered UI work while loading/rendering saved listing rows. The profiler showed frame scheduling, rendering, painting, and gesture/event handling. |
+| Memory usage | Flutter DevTools memory snapshot showed approximately **25.9 MB total size** and **25.8 MB Dart heap**. The snapshot included **94 Resource instances**, **150 ResourceMedia instances**, **34 MarketplaceListing instances**, **26 CachedNetworkImageProvider instances**, **14 CachedNetworkImage instances**, and **14 ImageHandler instances**. | Memory usage was higher than in the previous scenarios. This is likely because the saved-item flow keeps more listing/media objects in memory, including saved listings and their related media/image providers. |
+| Rendering time | Performance timeline showed several jank frames. One highlighted frame showed around **3.2 ms UI time** but **80.7 ms raster time**. | The UI thread was not the main issue in that highlighted frame. The high raster time indicates expensive painting/compositing work, likely related to drawing listing thumbnails, cards, rounded image areas, or layered UI elements. |
+| Frame rate / Jank | DevTools showed multiple red jank bars around **frames 890, 894, 895, 903, and 912**. Android overlay showed a current average around **121 FPS**, but the frame chart still contained slow frames. | Even with a high average FPS, the presence of jank means the user can experience occasional visual stutters. The issue appears bursty rather than constant, mainly happening when saved listing rows/images are rendered. |
+| GPU / Raster work | Android overlay showed around **0.6% GPU usage**, but the timeline revealed heavy raster work, especially `GPURasterizer::Draw`, `Rasterizer::DoDraw`, `Rasterizer::DrawToSurfaces`, `SurfaceFrame::Submit`, and `Canvas::saveLayer`. | GPU percentage looked low overall, but raster events were expensive in specific frames. The `Canvas::saveLayer` event suggests that some widget composition may be creating costly offscreen layers. |
+| Threading behavior | CPU flame chart showed work in `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `GestureBinding.dispatchEvent`, `RendererBinding.drawFrame`, `PipelineOwner.flushPaint`, `PaintingContext.repaintCompositedChild`, and `RenderObject.paintWithContext`. | The saved-items screen spends noticeable time in painting and compositing. Since this flow uses listing rows with images and cards, optimization should focus on reducing repaint cost and limiting unnecessary rebuilds of unchanged saved item rows. |
+| Overdraw | Overdraw screenshot showed large purple/blue regions around the saved item list and card containers, with green areas inside individual rows. | The Saved Items screen has significant layered drawing around list rows and the page structure. The repeated card layout, image container, and heart icon areas are candidates for reducing overdraw. |
+
+
+### Evidence 
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fa91c8d2-4f8c-44e8-9fc1-577e784b3225" alt="Memory - Scenario 3" width="900"/>
+</p>
+
+
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dc8ee814-a138-4014-a2fd-9de73f2f3564" alt="threading1_S3" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8c6fc1a6-396f-4415-bcad-2053ed8b2c79" alt="threading2_S1" width="900"/>
+</p>
+
+
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ca321f5f-ec7f-4609-b26d-392719428984" alt="performance1_S1" width="900"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bb167428-00d5-4e91-872e-de60c488b2fc" alt="performance2_S1" width="320"/>
+</p>
+
+
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/51a60147-2e5e-49a9-8ce4-9140fabba8a8" alt="overdraw1_S1" width="320"/>
+</p>
 
 
 ## Evidence Before Optimization
@@ -767,33 +821,164 @@ The code examples above use small excerpts for clarity. The file path is placed 
 
 # 8. Performance Evaluation After Micro-Optimization - Flutter
 
-## Profiling Results After Optimization
+## Scenario A: Create and Visualize Listing
+### Profiling Results After Optimization
+| Metric | Result Before Optimization | Result After Optimization | Improvement |
+|---|---|---|---|
+| CPU usage | Android overlay showed around **21% CPU usage** during the Add Photos flow. Flutter CPU profiler captured a 4.4 s window with 9,286 samples at 2,127 Hz. | Android overlay showed around **17% CPU usage**. Flutter CPU profiler captured a 4.4 s window with 7,937 samples at 1,808 Hz. | CPU usage decreased by 4 percentage points. The profiler also captured fewer samples in the same duration, suggesting less processing work during the Add Photos flow. |
+| GPU usage | Android overlay showed around **0.7% GPU usage**. | Android overlay showed around **0.3% GPU usage**. | GPU usage decreased by around 0.4 percentage points, suggesting lower graphics workload during the captured interaction. |
+| Memory usage | DevTools memory snapshot showed **19.5 MB total size** and **19.4 MB Dart heap**. It included 49 Resource, 62 ResourceMedia, 31 MarketplaceListing, 23 CachedNetworkImage, and 23 AuthenticatedNetworkImage instances. | DevTools memory snapshot showed **20.4 MB total size** and **20.3 MB Dart heap**. It included 51 Resource, 69 ResourceMedia, 31 MarketplaceListing, 22 CachedNetworkImage, and 22 AuthenticatedNetworkImage instances. | Memory stayed in a similar range, with a small increase of about 0.9 MB. The optimization mainly improved CPU/rendering behavior, not memory consumption. Image widget instances decreased slightly from 23 to 22. |
+| Rendering time | Flutter frame chart showed around **118 FPS** average. One visible slow frame appeared around frame 4361. Timeline included long raster events such as `GPURasterizer::Draw`, `Rasterizer::DoDraw`, `SurfaceFrame::Submit`, and `Canvas::saveLayer`. | Flutter frame chart showed around **119 FPS** average. The selected after-optimization frame range did not show visible red jank bars. Frame bars stayed mostly within the expected budget. | Average FPS increased slightly from 118 to 119 FPS. The selected capture showed fewer visible slow-frame indicators. |
+| Frame rate / Jank | Android overlay showed a current average around **98 FPS** during the interaction. DevTools showed at least one red jank bar in the selected capture. | Android overlay showed **41 FPS** at the exact captured moment, while DevTools showed **119 FPS average** and no visible red jank bars in the selected frame range. | The Android overlay moment was lower, but DevTools showed more stable frame behavior. The strongest evidence of improvement is the reduction of visible jank in the Flutter frame chart. |
+| Threading behavior | CPU flame chart showed heavy activity in `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `Element.rebuild`, `PipelineOwner.flushPaint`, and `RenderView.compositeFrame`. | CPU flame chart still showed Flutter rendering and scheduling work, including `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `PipelineOwner.flushPaint`, `RenderView.compositeFrame`, and painting/compositing methods. | The type of work remained similar, but after capture had fewer CPU samples overall. The optimization reduced the amount of work rather than changing the type of work completely. |
+| Overdraw | Before optimization, the Add Photos screen showed strong overdraw in the photo preview row and lower UI areas, including red/pink regions. The photo preview area had heavier layered rendering. | After optimization, the Add Photos screen showed less severe overdraw in the photo area. The screen still had blue/purple regions around main containers, bottom navigation, and app structure, but fewer intense red/pink regions in the content area. | Overdraw improved visually. The Add Photos content became lighter to render because heavy overdraw regions were reduced, especially around the photo section. |
 
-Add screenshots, tables, or exported results from the profiling tool after implementing the optimization.
+### Evidence After Optimization
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/69aa4fb8-acaa-4bc9-80ab-14b50722cab1" alt="Memory - Scenario 3" width="900"/>
+</p>
+
+
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/91b2579a-4314-4c05-a02f-038bb83ea62a" alt="threading1_S3" width="900"/>
+</p>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f504dfac-eb51-4292-b211-966942014eec" alt="threading2_S1" width="900"/>
+</p>
+
+
+
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bed0c34b-6372-493c-ad53-59733ce56868" alt="performance1_S1" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/25f27b22-1d21-4d80-8d07-605f0b4eef86" alt="performance2_S1" width="320"/>
+</p>
+
+
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c32552b1-9799-49ec-a9d7-89266b2fce79" alt="overdraw1_S1" width="320"/>
+</p>
+
+
+
+### Comparison Before vs After
+
+After implementing the micro-optimization, the profiling results showed a reduction in CPU usage from 21% to 17% and a reduction in CPU profiler samples from 9,286 to 7,937 during a similar profiling duration. This suggests that the Add Photos flow required less processing work after the changes.
+
+The frame chart also improved slightly, moving from 118 FPS average to 119 FPS average, with fewer visible jank indicators in the selected after-optimization capture. The most relevant improvement is not the average FPS itself, but the more stable frame behavior during the Add Photos screen.
+
+Memory usage remained mostly stable, increasing slightly from 19.5 MB to 20.4 MB, so the optimization should not be presented as a memory improvement. Instead, the main improvement was in CPU usage, frame stability, and reduced rendering pressure.
+
+
+## Scenario B: Create and Visualize Listing
+### Profiling Results After Optimization
 
 | Metric | Result Before Optimization | Result After Optimization | Improvement |
-|--------|----------------------------|---------------------------|-------------|
-| CPU usage | Insert result | Insert result | Explain improvement. |
-| Memory usage | Insert result | Insert result | Explain improvement. |
-| Rendering time | Insert result | Insert result | Explain improvement. |
-| Frame rate / Jank | Insert result | Insert result | Explain improvement. |
-| Network requests | Insert result | Insert result | Explain improvement. |
+|---|---|---|---|
+| CPU usage | Android overlay showed around **37% CPU usage** while filtering listings. Flutter CPU profiler captured a 2.6 s window with 6,318 samples at 2,475 Hz. | Android overlay showed around **46% CPU usage** in the captured moment. Flutter CPU profiler captured a much shorter **530.7 ms** window with 1,462 samples at 2,754 Hz. | The Android overlay CPU value increased in the after screenshot, so this metric does not show improvement from the overlay alone. However, the DevTools CPU capture shows the filtered interaction completed in a much shorter profiling window, with fewer total samples. This suggests the measured workload was shorter, even if the instantaneous CPU overlay spiked. |
+| GPU usage | Android overlay showed around **1.0% GPU usage**. | Android overlay showed around **1.3% GPU usage**. | GPU usage increased slightly by 0.3 percentage points in the captured moment. This does not indicate a GPU improvement, but the value is still low overall. |
+| Memory usage | DevTools memory snapshot showed approximately **19.1 MB total size** and **19.1 MB Dart heap**. It included 49 Resource, 62 ResourceMedia, 31 MarketplaceListing, 24 CachedNetworkImageProvider, 10 CachedNetworkImage, and 10 ImageHandler instances. | DevTools memory snapshot showed approximately **18.0 MB total size** and **18.0 MB Dart heap**. It included 76 Resource, 74 ResourceMedia, 35 MarketplaceListing, 22 CachedNetworkImageProvider, 14 CachedNetworkImage, and 14 ImageHandler instances. | Memory improved from 19.1 MB to 18.0 MB, a reduction of about 1.1 MB. Even though more listing/resource objects were present, the total Dart heap was lower, suggesting better memory behavior in the filtered screen. |
+| Rendering time | Before optimization, DevTools showed around **119 FPS** average. A highlighted frame showed ~15.9 ms UI time and 3.8 ms raster time, close to the UI frame budget. | After optimization, DevTools showed around **109 FPS** average. The frame chart still showed one red jank bar at the beginning, followed by mostly stable blue raster bars. | Average FPS decreased from 119 FPS to 109 FPS in this capture, so the frame-rate metric does not show improvement. However, after the initial spike, the remaining frames appear stable and mostly within a reasonable range. |
+| Frame rate / Jank | Before optimization, DevTools showed visible jank bars, including a major spike around frames 2375 and 2404. Android overlay showed around **71 FPS** current average. | After optimization, DevTools showed one visible red jank bar near the start of the captured frame range. Android overlay showed a very low **3 FPS** current average at the exact captured moment. | This metric is mixed. The DevTools frame chart shows fewer visible jank spikes in the selected range, but the Android overlay captured a poor instantaneous FPS value. The more reliable comparison should focus on the DevTools timeline; after the initial jank, the frame sequence appears more stable. |
+| Threading behavior | Before optimization, the CPU flame chart showed a 2.6 s capture with work in `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `BuildScope._flushDirtyElements`, `Element.rebuild`, `PipelineOwner.flushPaint`, and `RenderView.compositeFrame`. | After optimization, the CPU flame chart showed a shorter **530.7 ms** capture. Main work still appeared in `_beginFrame`, `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `Element.rebuild`, painting, compositing, and microtask handling. | The type of work stayed similar, but the captured workload duration dropped from 2.6 s to 530.7 ms. This suggests the optimized filter flow reduced how long the UI thread stayed busy during the interaction. |
+| Overdraw | Before optimization, overdraw showed mostly green areas with some blue/purple regions around listing cards, images, category chips, and bottom navigation. | After optimization, overdraw still showed blue/purple regions around the search input, category chips, recent searches section, popular listings, and bottom navigation. Listing image/card areas still had layered rendering. | Overdraw did not clearly improve. The after screenshot still shows significant layered UI regions. This means the optimization should not be justified primarily as an overdraw improvement for this scenario. |
 
-## Evidence After Optimization
+### Evidence After Optimization
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/13846d6c-4291-4dcb-a168-45b84e943cbe" alt="Memory - Scenario 3" width="900"/>
+</p>
 
-Add screenshots or links to the profiling evidence after the optimization.
 
-```text
-Insert screenshots, links, or profiling results here.
-```
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aa7c24ba-4be4-4eb7-b464-1d1b76736ce5" alt="threading1_S3" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/80d1a851-dc7b-4b97-950d-cd42a4f26510" alt="threading2_S1" width="900"/>
+</p>
 
-## Comparison Before vs After
 
-Explain the difference between the profiling results before and after the optimization.
 
-Example:
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bed0c34b-6372-493c-ad53-59733ce56868" alt="performance1_S1" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b93f9867-8530-4577-a55a-41e8398bc10a" alt="performance2_S1" width="320"/>
+</p>
 
-After implementing the micro-optimization, the profiling results showed a reduction in [CPU usage / memory usage / rendering time / frame jank / network requests]. This indicates that the optimization improved the performance of the selected feature and reduced unnecessary resource consumption.
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/14d8bc39-ffdf-428b-b87a-098e7b1d04b6" alt="overdraw1_S1" width="320"/>
+</p>
+
+
+### Comparison Before vs After
+
+After the micro-optimization, the clearest improvement for the filtering scenario was in memory usage and CPU profiling duration. Memory decreased from 19.1 MB to 18.0 MB, which is an improvement of around 1.1 MB. The CPU profiler capture also changed from a 2.6 s workload with 6,318 samples to a much shorter 530.7 ms workload with 1,462 samples, suggesting that the filtering work completed faster in the profiled interaction.
+
+However, not every metric improved. The Android overlay showed higher instantaneous CPU usage after optimization (46% after vs 37% before) and slightly higher GPU usage (1.3% after vs 1.0% before). The after frame chart also showed 109 FPS average, lower than the 119 FPS average observed before. Because of this, the optimization should not be presented as a universal improvement across all metrics.
+
+## Scenario C: Save a Listing
+### Profiling Results After Optimization
+
+| Metric | Result Before Optimization | Result After Optimization | Improvement |
+|---|---|---|---|
+| CPU usage | Android overlay showed around **28% CPU usage** while displaying the Saved Items screen. Flutter CPU profiler captured a **795.7 ms** window with **1,881 samples at 2,364 Hz**. | Android overlay showed around **39% CPU usage** in the captured moment. Flutter CPU profiler captured an **867.7 ms** window with **1,972 samples at 2,272 Hz**. | CPU usage increased in the Android overlay and the CPU capture was slightly longer, so this metric does not show CPU improvement. The after profile still shows the same type of UI/rendering work, meaning CPU remains an area for future optimization. |
+| GPU usage | Android overlay showed around **0.6% GPU usage**. | Android overlay showed around **1.1% GPU usage**. | GPU usage increased slightly in the after capture. This means the optimization should not be justified as a GPU reduction for this scenario. |
+| Memory usage | DevTools memory snapshot showed approximately **25.9 MB total size** and **25.8 MB Dart heap**. It included **94 Resource**, **150 ResourceMedia**, **34 MarketplaceListing**, **26 CachedNetworkImageProvider**, **14 CachedNetworkImage**, and **14 ImageHandler** instances. | DevTools memory snapshot showed approximately **21.0 MB total size** and **21.0 MB Dart heap**. It included **76 Resource**, **74 ResourceMedia**, **35 MarketplaceListing**, **14 CachedNetworkImage**, **14 ImageHandler**, and **12 MultiImageStreamCompleter** instances. | Memory improved significantly, decreasing from 25.9 MB to 21.0 MB, a reduction of about 4.9 MB. The number of ResourceMedia instances also dropped from 150 to 74, which suggests less duplicated media/listing data being retained. |
+| Rendering time | Before optimization, DevTools showed several jank frames. One highlighted frame had around **3.2 ms UI time** but **80.7 ms raster time**, indicating expensive raster work. | After optimization, DevTools showed around **116 FPS average**. The visible frame range showed mostly stable raster bars and no visible red jank bars. | Rendering improved clearly. The after capture no longer shows the extreme 80.7 ms raster frame visible before, and the frame chart appears more stable. |
+| Frame rate / Jank | Before optimization, DevTools showed multiple red jank bars around **frames 890, 894, 895, 903, and 912**. Android overlay showed around **121 FPS** current average. | After optimization, DevTools showed **116 FPS average** with no visible red jank bars in the selected frame range. Android overlay showed around **119 FPS** current average. | Average FPS stayed high and stable. Although the overlay average is slightly lower, the important improvement is that visible jank was reduced in the DevTools frame chart. |
+| Threading behavior | Before optimization, CPU flame chart showed a **795.7 ms** capture with work in `_drawFrame`, `SchedulerBinding.handleDrawFrame`, `GestureBinding.dispatchEvent`, `RendererBinding.drawFrame`, `PipelineOwner.flushPaint`, `PaintingContext.repaintCompositedChild`, and `RenderObject.paintWithContext`. | After optimization, CPU flame chart showed an **867.7 ms** capture with similar work in `_drawFrame`, `_beginFrame`, `SchedulerBinding.handleDrawFrame`, `GestureBinding`, `RendererBinding.drawFrame`, `PipelineOwner.flushPaint`, `BuildOwner.buildScope`, and compositing/painting methods. | Threading behavior stayed similar, but the after frame chart shows that this work produced fewer visible slow frames. The optimization improved rendering stability more than it changed the type of thread work. |
+| Overdraw | Before optimization, overdraw showed large purple/blue regions around the saved item list and repeated card containers, with layered drawing around image thumbnails and heart icons. | After optimization, overdraw still shows colored layers around saved item rows, thumbnails, and the page structure. The rows remain visible as repeated layered containers, but the captured screen appears more consistent and less visually heavy in some row interiors. | Overdraw improvement is limited. The screen still has repeated card rows and image layers, so overdraw remains a future optimization area. The main win for this scenario is memory and frame stability, not overdraw. |
+
+### Evidence After Optimization
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7d8ec176-0ef0-446e-aaff-91d34add0ffe" alt="Memory - Scenario 3" width="900"/>
+</p>
+
+
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8b085acf-4912-4919-a08d-74c9c141f053" alt="threading1_S3" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5fd6278f-3bba-4c52-b4cc-d2c1638ed195" alt="threading2_S1" width="900"/>
+</p>
+
+
+
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fe6c0cc3-b942-4d12-93d3-6c2c612365c5" alt="performance1_S1" width="900"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/877538bb-579f-4575-bbfe-22d95864f9ae" alt="performance2_S1" width="320"/>
+</p>
+
+
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e6389a4-acee-4af6-9e5c-909eae4cf160" alt="overdraw1_S1" width="320"/>
+</p>
+
+### Comparison Before vs After
+
+After the micro-optimization, the strongest improvement in Scenario C was memory usage and frame stability. Memory decreased from 25.9 MB to 21.0 MB, which is a reduction of about 4.9 MB. The number of ResourceMedia instances also dropped from 150 to 74, suggesting that the optimized version retained less duplicated media/listing data.
+
+Rendering also improved. Before optimization, the performance capture showed multiple jank frames and one very expensive raster frame of around 80.7 ms. After optimization, the DevTools frame chart showed 116 FPS average with no visible red jank bars in the selected range. This indicates that the Saved Items screen became smoother after the optimization.
+
+However, CPU and GPU did not improve in the captured overlay. CPU increased from 28% to 39%, and GPU increased from 0.6% to 1.1%. Therefore, the optimization should be presented mainly as a memory and frame stability improvement, while CPU/GPU and overdraw remain areas for future work.
+
 
 ---
 
