@@ -1146,16 +1146,16 @@ The after-optimization graphs show a clear improvement in resident memory usage.
 
 
 ### Graphs evidence 
-<img width="1962" height="1025" alt="image" src="https://github.com/user-attachments/assets/4897151e-a00a-44e8-99be-c845ee37782a" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/efc07cb2-79b2-47e2-8013-41eb51d2e7ce" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/8f242a8d-745f-454d-96f7-c897a86f20cc" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/47c18f75-4655-46ab-b8cc-356757160372" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/b462040a-c6e4-469b-8fcf-a3473b060f3d" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/846950d0-f259-4456-b654-ee5a4b55936f" />
-<img width="2145" height="1061" alt="image" src="https://github.com/user-attachments/assets/99a817bb-a7aa-41f9-8393-48fe62e58c68" />
-<img width="2143" height="1205" alt="image" src="https://github.com/user-attachments/assets/3d86a2c2-b6c0-4fa6-b546-7bf7f6cf03d7" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/078beb0c-d1f4-4225-9195-be4641a6bb1e" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/dad57cbe-8ed6-45f6-a88b-457571d237b8" />
+<img width="1962" alt="image" src="https://github.com/user-attachments/assets/4897151e-a00a-44e8-99be-c845ee37782a" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/efc07cb2-79b2-47e2-8013-41eb51d2e7ce" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/8f242a8d-745f-454d-96f7-c897a86f20cc" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/47c18f75-4655-46ab-b8cc-356757160372" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/b462040a-c6e4-469b-8fcf-a3473b060f3d" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/846950d0-f259-4456-b654-ee5a4b55936f" />
+<img width="2145" alt="image" src="https://github.com/user-attachments/assets/99a817bb-a7aa-41f9-8393-48fe62e58c68" />
+<img width="2143" alt="image" src="https://github.com/user-attachments/assets/3d86a2c2-b6c0-4fa6-b546-7bf7f6cf03d7" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/078beb0c-d1f4-4225-9195-be4641a6bb1e" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/dad57cbe-8ed6-45f6-a88b-457571d237b8" />
 
 ## Comparison Before vs After
 
