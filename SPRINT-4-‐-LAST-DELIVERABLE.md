@@ -984,18 +984,21 @@ However, CPU and GPU did not improve in the captured overlay. CPU increased from
 
 # 9. Final Justification of the Micro-Optimization - Flutter
 
-Explain why the implemented optimization is valuable for the app.
+The implemented micro-optimizations were valuable because they targeted three high-frequency marketplace flows: creating and visualizing a listing, filtering listings, and saving/viewing saved listings. These flows are important because they represent core user actions in the app. If they feel slow, unstable, or visually heavy, the marketplace experience becomes less reliable and less pleasant for users.
 
-Include:
+The main performance issue identified before optimization was that these flows generated unnecessary rendering and processing work. In the create-listing flow, the Add Photos screen showed CPU and rendering pressure while handling image previews and UI updates. In the filtering flow, the Search screen triggered list processing, rebuilds, image loading, and possible repeated data work while the user searched for listings. In the saved-items flow, the profiling showed higher memory usage and expensive raster work when rendering saved listing rows with images and heart icons.
 
-- What performance issue was solved.
-- How the optimization improves the user experience.
-- What evidence from the profiling tool supports the improvement.
-- Why this optimization is relevant for the app’s scalability or usability.
+After optimization, the profiling evidence showed improvements in several key areas. In Scenario 1, CPU usage decreased from 21% to 17%, GPU usage decreased from 0.7% to 0.3%, and the CPU profiler sample count decreased from 9,286 to 7,937 during the same profiling duration. The frame chart also became more stable, showing 119 FPS average after optimization and fewer visible jank indicators. This supports the conclusion that the Add Photos flow required less processing and rendering effort after the changes.
 
-Example:
+In Scenario 2, the strongest improvement was related to memory and workload duration. Memory usage decreased from 19.1 MB to 18.0 MB, and the CPU profiling window was reduced from 2.6 seconds with 6,318 samples to 530.7 ms with 1,462 samples. Although the Android overlay showed a higher instantaneous CPU value in the after capture, the DevTools profiler suggests that the actual filtering workload completed in a shorter period and retained less memory. This is valuable because filtering is an interaction users may repeat many times while browsing.
 
-The implemented micro-optimization improved the app by reducing unnecessary processing and making the selected feature more efficient. The profiling comparison before and after the optimization provides evidence that the app now performs better in terms of [insert metric]. This contributes to a smoother user experience and supports the scalability of the application.
+In Scenario 3, the most significant improvement was memory usage and frame stability. Memory decreased from 25.9 MB to 21.0 MB, a reduction of about 4.9 MB. The number of ResourceMedia instances also dropped from 150 to 74, suggesting that the optimized version retained less duplicated listing/media data. The frame chart also improved: before optimization, the saved-items flow showed multiple jank frames and one expensive raster frame of around 80.7 ms; after optimization, the selected capture showed 116 FPS average with no visible red jank bars. This indicates a smoother experience when viewing saved listings.
+
+From a user-experience perspective, these optimizations make the app feel more responsive and stable. Users can create listings, browse filtered results, and open saved items with fewer visible frame drops and less unnecessary resource usage. This matters especially in a marketplace app, where users often scroll through image-heavy content, compare items, save products, and repeatedly refine searches.
+
+The optimizations are also relevant for scalability. As the marketplace grows and more listings, images, categories, and saved items are added, inefficient rebuilds, excessive memory retention, and heavy rendering can become more noticeable. Reducing CPU work, stabilizing frame rendering, and lowering memory usage helps the app remain usable as the amount of marketplace data increases.
+
+Overall, the profiling comparison supports that the micro-optimizations improved the app primarily in CPU efficiency for listing creation, memory usage and workload duration for filtering, and memory usage plus frame stability for saved items. While some metrics such as instantaneous CPU/GPU overlay values did not improve in every scenario, the DevTools evidence shows meaningful gains in the areas most relevant to each flow. This makes the optimization valuable because it improves real marketplace interactions and supports a smoother, more scalable Flutter application.
 
 
 ---
