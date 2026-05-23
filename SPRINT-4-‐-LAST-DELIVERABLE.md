@@ -864,14 +864,14 @@ Xcode Instruments provides the profiling environment used to collect runtime sam
 ### Evidence of Graphs 
 <img width="1965" alt="image" src="https://github.com/user-attachments/assets/6ea11f2a-6aae-4197-bccb-68a8c9e04a9a" />
 <img width="1962" alt="image" src="https://github.com/user-attachments/assets/60d0dd21-6f7c-4360-b35e-dfac61d3c142" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/270bd6fd-f250-4c8e-adbe-deaedd86f1ab" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/109fc6af-e75b-47c1-aeb0-beb1b2b92bbb" />
-<img width="2145" height="1061" alt="image" src="https://github.com/user-attachments/assets/8b012621-c6e2-4fe3-b26a-d054a9c9f917" />
-<img width="2143" height="1205" alt="image" src="https://github.com/user-attachments/assets/08890787-4bf0-43d9-a37a-129548105f17" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/91929cc3-ce67-4ee3-8ee5-596fe80c07d6" />
-<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/0d6dae4f-e310-4440-9704-7c28d7df716b" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/270bd6fd-f250-4c8e-adbe-deaedd86f1ab" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/109fc6af-e75b-47c1-aeb0-beb1b2b92bbb" />
+<img width="2145" alt="image" src="https://github.com/user-attachments/assets/8b012621-c6e2-4fe3-b26a-d054a9c9f917" />
+<img width="2143" alt="image" src="https://github.com/user-attachments/assets/08890787-4bf0-43d9-a37a-129548105f17" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/91929cc3-ce67-4ee3-8ee5-596fe80c07d6" />
+<img width="1965" alt="image" src="https://github.com/user-attachments/assets/0d6dae4f-e310-4440-9704-7c28d7df716b" />
 
 ## Problem Identified
 
