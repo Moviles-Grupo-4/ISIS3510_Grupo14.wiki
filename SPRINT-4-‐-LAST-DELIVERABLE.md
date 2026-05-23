@@ -187,11 +187,22 @@ This section explains the main technical strategies used in the app, including c
 ### Eventual Connectivity Showcase
 
 #### Scenario: Compare two listings from Search
+In this scenario, the user wants to compare two listings while the app does not have internet access. Instead of blocking the comparison view, the app loads the listings that were previously cached on the device. This allows the user to keep browsing and evaluating products even when connectivity is temporarily unavailable.
+
+The rationale behind this decision is that comparing listings is a read-only action. The user is not modifying remote data, so there is no need to stop the flow just because the network is down. By using cached marketplace data, the app keeps the experience useful and continuous during intermittent connectivity.
+
+In the image, the app clearly communicates that it is in offline mode and that the user can choose from cached listings. The selected products are still displayed with their main attributes, such as price, condition, and category, so the user can continue making a decision. Once the connection returns, the view refreshes automatically to use the latest marketplace data.
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5e395463-2772-4ad3-9946-3e7a696e3f96" alt="Compare two listings from Search" width="320"/>
 </p>
 
 #### Scenario: Edit profile photo offline 
+In this scenario, the user edits their profile while the app is offline. The user can change their name, academic program, and profile picture without being forced to wait for internet access. The app saves those changes locally and shows them immediately in the interface, creating an optimistic experience where the user sees the update right away.
+
+The rationale behind this decision is that profile editing is a low-risk action from the user’s perspective, but it is important for the app to preserve the change. If the user selects a new profile picture offline, the app stores the image locally as a pending update. When connectivity returns, the app uploads the image first, receives the remote image URL, and then updates the user profile in the backend.
+
+In the image, the app shows a clear offline banner explaining that profile changes will be saved and synced once the user is back online. This gives the user confidence that their changes are not lost, while still being transparent about the delayed synchronization process.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e6f449df-44e6-42f8-874d-b4bc95785b15" alt="Edit profile photo" width="320"/>
 </p>
