@@ -67,15 +67,15 @@ This section lists all the functionalities implemented in the project, clearly d
 
 | Feature | Description | Implemented by |
 |--------|------------|----------------|
-| Adaptive brightness persistence | Stores the user’s adaptive brightness preference locally with SharedPreferences so the setting survives app restarts. | All sub-team |
-| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity. | All sub-team |
-| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads. | All sub-team |
-| Chat offline cache & pending queue | Persists recent conversation snapshots and outgoing messages locally; outgoing messages are queued with delivery status and automatically retried when connectivity is restored. | All sub-team |
-| `My listings` — pending uploads view & sync status | `My listings` shows locally-created or edited listings that are pending upload, with per-item sync status, edit/delete actions, and automatic upload-on-connectivity with conflict hints. | All sub-team |
-| Create-listing eventual connectivity strategy | The create-listing flow stores media and metadata locally when offline, uploads assets and metadata in background on reconnect, and surfaces progress, errors, and manual retry controls to the user. | All sub-team |
-| Edit profile name and major | Allows users to update their display name and academic program from Edit Profile. If the user is offline, the app stores the pending profile update locally, applies it optimistically to the session, and syncs it when internet returns. | All sub-team |
-| Saved items / liked listings | Allows users to save or unsave listings. When offline, the app stores pending save/unsave actions locally and later syncs them with the backend, keeping the saved listings view usable with cached data. | All sub-team |
-| Peak week push notification settings | Allows users to configure peak week alert preferences, including enabling/disabling alerts and choosing the notification time. If changes are made offline, preferences are saved locally and synced when connectivity returns. | All sub-team |
+| Adaptive brightness persistence | Stores the user’s adaptive brightness preference locally with SharedPreferences so the setting survives app restarts. | Daniel Bolívar |
+| Offline resource browsing cache | Caches resource listing and detail snapshots so recently loaded marketplace data can still be shown during intermittent connectivity. | Daniel Bolívar |
+| Authenticated image caching | Caches protected listing images using authenticated requests and CachedNetworkImage to reduce repeated network downloads. | Daniel Bolívar  |
+| Chat offline cache & pending queue | Persists recent conversation snapshots and outgoing messages locally; outgoing messages are queued with delivery status and automatically retried when connectivity is restored. | Juan David Torres |
+| `My listings` — pending uploads view & sync status | `My listings` shows locally-created or edited listings that are pending upload, with per-item sync status, edit/delete actions, and automatic upload-on-connectivity with conflict hints. | Juan David Torres |
+| Create-listing eventual connectivity strategy | The create-listing flow stores media and metadata locally when offline, uploads assets and metadata in background on reconnect, and surfaces progress, errors, and manual retry controls to the user. | Juan David Torres |
+| Edit profile name and major | Allows users to update their display name and academic program from Edit Profile. If the user is offline, the app stores the pending profile update locally, applies it optimistically to the session, and syncs it when internet returns. | Alejandra Fruto  |
+| Saved items / liked listings | Allows users to save or unsave listings. When offline, the app stores pending save/unsave actions locally and later syncs them with the backend, keeping the saved listings view usable with cached data. | Alejandra Fruto |
+| Peak week push notification settings | Allows users to configure peak week alert preferences, including enabling/disabling alerts and choosing the notification time. If changes are made offline, preferences are saved locally and synced when connectivity returns. | Alejandra Fruto |
 
 ### Functionalities Implemented in Sprint 4
 
