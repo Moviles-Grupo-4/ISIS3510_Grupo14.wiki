@@ -197,6 +197,31 @@ In the image, the app clearly communicates that it is in offline mode and that t
   <img src="https://github.com/user-attachments/assets/5e395463-2772-4ad3-9946-3e7a696e3f96" alt="Compare two listings from Search" width="320"/>
 </p>
 
+#### Scenario: Add a comment offline
+
+In this scenario, the user opens a marketplace listing, enters the comments screen, and writes a comment while the app has no internet connection. The app does not block the action or force the user to wait until the connection returns. Instead, it saves the comment locally in SQLite as a pending comment and shows it immediately in the comments list, creating an optimistic experience where the user can continue interacting with the listing normally.
+
+The rationale behind this decision is that writing a comment is a low-risk action from the user’s perspective, but it is important for the app to preserve the message even if the network is unstable. If the user posts a comment offline, the app stores both the visible comment and a pending create action. When connectivity returns, the background sync service sends the pending comment to the backend, receives the remote comment, and replaces the temporary local comment with the synchronized version.
+
+In the interface, the pending comment remains visible while the app waits for a stable connection. Once synchronization succeeds, the app refreshes the comments for that listing, updates the local cache, and shows a notification confirming that the comment was synced successfully. This gives the user confidence that their comment was not lost, while still being transparent about the delayed synchronization process.
+
+First the user enters a listing and enters the comment section
+<img width="320" alt="Screenshot_2026-05-22-23-25-29-981_com example dinoapp" src="https://github.com/user-attachments/assets/2e165c54-615f-48f4-9dc5-df2f8ff5a2cc" />
+
+<img width="320" alt="Screenshot_2026-05-22-23-26-05-710_com example dinoapp" src="https://github.com/user-attachments/assets/e89beb4f-7e67-485c-9bd2-9ddbf3bc4218" />
+
+Then we turn off the internet and data to simulate an event where the user losses connection.
+<img width="320" alt="Screenshot_2026-05-22-23-26-10-882_com example dinoapp" src="https://github.com/user-attachments/assets/f82d832a-4821-4800-8339-5bb9d6174a39" />
+
+Now the user makes a comment
+<img width="320" alt="Screenshot_2026-05-22-23-26-30-882_com example dinoapp" src="https://github.com/user-attachments/assets/8263ad69-8eff-4a8b-9c9e-ffd8d45739c5" />
+
+Then we turn on the internet to simulate when the connection gets back
+<img width="320" alt="Screenshot_2026-05-22-23-26-45-296_com example dinoapp" src="https://github.com/user-attachments/assets/c3f2abb6-3e1b-4911-a92d-b049a795e245" />
+
+Then the app notifies us that it synced succesfully
+<img width="320" alt="Screenshot_2026-05-22-23-26-46-980_com example dinoapp" src="https://github.com/user-attachments/assets/1f557533-3d73-4e09-a996-ce0504765e3d" />
+
 #### Scenario: Edit profile photo offline 
 In this scenario, the user edits their profile while the app is offline. The user can change their name, academic program, and profile picture without being forced to wait for internet access. The app saves those changes locally and shows them immediately in the interface, creating an optimistic experience where the user sees the update right away.
 
