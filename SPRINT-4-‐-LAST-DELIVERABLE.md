@@ -206,6 +206,7 @@ The rationale behind this decision is that writing a comment is a low-risk actio
 In the interface, the pending comment remains visible while the app waits for a stable connection. Once synchronization succeeds, the app refreshes the comments for that listing, updates the local cache, and shows a notification confirming that the comment was synced successfully. This gives the user confidence that their comment was not lost, while still being transparent about the delayed synchronization process.
 
 First the user enters a listing and enters the comment section
+
 <img width="320" alt="Screenshot_2026-05-22-23-25-29-981_com example dinoapp" src="https://github.com/user-attachments/assets/2e165c54-615f-48f4-9dc5-df2f8ff5a2cc" />
 
 <img width="320" alt="Screenshot_2026-05-22-23-26-05-710_com example dinoapp" src="https://github.com/user-attachments/assets/e89beb4f-7e67-485c-9bd2-9ddbf3bc4218" />
@@ -214,12 +215,15 @@ Then we turn off the internet and data to simulate an event where the user losse
 <img width="320" alt="Screenshot_2026-05-22-23-26-10-882_com example dinoapp" src="https://github.com/user-attachments/assets/f82d832a-4821-4800-8339-5bb9d6174a39" />
 
 Now the user makes a comment
+
 <img width="320" alt="Screenshot_2026-05-22-23-26-30-882_com example dinoapp" src="https://github.com/user-attachments/assets/8263ad69-8eff-4a8b-9c9e-ffd8d45739c5" />
 
 Then we turn on the internet to simulate when the connection gets back
+
 <img width="320" alt="Screenshot_2026-05-22-23-26-45-296_com example dinoapp" src="https://github.com/user-attachments/assets/c3f2abb6-3e1b-4911-a92d-b049a795e245" />
 
 Then the app notifies us that it synced succesfully
+
 <img width="320" alt="Screenshot_2026-05-22-23-26-46-980_com example dinoapp" src="https://github.com/user-attachments/assets/1f557533-3d73-4e09-a996-ce0504765e3d" />
 
 #### Scenario: Edit profile photo offline 
@@ -859,15 +863,15 @@ Xcode Instruments provides the profiling environment used to collect runtime sam
 
 ### Evidence of Graphs 
 <img width="1965" alt="image" src="https://github.com/user-attachments/assets/6ea11f2a-6aae-4197-bccb-68a8c9e04a9a" />
-<img width="1962" alt="image" src="https://github.com/user-attachments/assets/60d0dd21-6f7c-4360-b35e-dfac61d3c142" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/270bd6fd-f250-4c8e-adbe-deaedd86f1ab" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/109fc6af-e75b-47c1-aeb0-beb1b2b92bbb" />
-<img width="2145" alt="image" src="https://github.com/user-attachments/assets/8b012621-c6e2-4fe3-b26a-d054a9c9f917" />
-<img width="2143" alt="image" src="https://github.com/user-attachments/assets/08890787-4bf0-43d9-a37a-129548105f17" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/91929cc3-ce67-4ee3-8ee5-596fe80c07d6" />
-<img width="1965" alt="image" src="https://github.com/user-attachments/assets/0d6dae4f-e310-4440-9704-7c28d7df716b" />
+<img width="1962" height="1025" alt="image" src="https://github.com/user-attachments/assets/60d0dd21-6f7c-4360-b35e-dfac61d3c142" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/fc2d2a5d-9139-4a68-a381-f3169c429c4b" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/19443ab8-4e7f-43e2-b26b-352ed234e9d0" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/270bd6fd-f250-4c8e-adbe-deaedd86f1ab" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/109fc6af-e75b-47c1-aeb0-beb1b2b92bbb" />
+<img width="2145" height="1061" alt="image" src="https://github.com/user-attachments/assets/8b012621-c6e2-4fe3-b26a-d054a9c9f917" />
+<img width="2143" height="1205" alt="image" src="https://github.com/user-attachments/assets/08890787-4bf0-43d9-a37a-129548105f17" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/91929cc3-ce67-4ee3-8ee5-596fe80c07d6" />
+<img width="1965" height="1025" alt="image" src="https://github.com/user-attachments/assets/0d6dae4f-e310-4440-9704-7c28d7df716b" />
 
 ## Problem Identified
 
