@@ -186,6 +186,17 @@ This section explains the main technical strategies used in the app, including c
 
 ### Eventual Connectivity Showcase
 
+#### Scenario: Compare two listings from Search
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e395463-2772-4ad3-9946-3e7a696e3f96" alt="Compare two listings from Search" width="320"/>
+</p>
+
+#### Scenario: Edit profile photo offline 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e6f449df-44e6-42f8-874d-b4bc95785b15" alt="Edit profile photo" width="320"/>
+</p>
+
+
 
 ### Local Storage Strategies
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
