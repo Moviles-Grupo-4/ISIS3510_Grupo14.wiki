@@ -241,6 +241,16 @@ view an item:
 the item is the first in recently viewed: 
 <img width="585" height="1266" alt="IMG_1414" src="https://github.com/user-attachments/assets/de4dff3b-0269-4925-8d63-089b5861d7e3" />
 
+#### Scenario 5: Offline-First Post Comments
+<img width="335" height="692" alt="Screenshot 2026-05-22 at 9 00 12 PM" src="https://github.com/user-attachments/assets/563a47e5-ee5b-4ff3-b65c-a9346ca36c81" />
+<img width="341" height="688" alt="Screenshot 2026-05-22 at 9 00 40 PM" src="https://github.com/user-attachments/assets/52f15c98-78ec-4e59-9be5-ee469a9febd5" />
+<img width="331" height="690" alt="Screenshot 2026-05-22 at 9 01 15 PM" src="https://github.com/user-attachments/assets/10112449-7c60-4036-8e50-eca59f18e52f" />
+<img width="341" height="677" alt="Screenshot 2026-05-22 at 9 01 49 PM" src="https://github.com/user-attachments/assets/d52ce63a-64fa-4b62-8654-8746e2a8a501" />
+<img width="352" height="698" alt="Screenshot 2026-05-22 at 9 04 45 PM" src="https://github.com/user-attachments/assets/ebe87442-e08e-44aa-94f6-d0f52c4aec6a" />
+
+
+
+
 ### Local Storage Strategies
 
 | Type | What is Stored | Why | Implementation | Code Reference | Implemented by |
