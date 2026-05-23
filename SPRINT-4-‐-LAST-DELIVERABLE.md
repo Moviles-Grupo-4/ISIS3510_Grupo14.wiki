@@ -375,6 +375,59 @@ The profiling analysis was performed using Flutter DevTools and Android Develope
 </p>
 
 
+## Scenario 2: Filter Listings
+### Feature or Component Analyzed
+The selected component for optimization was the listing filtering flow. This scenario includes searching or filtering marketplace listings by query/category and updating the visible results in the Search or marketplace listing view.
+
+This flow was selected because filtering can trigger repeated rebuilds, repeated list processing, cache lookups, and potentially new network requests. Since users may filter frequently, even small inefficiencies can affect perceived performance.
+
+### Profiling Tool Used
+
+The profiling analysis was performed using Flutter DevTools and Android Developer Mode. The evaluation included memory profiling, CPU/GPU performance, threading behavior, and overdraw visualization before implementing any micro-optimization.
+
+### Initial Profiling Results
+| Metric | Result Before Optimization | Observation |
+|---|---|---|
+| CPU usage | Android performance overlay showed around **37% CPU usage** while filtering listings. Flutter CPU profiler captured a **2.6 s** profiling window with **6,318 samples at 2,475 Hz**. | CPU usage increased while typing/filtering and rebuilding the listing grid. The CPU profiler shows frame scheduling, widget rebuilds, rendering, painting, and socket read operations, meaning the filter action impacts both UI work and data/network-related work. |
+| Memory usage | Flutter DevTools memory snapshot showed approximately **19.1 MB total size** and **19.1 MB Dart heap**. The snapshot included **49 Resource instances**, **62 ResourceMedia instances**, **31 MarketplaceListing instances**, **24 CachedNetworkImageProvider instances**, **10 CachedNetworkImage instances**, and **10 ImageHandler / OctoImage instances**. | Memory usage was stable and slightly lower than Scenario 1. However, image and listing-related objects remain active while the filtered grid is shown, which means filtering still keeps multiple listing cards and image providers in memory. |
+| Rendering time | The Performance view showed around **119 FPS** average, but individual frame analysis showed a frame with approximately **15.9 ms UI time** and **3.8 ms raster time**. | Most frames stayed within a good range, but the **15.9 ms** UI frame is close to the **16.67 ms** frame budget for 60 FPS. This indicates that some filter updates can nearly consume the full UI frame budget. |
+| Frame rate / Jank | DevTools frame chart showed visible jank bars, including one major spike around **frame 2375** and another around **frame 2404**. Android overlay showed a current average around **71 FPS** during the interaction. | The screen remains usable, but filtering creates frame spikes. This suggests that query updates and result rendering may be rebuilding more UI than necessary, especially the search field, category chips, compare button, and listing grid together. |
+| GPU / Raster work | Android overlay showed around **1.0% GPU usage**. The raster frame shown in DevTools was around **3.8 ms**, which is relatively low. | GPU usage was not the main bottleneck. The heavier cost appears to be on the UI thread and widget rebuild side rather than rasterization. |
+| Threading behavior | CPU flame chart showed activity in `_drawFrame`, `PlatformDispatcher._drawFrame`, `SchedulerBinding.handleDrawFrame`, `BuildOwner.buildScope`, `BuildScope._flushDirtyElements`, `Element.rebuild`, `PipelineOwner.flushPaint`, and `RenderView.compositeFrame`. | Filtering causes the UI thread to rebuild and repaint several parts of the screen. This makes rebuild reduction, debouncing search input, and isolating listing card rebuilds possible optimization targets. |
+| Overdraw | Overdraw screenshot showed large green areas with some blue/purple regions around listing images/cards and the bottom navigation. | Overdraw was mostly acceptable, but listing cards and image containers still create layered rendering. The grid area is the main place to inspect because multiple cards are visible at once and each card contains images, badges, text, and decorated containers. |
+
+### Evidence
+#### Memory
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d334bbb2-9cd6-4352-a04c-b409acecbc6c" alt="Memory - Scenario 2" width="900"/>
+</p>
+
+
+#### Concurrency
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/40ab2197-9b85-4cdd-b1a8-dc2e339a3716" alt="threading1_S2" width="900"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/797ccc04-17b3-40d5-a646-b2dde4c67d0c" alt="threading2_S2" width="900"/>
+</p>
+
+#### Performance - CPU - GPU
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2cf1b0fb-a342-4dca-b8e8-f9e55b7e26b6" alt="performance1_S1" width="900"/>
+</p>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f35ac367-8683-4944-b470-1646f67341a6" alt="performance2_S1" width="320"/>
+</p>
+
+#### Overdraw
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c78a7386-6385-4257-87ca-02075aed4fe6" alt="overdraw1_S1" width="320"/>
+</p>
+
+
 
 ## Evidence Before Optimization
 
